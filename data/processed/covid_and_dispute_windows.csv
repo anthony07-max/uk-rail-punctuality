@@ -1,0 +1,5 @@
+window,periods,on_time_pct,t3_pct,station_stops_per_period_m,cancellations_pct,severe_days_per_period
+2019-20 (pre-COVID),13,64.95,83.94,6.21,3.41,3.15
+COVID restrictions (Mar 2020 to Jul 2021),17,79.59,92.78,5.26,2.23,1.18
+Jun 2022 to Mar 2024 (national industrial action dispute),24,67.12,84.84,5.77,3.82,3.79
+Apr 2024 onwards,32,66.62,84.48,6.53,3.91,4.94

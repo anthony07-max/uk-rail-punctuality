@@ -1,0 +1,317 @@
+{
+  "latest_period": "2026-27 P06",
+  "ppm_peak_quarter": [
+    "Apr to Jun 2020",
+    96.17
+  ],
+  "ppm_pre2020_low_quarter": [
+    "Oct to Dec 2000",
+    65.12
+  ],
+  "ppm_fy": {
+    "1997-98": [
+      89.8,
+      2.5
+    ],
+    "2000-01": [
+      79.08,
+      5.18
+    ],
+    "2001-02": [
+      78.02,
+      4.26
+    ],
+    "2008-09": [
+      90.58,
+      2.69
+    ],
+    "2012-13": [
+      90.93,
+      2.59
+    ],
+    "2013-14": [
+      89.97,
+      2.92
+    ],
+    "2016-17": [
+      87.67,
+      3.83
+    ],
+    "2017-18": [
+      87.82,
+      3.86
+    ],
+    "2018-19": [
+      86.27,
+      4.31
+    ],
+    "2019-20": [
+      86.17,
+      4.83
+    ],
+    "2020-21": [
+      93.4,
+      2.88
+    ],
+    "2021-22": [
+      89.75,
+      4.46
+    ],
+    "2022-23": [
+      86.4,
+      5.19
+    ],
+    "2023-24": [
+      85.65,
+      5.31
+    ],
+    "2024-25": [
+      85.2,
+      5.68
+    ],
+    "2025-26": [
+      85.55,
+      5.12
+    ]
+  },
+  "ppm_best_fy": [
+    "2020-21",
+    93.4
+  ],
+  "casl_worst_fy": [
+    "2024-25",
+    5.68
+  ],
+  "on_time_fy": {
+    "2014-15": {
+      "on_time": 64.44,
+      "t3": 84.96,
+      "periods": 13
+    },
+    "2015-16": {
+      "on_time": 63.21,
+      "t3": 84.2,
+      "periods": 13
+    },
+    "2016-17": {
+      "on_time": 61.95,
+      "t3": 83.11,
+      "periods": 13
+    },
+    "2017-18": {
+      "on_time": 62.78,
+      "t3": 83.52,
+      "periods": 13
+    },
+    "2018-19": {
+      "on_time": 63.49,
+      "t3": 83.11,
+      "periods": 13
+    },
+    "2019-20": {
+      "on_time": 64.95,
+      "t3": 83.94,
+      "periods": 13
+    },
+    "2020-21": {
+      "on_time": 80.26,
+      "t3": 93.1,
+      "periods": 13
+    },
+    "2021-22": {
+      "on_time": 73.16,
+      "t3": 89.29,
+      "periods": 13
+    },
+    "2022-23": {
+      "on_time": 67.66,
+      "t3": 85.29,
+      "periods": 13
+    },
+    "2023-24": {
+      "on_time": 67.55,
+      "t3": 85.1,
+      "periods": 13
+    },
+    "2024-25": {
+      "on_time": 66.99,
+      "t3": 84.75,
+      "periods": 13
+    },
+    "2025-26": {
+      "on_time": 66.68,
+      "t3": 84.74,
+      "periods": 13
+    },
+    "2026-27": {
+      "on_time": 65.7,
+      "t3": 83.31,
+      "periods": 6
+    }
+  },
+  "on_time_latest_maa": [
+    65.63,
+    83.72
+  ],
+  "on_time_best_period": [
+    "2020-21 P01",
+    88.65
+  ],
+  "on_time_worst_period": [
+    "2016-17 P09",
+    49.65
+  ],
+  "season_worst_period": [
+    9,
+    -8.89
+  ],
+  "season_best_period": [
+    1,
+    5.09
+  ],
+  "season_autumn_p7_9": -5.51,
+  "season_years": [
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "league_window": [
+    "2025-26 P07",
+    "2026-27 P06"
+  ],
+  "league_best": {
+    "Greater Anglia": 78.7,
+    "Elizabeth line": 76.8,
+    "Chiltern Railways": 75.6
+  },
+  "league_worst": {
+    "CrossCountry": 43.4,
+    "Grand Central": 42.6,
+    "Avanti West Coast": 36.1
+  },
+  "cancel_worst": {
+    "CrossCountry": 8.17,
+    "Avanti West Coast": 7.42,
+    "Greater Thameslink Railway": 5.59
+  },
+  "cancel_best": {
+    "Chiltern Railways": 1.76,
+    "Hull Trains": 1.78,
+    "ScotRail": 1.97
+  },
+  "n_operators_league": 24,
+  "operators_worse_than_2019_20": 13,
+  "operators_with_2019_20": 23,
+  "cancel_fy": {
+    "2019-20": 3.41,
+    "2020-21": 2.07,
+    "2021-22": 3.31,
+    "2022-23": 3.74,
+    "2023-24": 3.74,
+    "2024-25": 4.07,
+    "2025-26": 3.53,
+    "2026-27": 4.41
+  },
+  "cancel_operator_fault_share": {
+    "2019-20": 49.5,
+    "2020-21": 39.2,
+    "2021-22": 54.3,
+    "2022-23": 52.3,
+    "2023-24": 51.0,
+    "2024-25": 51.9,
+    "2025-26": 43.4,
+    "2026-27": 41.5
+  },
+  "cancel_peak_period": [
+    "2022-23 P10",
+    7.95
+  ],
+  "severe_days_fy": {
+    "2019-20": 41,
+    "2020-21": 11,
+    "2021-22": 40,
+    "2022-23": 52,
+    "2023-24": 40,
+    "2024-25": 68,
+    "2025-26": 44,
+    "2026-27": 46
+  },
+  "delay_fy_total_m": {
+    "2019-20": 16.94,
+    "2020-21": 6.74,
+    "2021-22": 10.48,
+    "2022-23": 13.73,
+    "2023-24": 15.5,
+    "2024-25": 15.99,
+    "2025-26": 16.76
+  },
+  "delay_nr_share": {
+    "2019-20": 57.9,
+    "2020-21": 66.0,
+    "2021-22": 61.4,
+    "2022-23": 61.7,
+    "2023-24": 61.4,
+    "2024-25": 61.0,
+    "2025-26": 61.9
+  },
+  "delay_top_causes_latest": {
+    "Network Rail: Non Track Assets": 17.6,
+    "Network Rail: Network Management Other": 17.6,
+    "Network Rail: External": 14.8,
+    "Train operator (own trains): Fleet": 10.8,
+    "Network Rail: Track": 7.3
+  },
+  "delay_latest_fy": "2025-26",
+  "windows": {
+    "2019-20 (pre-COVID)": {
+      "periods": 13,
+      "on_time_pct": 64.95,
+      "t3_pct": 83.94,
+      "station_stops_per_period_m": 6.21,
+      "cancellations_pct": 3.41,
+      "severe_days_per_period": 3.15
+    },
+    "COVID restrictions (Mar 2020 to Jul 2021)": {
+      "periods": 17,
+      "on_time_pct": 79.59,
+      "t3_pct": 92.78,
+      "station_stops_per_period_m": 5.26,
+      "cancellations_pct": 2.23,
+      "severe_days_per_period": 1.18
+    },
+    "Jun 2022 to Mar 2024 (national industrial action dispute)": {
+      "periods": 24,
+      "on_time_pct": 67.12,
+      "t3_pct": 84.84,
+      "station_stops_per_period_m": 5.77,
+      "cancellations_pct": 3.82,
+      "severe_days_per_period": 3.79
+    },
+    "Apr 2024 onwards": {
+      "periods": 32,
+      "on_time_pct": 66.62,
+      "t3_pct": 84.48,
+      "station_stops_per_period_m": 6.53,
+      "cancellations_pct": 3.91,
+      "severe_days_per_period": 4.94
+    }
+  },
+  "sql_most_improved": {
+    "West Midlands Trains": 13.66,
+    "Greater Anglia": 10.5,
+    "London North Eastern Railway": 10.1
+  },
+  "sql_most_declined": {
+    "Great Western Railway": -5.92,
+    "c2c": -6.19,
+    "Heathrow Express": -9.45
+  }
+}

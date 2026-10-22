@@ -1,0 +1,16 @@
+responsible,cause_group,delay_minutes
+Network Rail,Non Track Assets,17.6
+Network Rail,Network Management Other,17.6
+Network Rail,External,14.8
+Train operator (own trains),Fleet,10.8
+Network Rail,Track,7.3
+Train operator (own trains),Traincrew,6.2
+Train operator (own trains),TOC Other,5.5
+Other train operators,Fleet,4.9
+Network Rail,Severe Weather,4.7
+Train operator (own trains),Stations,2.9
+Other train operators,TOC Other,2.2
+Other train operators,Traincrew,1.9
+Train operator (own trains),Operations,1.9
+Other train operators,Operations,1.0
+Other train operators,Stations,0.8

@@ -1,0 +1,2745 @@
+row,operator,quarter,trains_planned,ppm,casl
+1,Chiltern Railways (M Trains),Apr to Jun 1997,18665.0,96.2,0.7
+4,Connex South Eastern,Apr to Jun 1997,134097.0,92.0,1.4
+8,Great North Eastern Railway (GNER),Apr to Jun 1997,8329.0,85.6,5.4
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 1997,13650.0,80.2,6.2
+14,LTS Rail or c2c (Prism Rail),Apr to Jun 1997,25830.0,90.8,3.0
+18,Merseyrail Electrics,Apr to Jun 1997,50716.0,92.1,2.9
+20,ScotRail,Apr to Jun 1997,152447.0,94.2,1.6
+23,South West Trains,Apr to Jun 1997,131193.0,91.7,1.4
+46,Anglia Railways (GB Railways),Apr to Jun 1997,19340.0,94.2,1.0
+48,Valley Lines (Prism Rail),Apr to Jun 1997,24498.0,94.9,0.6
+49,Central Trains,Apr to Jun 1997,94646.0,90.5,2.5
+50,Gatwick Express,Apr to Jun 1997,14665.0,91.7,0.8
+51,First Great Eastern,Apr to Jun 1997,56109.0,94.7,0.5
+55,Virgin Cross Country,Apr to Jun 1997,8488.0,85.7,6.0
+57,Great Western,Apr to Jun 1997,11993.0,82.7,5.8
+58,Island Line [note 6],Apr to Jun 1997,5702.0,95.9,0.5
+59,Midland Mainline,Apr to Jun 1997,5336.0,89.6,3.1
+60,Connex South Central,Apr to Jun 1997,130805.0,89.3,4.1
+63,Silverlink,Apr to Jun 1997,49315.0,87.8,4.6
+65,North Western Trains,Apr to Jun 1997,113012.0,93.7,1.8
+67,Northern Spirit,Apr to Jun 1997,125440.0,91.5,2.4
+69,Wales and West (Prism Rail),Apr to Jun 1997,47384.0,89.4,2.5
+71,Thames Trains,Apr to Jun 1997,59696.0,92.2,1.4
+72,Thameslink,Apr to Jun 1997,42736.0,92.6,2.1
+77,West Anglia Great Northern (Prism Rail),Apr to Jun 1997,75843.0,93.6,1.8
+1,Chiltern Railways (M Trains),Jul to Sep 1997,19175.0,94.8,1.1
+4,Connex South Eastern,Jul to Sep 1997,134817.0,89.7,2.2
+8,Great North Eastern Railway (GNER),Jul to Sep 1997,8885.0,83.8,6.8
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 1997,14230.0,80.4,6.1
+14,LTS Rail or c2c (Prism Rail),Jul to Sep 1997,27228.0,86.7,4.2
+18,Merseyrail Electrics,Jul to Sep 1997,53073.0,91.1,3.3
+20,ScotRail,Jul to Sep 1997,154610.0,93.8,1.6
+23,South West Trains,Jul to Sep 1997,136155.0,91.0,1.2
+46,Anglia Railways (GB Railways),Jul to Sep 1997,19967.0,89.9,2.1
+48,Valley Lines (Prism Rail),Jul to Sep 1997,26093.0,91.6,1.0
+49,Central Trains,Jul to Sep 1997,96496.0,89.5,2.4
+50,Gatwick Express,Jul to Sep 1997,15050.0,87.2,1.0
+51,First Great Eastern,Jul to Sep 1997,56801.0,93.0,1.2
+55,Virgin Cross Country,Jul to Sep 1997,8787.0,82.6,7.6
+57,Great Western,Jul to Sep 1997,12594.0,78.2,8.3
+58,Island Line [note 6],Jul to Sep 1997,5717.0,93.6,0.7
+59,Midland Mainline,Jul to Sep 1997,5430.0,86.0,3.6
+60,Connex South Central,Jul to Sep 1997,138520.0,87.6,3.7
+63,Silverlink,Jul to Sep 1997,49780.0,89.6,3.6
+65,North Western Trains,Jul to Sep 1997,114543.0,91.9,2.2
+67,Northern Spirit,Jul to Sep 1997,128274.0,88.9,3.2
+69,Wales and West (Prism Rail),Jul to Sep 1997,49775.0,87.7,2.4
+71,Thames Trains,Jul to Sep 1997,60261.0,91.8,1.0
+72,Thameslink,Jul to Sep 1997,42673.0,90.9,2.6
+77,West Anglia Great Northern (Prism Rail),Jul to Sep 1997,75788.0,92.8,2.1
+1,Chiltern Railways (M Trains),Oct to Dec 1997,20136.0,88.6,1.8
+4,Connex South Eastern,Oct to Dec 1997,131394.0,80.8,4.2
+8,Great North Eastern Railway (GNER),Oct to Dec 1997,8346.0,82.6,6.2
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 1997,13910.0,74.4,9.4
+14,LTS Rail or c2c (Prism Rail),Oct to Dec 1997,26824.0,86.9,3.7
+18,Merseyrail Electrics,Oct to Dec 1997,52672.0,89.4,3.4
+20,ScotRail,Oct to Dec 1997,150907.0,92.9,1.5
+23,South West Trains,Oct to Dec 1997,131871.0,83.3,2.5
+46,Anglia Railways (GB Railways),Oct to Dec 1997,19965.0,86.1,2.5
+48,Valley Lines (Prism Rail),Oct to Dec 1997,24813.0,83.0,1.8
+49,Central Trains,Oct to Dec 1997,94238.0,85.3,4.0
+50,Gatwick Express,Oct to Dec 1997,14680.0,88.1,0.4
+51,First Great Eastern,Oct to Dec 1997,55232.0,84.0,2.5
+55,Virgin Cross Country,Oct to Dec 1997,8583.0,79.0,9.6
+57,Great Western,Oct to Dec 1997,11921.0,76.5,8.8
+58,Island Line [note 6],Oct to Dec 1997,5376.0,95.5,0.4
+59,Midland Mainline,Oct to Dec 1997,5317.0,85.4,4.3
+60,Connex South Central,Oct to Dec 1997,130198.0,86.9,2.7
+63,Silverlink,Oct to Dec 1997,47414.0,84.4,5.4
+65,North Western Trains,Oct to Dec 1997,110213.0,87.1,3.8
+67,Northern Spirit,Oct to Dec 1997,124540.0,86.8,3.1
+69,Wales and West (Prism Rail),Oct to Dec 1997,46015.0,84.8,3.3
+71,Thames Trains,Oct to Dec 1997,58178.0,88.3,1.8
+72,Thameslink,Oct to Dec 1997,41209.0,87.3,3.4
+77,West Anglia Great Northern (Prism Rail),Oct to Dec 1997,74109.0,87.7,3.0
+1,Chiltern Railways (M Trains),Jan to Mar 1998,20645.0,89.8,1.1
+4,Connex South Eastern,Jan to Mar 1998,132390.0,88.0,2.7
+8,Great North Eastern Railway (GNER),Jan to Mar 1998,8360.0,85.4,6.0
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 1998,13802.0,83.1,5.7
+14,LTS Rail or c2c (Prism Rail),Jan to Mar 1998,26442.0,90.5,4.0
+18,Merseyrail Electrics,Jan to Mar 1998,47055.0,92.5,2.7
+20,ScotRail,Jan to Mar 1998,151171.0,94.9,1.2
+23,South West Trains,Jan to Mar 1998,132306.0,91.2,1.0
+46,Anglia Railways (GB Railways),Jan to Mar 1998,19982.0,92.7,1.3
+48,Valley Lines (Prism Rail),Jan to Mar 1998,24409.0,84.6,1.9
+49,Central Trains,Jan to Mar 1998,93805.0,89.5,2.7
+50,Gatwick Express,Jan to Mar 1998,14043.0,92.3,0.6
+51,First Great Eastern,Jan to Mar 1998,55193.0,94.0,0.9
+55,Virgin Cross Country,Jan to Mar 1998,8531.0,82.9,7.9
+57,Great Western,Jan to Mar 1998,12474.0,71.1,11.3
+58,Island Line [note 6],Jan to Mar 1998,5250.0,96.5,0.5
+59,Midland Mainline,Jan to Mar 1998,5297.0,88.2,3.3
+60,Connex South Central,Jan to Mar 1998,130584.0,92.5,1.7
+63,Silverlink,Jan to Mar 1998,47695.0,89.2,3.6
+65,North Western Trains,Jan to Mar 1998,109787.0,91.1,2.7
+67,Northern Spirit,Jan to Mar 1998,126362.0,91.7,1.9
+69,Wales and West (Prism Rail),Jan to Mar 1998,46104.0,85.8,3.2
+71,Thames Trains,Jan to Mar 1998,59340.0,90.1,2.0
+72,Thameslink,Jan to Mar 1998,41125.0,91.9,2.4
+77,West Anglia Great Northern (Prism Rail),Jan to Mar 1998,74056.0,93.6,1.8
+1,Chiltern Railways (M Trains),Apr to Jun 1998,20830.0,87.7,1.6
+4,Connex South Eastern,Apr to Jun 1998,130282.0,90.0,2.1
+8,Great North Eastern Railway (GNER),Apr to Jun 1998,8891.0,83.0,7.5
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 1998,14335.0,81.3,7.4
+14,LTS Rail or c2c (Prism Rail),Apr to Jun 1998,26617.0,91.1,3.1
+18,Merseyrail Electrics,Apr to Jun 1998,52051.0,91.6,3.9
+20,ScotRail,Apr to Jun 1998,153717.0,95.7,1.0
+23,South West Trains,Apr to Jun 1998,136162.0,87.3,1.9
+46,Anglia Railways (GB Railways),Apr to Jun 1998,20410.0,91.8,1.8
+48,Valley Lines (Prism Rail),Apr to Jun 1998,25824.0,81.7,3.8
+49,Central Trains,Apr to Jun 1998,97870.0,87.2,3.1
+50,Gatwick Express,Apr to Jun 1998,14761.0,91.0,0.5
+51,First Great Eastern,Apr to Jun 1998,57312.0,93.6,1.2
+55,Virgin Cross Country,Apr to Jun 1998,9204.0,78.8,10.1
+56,First Great Western,Apr to Jun 1998,12576.0,75.8,8.0
+58,Island Line [note 6],Apr to Jun 1998,5657.0,96.1,0.3
+59,Midland Mainline,Apr to Jun 1998,5381.0,86.7,2.8
+60,Connex South Central,Apr to Jun 1998,133438.0,91.9,1.6
+63,Silverlink,Apr to Jun 1998,48636.0,87.7,4.6
+64,First North Western,Apr to Jun 1998,115243.0,87.9,4.0
+67,Northern Spirit,Apr to Jun 1998,126400.0,91.8,1.8
+69,Wales and West (Prism Rail),Apr to Jun 1998,47925.0,83.7,4.5
+71,Thames Trains,Apr to Jun 1998,60512.0,85.9,2.6
+72,Thameslink,Apr to Jun 1998,43839.0,92.1,2.1
+77,West Anglia Great Northern (Prism Rail),Apr to Jun 1998,75595.0,93.6,2.2
+1,Chiltern Railways (M Trains),Jul to Sep 1998,21199.0,87.3,1.9
+4,Connex South Eastern,Jul to Sep 1998,131866.0,89.8,1.9
+8,Great North Eastern Railway (GNER),Jul to Sep 1998,9458.0,84.3,6.4
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 1998,14897.0,80.0,6.5
+14,LTS Rail or c2c (Prism Rail),Jul to Sep 1998,27782.0,91.1,3.3
+18,Merseyrail Electrics,Jul to Sep 1998,52078.0,93.8,2.4
+20,ScotRail,Jul to Sep 1998,159697.0,94.0,1.7
+23,South West Trains,Jul to Sep 1998,137962.0,87.3,2.4
+46,Anglia Railways (GB Railways),Jul to Sep 1998,20895.0,91.2,1.4
+48,Valley Lines (Prism Rail),Jul to Sep 1998,27579.0,82.3,4.5
+49,Central Trains,Jul to Sep 1998,102912.0,84.4,4.3
+50,Gatwick Express,Jul to Sep 1998,15069.0,85.7,1.1
+51,First Great Eastern,Jul to Sep 1998,63071.0,93.2,1.0
+55,Virgin Cross Country,Jul to Sep 1998,10132.0,73.9,12.0
+56,First Great Western,Jul to Sep 1998,14462.0,81.4,5.7
+58,Island Line [note 6],Jul to Sep 1998,5717.0,90.2,0.4
+59,Midland Mainline,Jul to Sep 1998,5437.0,88.4,2.9
+60,Connex South Central,Jul to Sep 1998,145232.0,89.5,2.6
+63,Silverlink,Jul to Sep 1998,50793.0,84.0,5.4
+64,First North Western,Jul to Sep 1998,121460.0,86.0,4.2
+67,Northern Spirit,Jul to Sep 1998,126757.0,90.1,2.4
+69,Wales and West (Prism Rail),Jul to Sep 1998,49878.0,82.8,3.8
+71,Thames Trains,Jul to Sep 1998,64258.0,86.5,2.8
+72,Thameslink,Jul to Sep 1998,46092.0,91.7,2.4
+77,West Anglia Great Northern (Prism Rail),Jul to Sep 1998,78362.0,92.8,2.7
+1,Chiltern Railways (M Trains),Oct to Dec 1998,20698.0,84.7,1.1
+4,Connex South Eastern,Oct to Dec 1998,129605.0,77.7,3.3
+8,Great North Eastern Railway (GNER),Oct to Dec 1998,9012.0,83.6,7.1
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 1998,14666.0,68.5,10.4
+14,LTS Rail or c2c (Prism Rail),Oct to Dec 1998,27289.0,90.5,2.4
+18,Merseyrail Electrics,Oct to Dec 1998,49248.0,89.1,3.1
+20,ScotRail,Oct to Dec 1998,157380.0,89.5,3.3
+23,South West Trains,Oct to Dec 1998,134909.0,79.7,2.7
+46,Anglia Railways (GB Railways),Oct to Dec 1998,20221.0,88.4,2.0
+48,Valley Lines (Prism Rail),Oct to Dec 1998,25717.0,72.7,4.0
+49,Central Trains,Oct to Dec 1998,99954.0,77.2,5.7
+50,Gatwick Express,Oct to Dec 1998,14581.0,82.4,0.7
+51,First Great Eastern,Oct to Dec 1998,61501.0,89.2,1.1
+55,Virgin Cross Country,Oct to Dec 1998,9887.0,66.4,16.3
+56,First Great Western,Oct to Dec 1998,14308.0,82.7,5.4
+58,Island Line [note 6],Oct to Dec 1998,5408.0,95.8,0.4
+59,Midland Mainline,Oct to Dec 1998,5359.0,79.6,6.3
+60,Connex South Central,Oct to Dec 1998,142656.0,83.8,3.1
+63,Silverlink,Oct to Dec 1998,49505.0,78.3,5.2
+64,First North Western,Oct to Dec 1998,116253.0,84.7,3.1
+67,Northern Spirit,Oct to Dec 1998,122084.0,85.8,3.0
+69,Wales and West (Prism Rail),Oct to Dec 1998,47253.0,83.3,4.1
+71,Thames Trains,Oct to Dec 1998,63177.0,82.5,2.8
+72,Thameslink,Oct to Dec 1998,44708.0,82.6,4.4
+77,West Anglia Great Northern (Prism Rail),Oct to Dec 1998,79098.0,86.0,4.4
+1,Chiltern Railways (M Trains),Jan to Mar 1999,20392.0,90.8,0.9
+4,Connex South Eastern,Jan to Mar 1999,129850.0,88.4,1.8
+8,Great North Eastern Railway (GNER),Jan to Mar 1999,8831.0,87.5,4.8
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 1999,14515.0,78.1,7.3
+14,LTS Rail or c2c (Prism Rail),Jan to Mar 1999,27197.0,91.3,2.9
+18,Merseyrail Electrics,Jan to Mar 1999,49710.0,93.4,2.0
+20,ScotRail,Jan to Mar 1999,156016.0,93.0,1.7
+23,South West Trains,Jan to Mar 1999,133603.0,89.3,1.5
+46,Anglia Railways (GB Railways),Jan to Mar 1999,19783.0,91.5,1.7
+48,Valley Lines (Prism Rail),Jan to Mar 1999,26362.0,85.2,3.6
+49,Central Trains,Jan to Mar 1999,98096.0,86.1,3.3
+50,Gatwick Express,Jan to Mar 1999,14366.0,87.6,0.9
+51,First Great Eastern,Jan to Mar 1999,61021.0,92.2,1.1
+55,Virgin Cross Country,Jan to Mar 1999,9756.0,75.3,11.0
+56,First Great Western,Jan to Mar 1999,14405.0,85.1,5.7
+58,Island Line [note 6],Jan to Mar 1999,5218.0,96.4,0.5
+59,Midland Mainline,Jan to Mar 1999,5362.0,87.9,3.9
+60,Connex South Central,Jan to Mar 1999,140814.0,90.4,2.0
+63,Silverlink,Jan to Mar 1999,49469.0,83.7,4.1
+64,First North Western,Jan to Mar 1999,114914.0,91.6,1.7
+67,Northern Spirit,Jan to Mar 1999,120336.0,89.9,2.9
+69,Wales and West (Prism Rail),Jan to Mar 1999,46109.0,88.5,2.7
+71,Thames Trains,Jan to Mar 1999,64568.0,89.9,1.4
+72,Thameslink,Jan to Mar 1999,44459.0,90.7,2.1
+77,West Anglia Great Northern (Prism Rail),Jan to Mar 1999,77809.0,92.3,2.5
+1,Chiltern Railways (M Trains),Apr to Jun 1999,21566.0,91.3,1.0
+4,Connex South Eastern,Apr to Jun 1999,129602.0,89.8,1.7
+8,Great North Eastern Railway (GNER),Apr to Jun 1999,9168.0,86.0,5.8
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 1999,15115.0,82.2,6.2
+14,LTS Rail or c2c (Prism Rail),Apr to Jun 1999,27027.0,91.2,2.8
+18,Merseyrail Electrics,Apr to Jun 1999,51480.0,92.8,2.8
+20,ScotRail,Apr to Jun 1999,159189.0,95.0,1.3
+23,South West Trains,Apr to Jun 1999,137597.0,88.9,2.3
+46,Anglia Railways (GB Railways),Apr to Jun 1999,21019.0,92.7,1.4
+48,Valley Lines (Prism Rail),Apr to Jun 1999,27731.0,88.7,2.5
+49,Central Trains,Apr to Jun 1999,101936.0,88.2,2.6
+50,Gatwick Express,Apr to Jun 1999,14545.0,89.2,0.8
+51,First Great Eastern,Apr to Jun 1999,61910.0,93.5,1.0
+55,Virgin Cross Country,Apr to Jun 1999,9970.0,80.0,9.5
+56,First Great Western,Apr to Jun 1999,14683.0,87.4,4.8
+58,Island Line [note 6],Apr to Jun 1999,5792.0,96.9,0.3
+59,Midland Mainline,Apr to Jun 1999,7505.0,87.2,2.9
+60,Connex South Central,Apr to Jun 1999,141293.0,92.6,1.3
+63,Silverlink,Apr to Jun 1999,50049.0,88.4,2.8
+64,First North Western,Apr to Jun 1999,119110.0,93.1,1.4
+67,Northern Spirit,Apr to Jun 1999,125022.0,89.5,3.0
+69,Wales and West (Prism Rail),Apr to Jun 1999,47090.0,87.9,2.8
+71,Thames Trains,Apr to Jun 1999,66656.0,91.8,1.2
+72,Thameslink,Apr to Jun 1999,45544.0,89.5,2.7
+77,West Anglia Great Northern (Prism Rail),Apr to Jun 1999,78479.0,93.3,1.9
+1,Chiltern Railways (M Trains),Jul to Sep 1999,21229.0,91.8,1.4
+4,Connex South Eastern,Jul to Sep 1999,134619.0,87.4,1.4
+8,Great North Eastern Railway (GNER),Jul to Sep 1999,9580.0,86.8,4.8
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 1999,15807.0,82.8,5.6
+14,LTS Rail or c2c (Prism Rail),Jul to Sep 1999,28009.0,88.8,2.9
+18,Merseyrail Electrics,Jul to Sep 1999,52288.0,89.4,4.2
+20,ScotRail,Jul to Sep 1999,162785.0,94.3,1.4
+23,South West Trains,Jul to Sep 1999,140337.0,87.7,2.5
+46,Anglia Railways (GB Railways),Jul to Sep 1999,22424.0,92.0,1.5
+48,Valley Lines (Prism Rail),Jul to Sep 1999,28980.0,84.6,2.7
+49,Central Trains,Jul to Sep 1999,103620.0,84.3,3.8
+50,Gatwick Express,Jul to Sep 1999,14966.0,86.4,1.1
+51,First Great Eastern,Jul to Sep 1999,65336.0,94.0,0.8
+55,Virgin Cross Country,Jul to Sep 1999,9876.0,78.8,10.2
+56,First Great Western,Jul to Sep 1999,14824.0,85.5,5.2
+58,Island Line [note 6],Jul to Sep 1999,5730.0,94.4,0.4
+59,Midland Mainline,Jul to Sep 1999,11110.0,83.2,5.1
+60,Connex South Central,Jul to Sep 1999,145815.0,90.5,1.9
+63,Silverlink,Jul to Sep 1999,51556.0,86.5,3.4
+64,First North Western,Jul to Sep 1999,121602.0,91.7,1.8
+67,Northern Spirit,Jul to Sep 1999,127149.0,90.8,1.8
+69,Wales and West (Prism Rail),Jul to Sep 1999,47418.0,87.0,3.4
+71,Thames Trains,Jul to Sep 1999,65250.0,90.6,1.2
+72,Thameslink,Jul to Sep 1999,45742.0,87.4,2.8
+77,West Anglia Great Northern (Prism Rail),Jul to Sep 1999,80163.0,91.8,2.1
+1,Chiltern Railways (M Trains),Oct to Dec 1999,20875.0,85.4,1.7
+4,Connex South Eastern,Oct to Dec 1999,132734.0,76.2,3.5
+8,Great North Eastern Railway (GNER),Oct to Dec 1999,9212.0,84.5,6.5
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 1999,15464.0,77.9,7.3
+14,LTS Rail or c2c (Prism Rail),Oct to Dec 1999,27141.0,81.3,4.0
+18,Merseyrail Electrics,Oct to Dec 1999,50767.0,80.5,5.4
+20,ScotRail,Oct to Dec 1999,162761.0,87.3,2.9
+23,South West Trains,Oct to Dec 1999,137321.0,72.6,6.0
+46,Anglia Railways (GB Railways),Oct to Dec 1999,21198.0,86.5,2.5
+48,Valley Lines (Prism Rail),Oct to Dec 1999,28245.0,81.4,3.0
+49,Central Trains,Oct to Dec 1999,101665.0,78.3,5.2
+50,Gatwick Express,Oct to Dec 1999,14231.0,79.4,0.8
+51,First Great Eastern,Oct to Dec 1999,63122.0,86.4,2.1
+55,Virgin Cross Country,Oct to Dec 1999,9636.0,72.8,13.4
+56,First Great Western,Oct to Dec 1999,13843.0,81.5,7.0
+58,Island Line [note 6],Oct to Dec 1999,5632.0,95.7,0.9
+59,Midland Mainline,Oct to Dec 1999,10849.0,83.8,3.9
+60,Connex South Central,Oct to Dec 1999,141293.0,79.6,3.9
+63,Silverlink,Oct to Dec 1999,49889.0,83.7,3.5
+64,First North Western,Oct to Dec 1999,117489.0,85.6,2.9
+67,Northern Spirit,Oct to Dec 1999,123321.0,85.2,3.2
+69,Wales and West (Prism Rail),Oct to Dec 1999,43816.0,86.1,3.1
+71,Thames Trains,Oct to Dec 1999,62550.0,84.3,2.4
+72,Thameslink,Oct to Dec 1999,45167.0,79.5,3.5
+77,West Anglia Great Northern (Prism Rail),Oct to Dec 1999,80624.0,85.9,2.8
+1,Chiltern Railways (M Trains),Jan to Mar 2000,21041.0,91.2,0.8
+4,Connex South Eastern,Jan to Mar 2000,134043.0,86.1,2.9
+8,Great North Eastern Railway (GNER),Jan to Mar 2000,9175.0,89.7,3.9
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2000,15570.0,84.1,6.0
+14,LTS Rail or c2c (Prism Rail),Jan to Mar 2000,27540.0,90.7,2.4
+18,Merseyrail Electrics,Jan to Mar 2000,50490.0,85.3,5.6
+20,ScotRail,Jan to Mar 2000,162877.0,91.6,2.5
+23,South West Trains,Jan to Mar 2000,138121.0,86.4,2.7
+46,Anglia Railways (GB Railways),Jan to Mar 2000,21101.0,92.9,1.4
+48,Valley Lines (Prism Rail),Jan to Mar 2000,28711.0,91.9,1.8
+49,Central Trains,Jan to Mar 2000,101330.0,88.8,2.5
+50,Gatwick Express,Jan to Mar 2000,14384.0,86.9,0.3
+51,First Great Eastern,Jan to Mar 2000,63603.0,93.1,1.3
+55,Virgin Cross Country,Jan to Mar 2000,9679.0,81.6,8.7
+56,First Great Western,Jan to Mar 2000,14422.0,85.8,5.4
+58,Island Line [note 6],Jan to Mar 2000,5687.0,92.6,0.6
+59,Midland Mainline,Jan to Mar 2000,10860.0,89.0,3.0
+60,Connex South Central,Jan to Mar 2000,126557.0,86.8,2.9
+63,Silverlink,Jan to Mar 2000,51052.0,86.2,4.4
+64,First North Western,Jan to Mar 2000,118036.0,91.4,1.9
+67,Northern Spirit,Jan to Mar 2000,123893.0,89.7,2.8
+69,Wales and West (Prism Rail),Jan to Mar 2000,44910.0,90.2,2.2
+71,Thames Trains,Jan to Mar 2000,65504.0,92.0,1.0
+72,Thameslink,Jan to Mar 2000,44834.0,87.4,2.8
+77,West Anglia Great Northern (Prism Rail),Jan to Mar 2000,82979.0,89.5,4.1
+1,Chiltern Railways (M Trains),Apr to Jun 2000,21739.0,90.0,1.0
+4,Connex South Eastern,Apr to Jun 2000,136623.0,84.7,3.0
+8,Great North Eastern Railway (GNER),Apr to Jun 2000,9681.0,84.4,6.3
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2000,15032.0,81.9,5.7
+14,LTS Rail or c2c (Prism Rail),Apr to Jun 2000,27721.0,90.6,2.6
+18,Merseyrail Electrics,Apr to Jun 2000,51696.0,84.1,5.9
+20,ScotRail,Apr to Jun 2000,163250.0,92.0,2.5
+23,South West Trains,Apr to Jun 2000,139827.0,86.8,2.2
+46,Anglia Railways (GB Railways),Apr to Jun 2000,21744.0,89.7,2.6
+48,Valley Lines (Prism Rail),Apr to Jun 2000,28981.0,93.1,1.8
+49,Central Trains,Apr to Jun 2000,103633.0,87.5,3.1
+50,Gatwick Express,Apr to Jun 2000,14184.0,86.3,0.6
+51,First Great Eastern,Apr to Jun 2000,62846.0,93.5,0.7
+55,Virgin Cross Country,Apr to Jun 2000,9883.0,81.3,9.0
+56,First Great Western,Apr to Jun 2000,14572.0,84.9,5.2
+58,Island Line [note 6],Apr to Jun 2000,6028.0,95.7,0.0
+59,Midland Mainline,Apr to Jun 2000,11079.0,86.8,3.7
+60,Connex South Central,Apr to Jun 2000,123805.0,87.6,2.0
+63,Silverlink,Apr to Jun 2000,50478.0,85.7,4.2
+64,First North Western,Apr to Jun 2000,119452.0,90.1,2.1
+67,Northern Spirit,Apr to Jun 2000,125274.0,87.8,3.9
+69,Wales and West (Prism Rail),Apr to Jun 2000,45681.0,89.5,2.1
+71,Thames Trains,Apr to Jun 2000,65792.0,89.2,2.0
+72,Thameslink,Apr to Jun 2000,45190.0,85.6,3.4
+77,West Anglia Great Northern (Prism Rail),Apr to Jun 2000,81016.0,91.0,2.3
+1,Chiltern Railways (M Trains),Jul to Sep 2000,23513.0,87.1,1.2
+4,Connex South Eastern,Jul to Sep 2000,145047.0,83.7,2.7
+8,Great North Eastern Railway (GNER),Jul to Sep 2000,10636.0,77.1,11.1
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2000,14822.0,77.7,8.2
+15,c2c (National Express),Jul to Sep 2000,28318.0,86.9,3.6
+18,Merseyrail Electrics,Jul to Sep 2000,52934.0,86.5,4.3
+20,ScotRail,Jul to Sep 2000,165943.0,92.2,1.7
+23,South West Trains,Jul to Sep 2000,141801.0,83.1,3.3
+46,Anglia Railways (GB Railways),Jul to Sep 2000,23323.0,87.0,2.7
+47,Valley Lines (National Express),Jul to Sep 2000,29931.0,89.4,2.3
+49,Central Trains,Jul to Sep 2000,105872.0,81.5,4.6
+50,Gatwick Express,Jul to Sep 2000,15076.0,88.4,1.5
+51,First Great Eastern,Jul to Sep 2000,65366.0,90.6,1.7
+55,Virgin Cross Country,Jul to Sep 2000,10059.0,71.8,14.4
+56,First Great Western,Jul to Sep 2000,15376.0,84.2,5.0
+58,Island Line [note 6],Jul to Sep 2000,6098.0,93.6,2.2
+59,Midland Mainline,Jul to Sep 2000,11427.0,81.2,6.2
+60,Connex South Central,Jul to Sep 2000,138726.0,86.6,3.0
+63,Silverlink,Jul to Sep 2000,50931.0,83.8,5.6
+64,First North Western,Jul to Sep 2000,122026.0,84.1,3.0
+67,Northern Spirit,Jul to Sep 2000,121128.0,85.3,3.6
+68,Wales and West (National Express),Jul to Sep 2000,47140.0,86.3,2.6
+71,Thames Trains,Jul to Sep 2000,68485.0,88.6,1.5
+72,Thameslink,Jul to Sep 2000,45936.0,84.1,3.4
+76,West Anglia Great Northern (National Express),Jul to Sep 2000,83863.0,89.8,2.4
+1,Chiltern Railways (M Trains),Oct to Dec 2000,22320.0,60.0,5.2
+4,Connex South Eastern,Oct to Dec 2000,138801.0,58.6,9.2
+8,Great North Eastern Railway (GNER),Oct to Dec 2000,7919.0,51.9,26.4
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2000,12193.0,33.3,46.5
+15,c2c (National Express),Oct to Dec 2000,28077.0,79.0,5.2
+18,Merseyrail Electrics,Oct to Dec 2000,50448.0,75.7,7.5
+20,ScotRail,Oct to Dec 2000,159716.0,79.4,4.7
+23,South West Trains,Oct to Dec 2000,136269.0,55.4,10.1
+46,Anglia Railways (GB Railways),Oct to Dec 2000,21368.0,80.3,5.1
+47,Valley Lines (National Express),Oct to Dec 2000,28025.0,77.7,9.0
+49,Central Trains,Oct to Dec 2000,101888.0,62.8,13.9
+50,Gatwick Express,Oct to Dec 2000,13613.0,53.9,11.1
+51,First Great Eastern,Oct to Dec 2000,60329.0,62.4,9.3
+55,Virgin Cross Country,Oct to Dec 2000,8462.0,31.8,49.5
+56,First Great Western,Oct to Dec 2000,13945.0,58.7,20.7
+58,Island Line [note 6],Oct to Dec 2000,5935.0,95.0,2.9
+59,Midland Mainline,Oct to Dec 2000,8043.0,61.0,17.4
+60,Connex South Central,Oct to Dec 2000,138012.0,60.2,9.4
+63,Silverlink,Oct to Dec 2000,48303.0,67.5,10.6
+64,First North Western,Oct to Dec 2000,117662.0,70.9,6.1
+67,Northern Spirit,Oct to Dec 2000,112809.0,64.9,12.8
+68,Wales and West (National Express),Oct to Dec 2000,41811.0,67.8,8.5
+71,Thames Trains,Oct to Dec 2000,65661.0,70.4,6.2
+72,Thameslink,Oct to Dec 2000,33899.0,53.2,15.5
+76,West Anglia Great Northern (National Express),Oct to Dec 2000,75204.0,59.6,9.4
+1,Chiltern Railways (M Trains),Jan to Mar 2001,22544.0,77.8,2.9
+4,Connex South Eastern,Jan to Mar 2001,140493.0,78.5,4.7
+8,Great North Eastern Railway (GNER),Jan to Mar 2001,8943.0,66.5,11.8
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2001,13310.0,51.7,20.6
+15,c2c (National Express),Jan to Mar 2001,27506.0,88.9,2.8
+18,Merseyrail Electrics,Jan to Mar 2001,50960.0,82.3,5.1
+20,ScotRail,Jan to Mar 2001,161010.0,83.2,3.6
+23,South West Trains,Jan to Mar 2001,137972.0,70.0,4.2
+46,Anglia Railways (GB Railways),Jan to Mar 2001,21514.0,81.6,3.1
+47,Valley Lines (National Express),Jan to Mar 2001,28680.0,88.2,3.6
+49,Central Trains,Jan to Mar 2001,100102.0,76.6,5.7
+50,Gatwick Express,Jan to Mar 2001,13861.0,68.0,6.9
+51,First Great Eastern,Jan to Mar 2001,63456.0,75.0,4.0
+55,Virgin Cross Country,Jan to Mar 2001,9323.0,28.5,46.0
+56,First Great Western,Jan to Mar 2001,13997.0,73.1,8.6
+58,Island Line [note 6],Jan to Mar 2001,5627.0,97.6,0.2
+59,Midland Mainline,Jan to Mar 2001,10992.0,69.7,8.8
+60,Connex South Central,Jan to Mar 2001,145101.0,73.5,5.4
+63,Silverlink,Jan to Mar 2001,47485.0,75.6,5.5
+64,First North Western,Jan to Mar 2001,117374.0,79.8,2.9
+67,Northern Spirit,Jan to Mar 2001,117980.0,70.9,8.3
+68,Wales and West (National Express),Jan to Mar 2001,42372.0,74.8,4.0
+71,Thames Trains,Jan to Mar 2001,65439.0,82.8,3.0
+72,Thameslink,Jan to Mar 2001,44036.0,67.8,6.6
+76,West Anglia Great Northern (National Express),Jan to Mar 2001,76772.0,74.0,5.6
+1,Chiltern Railways (M Trains),Apr to Jun 2001,22130.0,86.5,2.1
+4,Connex South Eastern,Apr to Jun 2001,138966.0,86.1,2.3
+8,Great North Eastern Railway (GNER),Apr to Jun 2001,9592.0,68.4,9.5
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2001,14971.0,59.0,13.6
+15,c2c (National Express),Apr to Jun 2001,27196.0,84.0,4.8
+16,Arriva Trains Merseyside,Apr to Jun 2001,51185.0,86.6,3.8
+20,ScotRail,Apr to Jun 2001,163840.0,86.4,2.7
+23,South West Trains,Apr to Jun 2001,135799.0,76.0,3.1
+46,Anglia Railways (GB Railways),Apr to Jun 2001,22876.0,85.1,2.7
+47,Valley Lines (National Express),Apr to Jun 2001,29508.0,88.3,3.2
+49,Central Trains,Apr to Jun 2001,103346.0,76.9,5.9
+50,Gatwick Express,Apr to Jun 2001,14724.0,83.2,4.6
+51,First Great Eastern,Apr to Jun 2001,64011.0,82.9,2.5
+55,Virgin Cross Country,Apr to Jun 2001,10152.0,54.8,21.9
+56,First Great Western,Apr to Jun 2001,15256.0,67.1,9.6
+58,Island Line [note 6],Apr to Jun 2001,6001.0,97.5,0.1
+59,Midland Mainline,Apr to Jun 2001,11265.0,75.0,7.2
+60,Connex South Central,Apr to Jun 2001,143888.0,82.6,2.9
+63,Silverlink,Apr to Jun 2001,49691.0,82.9,3.7
+64,First North Western,Apr to Jun 2001,119103.0,78.8,3.7
+66,Arriva Trains Northern,Apr to Jun 2001,119325.0,76.6,5.7
+68,Wales and West (National Express),Apr to Jun 2001,44264.0,78.2,3.5
+71,Thames Trains,Apr to Jun 2001,67412.0,81.7,2.8
+72,Thameslink,Apr to Jun 2001,41525.0,76.7,3.9
+76,West Anglia Great Northern (National Express),Apr to Jun 2001,81593.0,79.3,3.3
+1,Chiltern Railways (M Trains),Jul to Sep 2001,23048.0,90.8,1.3
+4,Connex South Eastern,Jul to Sep 2001,143226.0,82.6,2.8
+8,Great North Eastern Railway (GNER),Jul to Sep 2001,10035.0,73.5,9.9
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2001,15048.0,71.7,10.0
+15,c2c (National Express),Jul to Sep 2001,23259.0,78.8,6.5
+16,Arriva Trains Merseyside,Jul to Sep 2001,52785.0,85.3,4.0
+20,ScotRail,Jul to Sep 2001,166689.0,83.2,3.1
+23,South West Trains,Jul to Sep 2001,143223.0,72.3,3.7
+46,Anglia Railways (GB Railways),Jul to Sep 2001,24076.0,83.6,2.5
+47,Valley Lines (National Express),Jul to Sep 2001,30481.0,85.9,3.9
+49,Central Trains,Jul to Sep 2001,105552.0,75.1,6.0
+50,Gatwick Express,Jul to Sep 2001,14105.0,79.3,5.5
+51,First Great Eastern,Jul to Sep 2001,66089.0,85.6,1.8
+55,Virgin Cross Country,Jul to Sep 2001,11812.0,63.2,19.3
+56,First Great Western,Jul to Sep 2001,16438.0,69.4,9.8
+58,Island Line [note 6],Jul to Sep 2001,6103.0,94.9,0.1
+59,Midland Mainline,Jul to Sep 2001,11386.0,73.3,6.6
+61,South Central,Jul to Sep 2001,149976.0,79.2,3.6
+63,Silverlink,Jul to Sep 2001,51021.0,81.6,4.6
+64,First North Western,Jul to Sep 2001,121324.0,78.6,4.4
+66,Arriva Trains Northern,Jul to Sep 2001,121493.0,74.3,8.5
+68,Wales and West (National Express),Jul to Sep 2001,46109.0,78.7,4.2
+71,Thames Trains,Jul to Sep 2001,67992.0,77.7,3.3
+72,Thameslink,Jul to Sep 2001,38847.0,73.7,3.6
+76,West Anglia Great Northern (National Express),Jul to Sep 2001,84341.0,78.2,5.6
+1,Chiltern Railways (M Trains),Oct to Dec 2001,22581.0,90.6,1.5
+4,Connex South Eastern,Oct to Dec 2001,139619.0,68.4,4.7
+8,Great North Eastern Railway (GNER),Oct to Dec 2001,9729.0,68.8,11.5
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2001,14554.0,66.2,12.9
+15,c2c (National Express),Oct to Dec 2001,21757.0,75.0,5.1
+16,Arriva Trains Merseyside,Oct to Dec 2001,50178.0,73.7,4.9
+20,ScotRail,Oct to Dec 2001,162070.0,78.6,3.5
+23,South West Trains,Oct to Dec 2001,135442.0,60.4,4.1
+42,Wales and Borders,Oct to Dec 2001,38626.0,73.5,6.5
+46,Anglia Railways (GB Railways),Oct to Dec 2001,23374.0,81.2,3.2
+49,Central Trains,Oct to Dec 2001,98938.0,67.8,7.3
+50,Gatwick Express,Oct to Dec 2001,13352.0,78.5,2.2
+51,First Great Eastern,Oct to Dec 2001,64268.0,81.1,2.8
+55,Virgin Cross Country,Oct to Dec 2001,11462.0,59.0,22.3
+56,First Great Western,Oct to Dec 2001,16093.0,73.0,8.5
+58,Island Line [note 6],Oct to Dec 2001,5974.0,98.2,0.1
+59,Midland Mainline,Oct to Dec 2001,11094.0,71.4,7.5
+61,South Central,Oct to Dec 2001,143030.0,68.0,4.3
+63,Silverlink,Oct to Dec 2001,51343.0,80.8,3.9
+64,First North Western,Oct to Dec 2001,117558.0,73.0,4.4
+66,Arriva Trains Northern,Oct to Dec 2001,110273.0,71.5,5.6
+71,Thames Trains,Oct to Dec 2001,66231.0,77.0,3.9
+72,Thameslink,Oct to Dec 2001,38217.0,61.2,6.3
+75,Wessex Trains,Oct to Dec 2001,25891.0,78.6,3.8
+76,West Anglia Great Northern (National Express),Oct to Dec 2001,81641.0,65.9,7.0
+1,Chiltern Railways (M Trains),Jan to Mar 2002,22895.0,89.5,2.2
+4,Connex South Eastern,Jan to Mar 2002,137055.0,83.6,2.4
+8,Great North Eastern Railway (GNER),Jan to Mar 2002,9709.0,69.1,12.4
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2002,14663.0,77.9,9.5
+15,c2c (National Express),Jan to Mar 2002,27306.0,88.7,3.2
+16,Arriva Trains Merseyside,Jan to Mar 2002,50009.0,79.3,4.8
+20,ScotRail,Jan to Mar 2002,110037.0,79.4,4.5
+23,South West Trains,Jan to Mar 2002,132120.0,70.9,3.7
+42,Wales and Borders,Jan to Mar 2002,44868.0,83.0,4.5
+46,Anglia Railways (GB Railways),Jan to Mar 2002,23071.0,84.5,2.8
+49,Central Trains,Jan to Mar 2002,96309.0,76.9,4.8
+50,Gatwick Express,Jan to Mar 2002,11854.0,83.8,1.8
+51,First Great Eastern,Jan to Mar 2002,63568.0,91.1,2.2
+55,Virgin Cross Country,Jan to Mar 2002,11317.0,72.2,14.7
+56,First Great Western,Jan to Mar 2002,16207.0,76.6,8.3
+58,Island Line [note 6],Jan to Mar 2002,5656.0,96.1,0.1
+59,Midland Mainline,Jan to Mar 2002,11027.0,77.3,5.6
+61,South Central,Jan to Mar 2002,138332.0,80.8,2.2
+63,Silverlink,Jan to Mar 2002,50906.0,86.4,3.7
+64,First North Western,Jan to Mar 2002,116791.0,83.8,2.8
+66,Arriva Trains Northern,Jan to Mar 2002,100836.0,81.0,3.3
+71,Thames Trains,Jan to Mar 2002,66052.0,84.4,2.0
+72,Thameslink,Jan to Mar 2002,37719.0,75.4,5.2
+75,Wessex Trains,Jan to Mar 2002,29684.0,83.7,3.5
+76,West Anglia Great Northern (National Express),Jan to Mar 2002,80721.0,75.5,5.3
+1,Chiltern Railways (M Trains),Apr to Jun 2002,23296.0,89.6,1.9
+4,Connex South Eastern,Apr to Jun 2002,138461.0,84.8,2.5
+8,Great North Eastern Railway (GNER),Apr to Jun 2002,9932.0,72.0,8.7
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2002,14996.0,76.9,8.3
+15,c2c (National Express),Apr to Jun 2002,27579.0,88.1,4.2
+16,Arriva Trains Merseyside,Apr to Jun 2002,51588.0,88.5,2.7
+20,ScotRail,Apr to Jun 2002,127821.0,85.9,2.4
+23,South West Trains,Apr to Jun 2002,142500.0,74.8,3.8
+42,Wales and Borders,Apr to Jun 2002,46267.0,82.6,3.6
+46,Anglia Railways (GB Railways),Apr to Jun 2002,23653.0,84.2,2.7
+49,Central Trains,Apr to Jun 2002,100140.0,77.5,4.6
+50,Gatwick Express,Apr to Jun 2002,12362.0,87.0,2.3
+51,First Great Eastern,Apr to Jun 2002,64511.0,90.6,1.7
+55,Virgin Cross Country,Apr to Jun 2002,12251.0,68.6,15.7
+56,First Great Western,Apr to Jun 2002,16284.0,76.5,6.1
+58,Island Line [note 6],Apr to Jun 2002,5980.0,96.9,0.2
+59,Midland Mainline,Apr to Jun 2002,11365.0,83.3,3.9
+61,South Central,Apr to Jun 2002,144147.0,84.8,2.1
+63,Silverlink,Apr to Jun 2002,52164.0,85.6,4.0
+64,First North Western,Apr to Jun 2002,116802.0,83.0,3.0
+66,Arriva Trains Northern,Apr to Jun 2002,111216.0,83.8,3.1
+71,Thames Trains,Apr to Jun 2002,67060.0,83.8,2.0
+72,Thameslink,Apr to Jun 2002,38328.0,80.8,3.3
+75,Wessex Trains,Apr to Jun 2002,31462.0,83.5,3.2
+76,West Anglia Great Northern (National Express),Apr to Jun 2002,80696.0,79.4,4.4
+1,Chiltern Railways (M Trains),Jul to Sep 2002,23422.0,88.2,2.0
+4,Connex South Eastern,Jul to Sep 2002,138917.0,83.9,2.8
+8,Great North Eastern Railway (GNER),Jul to Sep 2002,10416.0,71.5,9.5
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2002,14978.0,67.9,11.1
+15,c2c (National Express),Jul to Sep 2002,28297.0,84.6,6.6
+16,Arriva Trains Merseyside,Jul to Sep 2002,52344.0,93.6,2.7
+20,ScotRail,Jul to Sep 2002,153739.0,81.0,5.8
+23,South West Trains,Jul to Sep 2002,143829.0,75.7,3.8
+42,Wales and Borders,Jul to Sep 2002,47336.0,80.1,3.8
+46,Anglia Railways (GB Railways),Jul to Sep 2002,24400.0,82.7,3.5
+49,Central Trains,Jul to Sep 2002,102516.0,70.8,6.7
+50,Gatwick Express,Jul to Sep 2002,12637.0,86.1,2.0
+51,First Great Eastern,Jul to Sep 2002,66173.0,89.5,2.3
+55,Virgin Cross Country,Jul to Sep 2002,14369.0,66.7,17.1
+56,First Great Western,Jul to Sep 2002,16475.0,73.7,7.8
+58,Island Line [note 6],Jul to Sep 2002,6091.0,95.6,0.2
+59,Midland Mainline,Jul to Sep 2002,11449.0,79.5,5.9
+61,South Central,Jul to Sep 2002,149263.0,81.6,2.4
+63,Silverlink,Jul to Sep 2002,53219.0,84.4,4.5
+64,First North Western,Jul to Sep 2002,110357.0,78.8,3.8
+66,Arriva Trains Northern,Jul to Sep 2002,118019.0,79.9,4.6
+71,Thames Trains,Jul to Sep 2002,67932.0,79.9,3.1
+72,Thameslink,Jul to Sep 2002,38869.0,75.4,5.4
+75,Wessex Trains,Jul to Sep 2002,33228.0,81.3,3.5
+76,West Anglia Great Northern (National Express),Jul to Sep 2002,83277.0,82.3,3.5
+1,Chiltern Railways (M Trains),Oct to Dec 2002,24733.0,84.8,4.7
+4,Connex South Eastern,Oct to Dec 2002,135232.0,71.9,4.3
+8,Great North Eastern Railway (GNER),Oct to Dec 2002,10099.0,64.7,15.6
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2002,14301.0,71.4,11.5
+15,c2c (National Express),Oct to Dec 2002,26836.0,81.6,4.7
+16,Arriva Trains Merseyside,Oct to Dec 2002,50520.0,90.5,4.0
+20,ScotRail,Oct to Dec 2002,157739.0,78.5,3.5
+23,South West Trains,Oct to Dec 2002,140147.0,65.0,5.7
+42,Wales and Borders,Oct to Dec 2002,43626.0,72.8,6.4
+46,Anglia Railways (GB Railways),Oct to Dec 2002,25231.0,77.8,5.4
+49,Central Trains,Oct to Dec 2002,101181.0,61.2,11.2
+50,Gatwick Express,Oct to Dec 2002,12000.0,74.7,5.0
+51,First Great Eastern,Oct to Dec 2002,64597.0,85.4,3.2
+55,Virgin Cross Country,Oct to Dec 2002,17954.0,47.0,33.8
+56,First Great Western,Oct to Dec 2002,15840.0,62.1,15.3
+58,Island Line [note 6],Oct to Dec 2002,5792.0,97.0,0.5
+59,Midland Mainline,Oct to Dec 2002,11161.0,62.1,16.1
+61,South Central,Oct to Dec 2002,145649.0,66.3,4.9
+63,Silverlink,Oct to Dec 2002,52029.0,81.3,4.6
+64,First North Western,Oct to Dec 2002,99676.0,73.9,4.8
+66,Arriva Trains Northern,Oct to Dec 2002,113632.0,75.8,3.7
+71,Thames Trains,Oct to Dec 2002,65787.0,73.7,5.2
+72,Thameslink,Oct to Dec 2002,37935.0,63.9,10.2
+75,Wessex Trains,Oct to Dec 2002,30729.0,75.5,6.4
+76,West Anglia Great Northern (National Express),Oct to Dec 2002,81132.0,72.4,5.3
+1,Chiltern Railways (M Trains),Jan to Mar 2003,25167.0,90.8,1.8
+4,Connex South Eastern,Jan to Mar 2003,135432.0,79.8,3.5
+8,Great North Eastern Railway (GNER),Jan to Mar 2003,10546.0,74.9,8.7
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2003,14232.0,77.9,8.5
+15,c2c (National Express),Jan to Mar 2003,27008.0,91.1,2.2
+16,Arriva Trains Merseyside,Jan to Mar 2003,50353.0,93.3,2.4
+20,ScotRail,Jan to Mar 2003,160150.0,83.8,2.5
+23,South West Trains,Jan to Mar 2003,139933.0,72.3,4.3
+42,Wales and Borders,Jan to Mar 2003,46124.0,83.9,3.4
+46,Anglia Railways (GB Railways),Jan to Mar 2003,25160.0,85.1,2.7
+49,Central Trains,Jan to Mar 2003,98746.0,72.9,5.7
+50,Gatwick Express,Jan to Mar 2003,13116.0,80.3,2.5
+51,First Great Eastern,Jan to Mar 2003,64610.0,87.9,2.6
+55,Virgin Cross Country,Jan to Mar 2003,18074.0,67.7,15.6
+56,First Great Western,Jan to Mar 2003,15756.0,75.2,7.4
+58,Island Line [note 6],Jan to Mar 2003,5758.0,98.0,0.4
+59,Midland Mainline,Jan to Mar 2003,11104.0,69.1,8.0
+61,South Central,Jan to Mar 2003,144911.0,76.0,3.7
+63,Silverlink,Jan to Mar 2003,51517.0,84.2,4.5
+64,First North Western,Jan to Mar 2003,112248.0,85.9,2.8
+66,Arriva Trains Northern,Jan to Mar 2003,117183.0,82.2,3.0
+71,Thames Trains,Jan to Mar 2003,65697.0,79.2,3.0
+72,Thameslink,Jan to Mar 2003,36325.0,72.2,6.8
+75,Wessex Trains,Jan to Mar 2003,30457.0,84.2,3.0
+76,West Anglia Great Northern (National Express),Jan to Mar 2003,81542.0,80.5,4.2
+1,Chiltern Railways (M Trains),Apr to Jun 2003,24254.0,90.9,2.0
+4,Connex South Eastern,Apr to Jun 2003,135056.0,84.0,2.8
+8,Great North Eastern Railway (GNER),Apr to Jun 2003,10508.0,78.2,6.9
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2003,14332.0,77.9,8.6
+15,c2c (National Express),Apr to Jun 2003,27493.0,87.0,5.6
+16,Arriva Trains Merseyside,Apr to Jun 2003,51265.0,94.6,2.4
+20,ScotRail,Apr to Jun 2003,165057.0,87.2,2.0
+23,South West Trains,Apr to Jun 2003,142586.0,77.9,3.5
+42,Wales and Borders,Apr to Jun 2003,47085.0,84.6,3.3
+46,Anglia Railways (GB Railways),Apr to Jun 2003,25623.0,88.6,2.0
+49,Central Trains,Apr to Jun 2003,101594.0,76.2,4.8
+50,Gatwick Express,Apr to Jun 2003,13929.0,87.7,1.7
+51,First Great Eastern,Apr to Jun 2003,64496.0,92.0,1.3
+55,Virgin Cross Country,Apr to Jun 2003,16294.0,70.1,13.1
+56,First Great Western,Apr to Jun 2003,15449.0,74.6,9.1
+58,Island Line [note 6],Apr to Jun 2003,6038.0,97.6,0.1
+59,Midland Mainline,Apr to Jun 2003,11683.0,69.2,8.8
+61,South Central,Apr to Jun 2003,147170.0,84.3,2.4
+63,Silverlink,Apr to Jun 2003,53135.0,87.7,3.3
+64,First North Western,Apr to Jun 2003,119603.0,85.7,2.9
+66,Arriva Trains Northern,Apr to Jun 2003,121406.0,87.0,1.9
+71,Thames Trains,Apr to Jun 2003,66161.0,79.1,4.1
+72,Thameslink,Apr to Jun 2003,37708.0,78.9,5.2
+75,Wessex Trains,Apr to Jun 2003,32309.0,85.1,2.5
+76,West Anglia Great Northern (National Express),Apr to Jun 2003,81985.0,86.4,2.6
+1,Chiltern Railways (M Trains),Jul to Sep 2003,23589.0,90.0,1.8
+4,Connex South Eastern,Jul to Sep 2003,138802.0,79.6,3.4
+8,Great North Eastern Railway (GNER),Jul to Sep 2003,10316.0,68.7,11.4
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2003,14534.0,64.9,18.0
+15,c2c (National Express),Jul to Sep 2003,27438.0,84.9,3.6
+17,Merseyrail,Jul to Sep 2003,51957.0,94.3,2.5
+20,ScotRail,Jul to Sep 2003,168431.0,86.7,1.9
+23,South West Trains,Jul to Sep 2003,144197.0,75.7,4.4
+42,Wales and Borders,Jul to Sep 2003,49232.0,81.2,3.5
+46,Anglia Railways (GB Railways),Jul to Sep 2003,26440.0,85.2,2.6
+49,Central Trains,Jul to Sep 2003,103335.0,72.4,6.1
+50,Gatwick Express,Jul to Sep 2003,13431.0,82.0,2.8
+51,First Great Eastern,Jul to Sep 2003,66401.0,85.3,3.4
+55,Virgin Cross Country,Jul to Sep 2003,14867.0,67.2,16.2
+56,First Great Western,Jul to Sep 2003,14950.0,65.9,11.1
+58,Island Line [note 6],Jul to Sep 2003,6090.0,96.8,0.0
+59,Midland Mainline,Jul to Sep 2003,12160.0,62.9,12.0
+61,South Central,Jul to Sep 2003,155852.0,81.0,3.8
+63,Silverlink,Jul to Sep 2003,53564.0,78.8,5.6
+64,First North Western,Jul to Sep 2003,120053.0,82.8,3.0
+66,Arriva Trains Northern,Jul to Sep 2003,122578.0,85.2,2.3
+71,Thames Trains,Jul to Sep 2003,65398.0,74.4,3.5
+72,Thameslink,Jul to Sep 2003,38976.0,68.3,7.2
+75,Wessex Trains,Jul to Sep 2003,34363.0,82.9,3.2
+76,West Anglia Great Northern (National Express),Jul to Sep 2003,82657.0,83.0,3.5
+1,Chiltern Railways (M Trains),Oct to Dec 2003,22545.0,91.2,1.8
+5,South Eastern Trains,Oct to Dec 2003,139784.0,74.6,3.3
+8,Great North Eastern Railway (GNER),Oct to Dec 2003,9884.0,73.0,8.4
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2003,14321.0,75.1,10.5
+15,c2c (National Express),Oct to Dec 2003,26781.0,84.0,3.9
+17,Merseyrail,Oct to Dec 2003,49962.0,91.9,3.7
+20,ScotRail,Oct to Dec 2003,162973.0,81.9,2.0
+23,South West Trains,Oct to Dec 2003,135069.0,70.3,4.5
+39,Arriva Trains Wales,Oct to Dec 2003,59857.0,77.6,3.9
+42,Wales and Borders,Oct to Dec 2003,59857.0,77.6,3.9
+45,Anglia Railways (First),Oct to Dec 2003,25588.0,80.9,2.5
+49,Central Trains,Oct to Dec 2003,100104.0,68.6,6.6
+50,Gatwick Express,Oct to Dec 2003,13402.0,78.9,1.7
+51,First Great Eastern,Oct to Dec 2003,65663.0,84.6,2.0
+55,Virgin Cross Country,Oct to Dec 2003,14662.0,71.2,13.5
+56,First Great Western,Oct to Dec 2003,14984.0,72.6,8.0
+58,Island Line [note 6],Oct to Dec 2003,5764.0,96.8,1.1
+59,Midland Mainline,Oct to Dec 2003,11841.0,68.4,8.6
+62,Southern,Oct to Dec 2003,151145.0,75.1,3.5
+63,Silverlink,Oct to Dec 2003,51662.0,77.7,4.7
+64,First North Western,Oct to Dec 2003,104147.0,73.1,4.7
+66,Arriva Trains Northern,Oct to Dec 2003,119258.0,75.5,4.4
+71,Thames Trains,Oct to Dec 2003,63956.0,77.6,3.3
+72,Thameslink,Oct to Dec 2003,40911.0,71.4,4.7
+75,Wessex Trains,Oct to Dec 2003,32908.0,80.0,3.8
+76,West Anglia Great Northern (National Express),Oct to Dec 2003,81851.0,79.7,3.3
+79,Heathrow Express,Oct to Dec 2003,12025.0,91.9,1.1
+1,Chiltern Railways (M Trains),Jan to Mar 2004,23308.0,91.5,2.0
+5,South Eastern Trains,Jan to Mar 2004,148558.0,82.1,3.1
+8,Great North Eastern Railway (GNER),Jan to Mar 2004,10024.0,76.5,8.1
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2004,14245.0,81.3,7.6
+15,c2c (National Express),Jan to Mar 2004,27851.0,87.8,4.4
+17,Merseyrail,Jan to Mar 2004,50878.0,94.4,2.6
+20,ScotRail,Jan to Mar 2004,165286.0,86.1,1.7
+23,South West Trains,Jan to Mar 2004,130453.0,73.7,5.0
+39,Arriva Trains Wales,Jan to Mar 2004,61144.0,84.4,2.7
+45,Anglia Railways (First),Jan to Mar 2004,25646.0,84.8,2.8
+49,Central Trains,Jan to Mar 2004,105529.0,77.8,4.6
+50,Gatwick Express,Jan to Mar 2004,13422.0,80.2,1.7
+51,First Great Eastern,Jan to Mar 2004,65566.0,88.4,1.9
+55,Virgin Cross Country,Jan to Mar 2004,14950.0,80.3,8.2
+56,First Great Western,Jan to Mar 2004,14755.0,82.6,5.1
+58,Island Line [note 6],Jan to Mar 2004,5834.0,98.7,0.1
+59,Midland Mainline,Jan to Mar 2004,11778.0,80.1,5.6
+62,Southern,Jan to Mar 2004,152858.0,80.1,4.0
+63,Silverlink,Jan to Mar 2004,54401.0,81.7,4.1
+64,First North Western,Jan to Mar 2004,100906.0,82.2,3.3
+66,Arriva Trains Northern,Jan to Mar 2004,108444.0,85.5,2.0
+71,Thames Trains,Jan to Mar 2004,65848.0,85.1,2.2
+72,Thameslink,Jan to Mar 2004,42722.0,77.4,5.0
+75,Wessex Trains,Jan to Mar 2004,33122.0,86.9,2.5
+76,West Anglia Great Northern (National Express),Jan to Mar 2004,82793.0,86.1,2.9
+79,Heathrow Express,Jan to Mar 2004,13565.0,90.1,1.6
+1,Chiltern Railways (M Trains),Apr to Jun 2004,23250.0,93.2,1.4
+5,South Eastern Trains,Apr to Jun 2004,147410.0,86.4,2.2
+8,Great North Eastern Railway (GNER),Apr to Jun 2004,9971.0,79.2,7.3
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2004,14092.0,77.1,10.5
+15,c2c (National Express),Apr to Jun 2004,27482.0,93.1,2.8
+17,Merseyrail,Apr to Jun 2004,51350.0,94.9,2.8
+20,ScotRail,Apr to Jun 2004,165514.0,86.1,2.1
+23,South West Trains,Apr to Jun 2004,136250.0,78.2,3.4
+39,Arriva Trains Wales,Apr to Jun 2004,62122.0,81.6,4.3
+49,Central Trains,Apr to Jun 2004,104164.0,78.0,4.7
+50,Gatwick Express,Apr to Jun 2004,13655.0,82.3,1.8
+52,WAGN,Apr to Jun 2004,36912.0,89.9,1.6
+54,National Express East Anglia (originally 'one'),Apr to Jun 2004,137237.0,89.0,1.9
+55,Virgin Cross Country,Apr to Jun 2004,14898.0,80.1,8.2
+56,First Great Western,Apr to Jun 2004,14642.0,82.3,5.3
+58,Island Line [note 6],Apr to Jun 2004,6025.0,97.5,0.2
+59,Midland Mainline,Apr to Jun 2004,11992.0,85.6,4.0
+62,Southern,Apr to Jun 2004,150698.0,81.9,3.8
+63,Silverlink,Apr to Jun 2004,52199.0,83.0,3.7
+64,First North Western,Apr to Jun 2004,100714.0,84.2,3.0
+66,Arriva Trains Northern,Apr to Jun 2004,102770.0,88.5,1.4
+70,First Great Western Link,Apr to Jun 2004,65179.0,84.8,2.2
+72,Thameslink,Apr to Jun 2004,41805.0,79.7,4.5
+75,Wessex Trains,Apr to Jun 2004,34955.0,86.9,3.0
+79,Heathrow Express,Apr to Jun 2004,13527.0,90.1,1.8
+1,Chiltern Railways (M Trains),Jul to Sep 2004,23235.0,91.6,2.0
+5,South Eastern Trains,Jul to Sep 2004,151609.0,85.0,3.0
+8,Great North Eastern Railway (GNER),Jul to Sep 2004,10311.0,75.9,8.0
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2004,14367.0,70.8,13.8
+15,c2c (National Express),Jul to Sep 2004,27951.0,93.3,2.8
+17,Merseyrail,Jul to Sep 2004,52201.0,93.3,3.4
+20,ScotRail,Jul to Sep 2004,168528.0,82.7,2.4
+23,South West Trains,Jul to Sep 2004,140344.0,80.3,3.3
+39,Arriva Trains Wales,Jul to Sep 2004,62811.0,80.1,4.1
+49,Central Trains,Jul to Sep 2004,103484.0,73.0,5.7
+50,Gatwick Express,Jul to Sep 2004,14469.0,85.9,1.1
+52,WAGN,Jul to Sep 2004,37038.0,90.3,2.2
+54,National Express East Anglia (originally 'one'),Jul to Sep 2004,141752.0,88.9,2.5
+55,Virgin Cross Country,Jul to Sep 2004,14803.0,75.4,10.8
+56,First Great Western,Jul to Sep 2004,14909.0,80.9,6.1
+58,Island Line [note 6],Jul to Sep 2004,6079.0,95.7,0.1
+59,Midland Mainline,Jul to Sep 2004,11960.0,85.7,4.9
+62,Southern,Jul to Sep 2004,159254.0,82.1,3.9
+63,Silverlink,Jul to Sep 2004,52881.0,80.8,5.6
+64,First North Western,Jul to Sep 2004,100924.0,81.5,3.5
+66,Arriva Trains Northern,Jul to Sep 2004,103025.0,85.9,1.7
+70,First Great Western Link,Jul to Sep 2004,66411.0,82.1,2.6
+72,Thameslink,Jul to Sep 2004,44263.0,81.3,4.0
+75,Wessex Trains,Jul to Sep 2004,37018.0,85.2,3.0
+79,Heathrow Express,Jul to Sep 2004,13719.0,89.2,1.3
+1,Chiltern Railways (M Trains),Oct to Dec 2004,24175.0,91.0,2.3
+5,South Eastern Trains,Oct to Dec 2004,148102.0,80.9,2.7
+8,Great North Eastern Railway (GNER),Oct to Dec 2004,10210.0,75.1,9.1
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2004,17109.0,66.9,13.1
+15,c2c (National Express),Oct to Dec 2004,27153.0,92.6,2.1
+17,Merseyrail,Oct to Dec 2004,50402.0,93.8,2.7
+19,First ScotRail,Oct to Dec 2004,165070.0,79.6,2.3
+23,South West Trains,Oct to Dec 2004,138475.0,77.4,3.1
+39,Arriva Trains Wales,Oct to Dec 2004,61112.0,76.6,4.9
+49,Central Trains,Oct to Dec 2004,104456.0,67.1,6.0
+50,Gatwick Express,Oct to Dec 2004,13700.0,84.0,0.8
+52,WAGN,Oct to Dec 2004,36042.0,87.0,2.7
+54,National Express East Anglia (originally 'one'),Oct to Dec 2004,136963.0,87.4,1.9
+55,Virgin Cross Country,Oct to Dec 2004,15871.0,72.6,12.8
+56,First Great Western,Oct to Dec 2004,15334.0,75.8,7.9
+58,Island Line [note 6],Oct to Dec 2004,5824.0,97.9,0.1
+59,Midland Mainline,Oct to Dec 2004,11092.0,89.1,3.6
+62,Southern,Oct to Dec 2004,154501.0,78.9,3.8
+63,Silverlink,Oct to Dec 2004,53856.0,83.3,4.3
+64,First North Western,Oct to Dec 2004,96173.0,81.8,3.0
+66,Arriva Trains Northern,Oct to Dec 2004,102125.0,79.9,2.6
+70,First Great Western Link,Oct to Dec 2004,65096.0,80.2,2.6
+72,Thameslink,Oct to Dec 2004,44859.0,84.7,4.7
+75,Wessex Trains,Oct to Dec 2004,34369.0,83.1,3.4
+79,Heathrow Express,Oct to Dec 2004,13611.0,90.7,1.3
+1,Chiltern Railways (M Trains),Jan to Mar 2005,26123.0,94.0,1.7
+5,South Eastern Trains,Jan to Mar 2005,139884.0,84.3,3.0
+8,Great North Eastern Railway (GNER),Jan to Mar 2005,10009.0,79.8,7.5
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2005,16859.0,74.5,9.5
+15,c2c (National Express),Jan to Mar 2005,26659.0,93.8,2.0
+17,Merseyrail,Jan to Mar 2005,50608.0,94.7,2.5
+19,First ScotRail,Jan to Mar 2005,167831.0,83.9,3.1
+23,South West Trains,Jan to Mar 2005,139296.0,89.7,2.4
+34,Northern (Serco-Abellio),Jan to Mar 2005,200747.0,87.3,1.9
+37,First TransPennine Express,Jan to Mar 2005,19324.0,78.4,5.6
+39,Arriva Trains Wales,Jan to Mar 2005,60746.0,82.4,3.7
+49,Central Trains,Jan to Mar 2005,87715.0,74.6,4.6
+50,Gatwick Express,Jan to Mar 2005,13217.0,86.7,1.4
+52,WAGN,Jan to Mar 2005,35225.0,89.9,2.1
+54,National Express East Anglia (originally 'one'),Jan to Mar 2005,136293.0,90.0,1.8
+55,Virgin Cross Country,Jan to Mar 2005,15644.0,83.0,7.1
+56,First Great Western,Jan to Mar 2005,15327.0,79.7,4.2
+58,Island Line [note 6],Jan to Mar 2005,5787.0,98.2,0.2
+59,Midland Mainline,Jan to Mar 2005,10794.0,93.5,2.6
+62,Southern,Jan to Mar 2005,150455.0,84.3,3.4
+63,Silverlink,Jan to Mar 2005,52326.0,89.7,3.5
+70,First Great Western Link,Jan to Mar 2005,65212.0,84.5,2.2
+72,Thameslink,Jan to Mar 2005,44192.0,89.7,3.6
+75,Wessex Trains,Jan to Mar 2005,33641.0,86.6,3.0
+79,Heathrow Express,Jan to Mar 2005,13378.0,91.8,2.1
+1,Chiltern Railways (M Trains),Apr to Jun 2005,26015.0,92.7,1.6
+5,South Eastern Trains,Apr to Jun 2005,146415.0,89.1,2.2
+8,Great North Eastern Railway (GNER),Apr to Jun 2005,10059.0,83.6,5.7
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2005,17502.0,80.7,6.7
+15,c2c (National Express),Apr to Jun 2005,27381.0,94.5,1.9
+17,Merseyrail,Apr to Jun 2005,49667.0,92.6,4.3
+19,First ScotRail,Apr to Jun 2005,172547.0,87.4,1.8
+23,South West Trains,Apr to Jun 2005,143537.0,90.4,2.4
+34,Northern (Serco-Abellio),Apr to Jun 2005,206168.0,88.6,1.8
+37,First TransPennine Express,Apr to Jun 2005,20381.0,80.3,5.1
+39,Arriva Trains Wales,Apr to Jun 2005,63149.0,79.5,4.6
+49,Central Trains,Apr to Jun 2005,106359.0,80.4,4.3
+50,Gatwick Express,Apr to Jun 2005,14077.0,91.8,1.0
+52,WAGN,Apr to Jun 2005,37293.0,90.9,2.9
+54,National Express East Anglia (originally 'one'),Apr to Jun 2005,137951.0,87.1,2.5
+55,Virgin Cross Country,Apr to Jun 2005,15641.0,81.5,8.1
+56,First Great Western,Apr to Jun 2005,15466.0,75.2,6.5
+58,Island Line [note 6],Apr to Jun 2005,5799.0,98.4,0.0
+59,Midland Mainline,Apr to Jun 2005,10956.0,93.6,2.8
+62,Southern,Apr to Jun 2005,156612.0,88.9,2.7
+63,Silverlink,Apr to Jun 2005,53506.0,90.4,3.1
+70,First Great Western Link,Apr to Jun 2005,66752.0,83.5,2.1
+72,Thameslink,Apr to Jun 2005,44080.0,89.2,3.8
+75,Wessex Trains,Apr to Jun 2005,34540.0,84.8,3.1
+79,Heathrow Express,Apr to Jun 2005,13642.0,90.0,1.3
+1,Chiltern Railways (M Trains),Jul to Sep 2005,22913.0,89.2,4.4
+5,South Eastern Trains,Jul to Sep 2005,149192.0,88.7,2.5
+8,Great North Eastern Railway (GNER),Jul to Sep 2005,10342.0,81.8,7.4
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2005,17950.0,83.2,6.0
+15,c2c (National Express),Jul to Sep 2005,27825.0,94.1,2.1
+17,Merseyrail,Jul to Sep 2005,54225.0,92.7,3.0
+19,First ScotRail,Jul to Sep 2005,175312.0,87.0,1.9
+23,South West Trains,Jul to Sep 2005,144829.0,90.9,2.4
+34,Northern (Serco-Abellio),Jul to Sep 2005,209869.0,87.7,2.1
+37,First TransPennine Express,Jul to Sep 2005,21209.0,78.5,5.8
+39,Arriva Trains Wales,Jul to Sep 2005,65916.0,79.5,5.2
+49,Central Trains,Jul to Sep 2005,113532.0,79.2,4.9
+50,Gatwick Express,Jul to Sep 2005,14637.0,91.4,1.5
+52,WAGN,Jul to Sep 2005,37091.0,89.3,3.7
+54,National Express East Anglia (originally 'one'),Jul to Sep 2005,139529.0,87.6,2.6
+55,Virgin Cross Country,Jul to Sep 2005,15867.0,83.0,7.8
+56,First Great Western,Jul to Sep 2005,15779.0,76.5,7.4
+58,Island Line [note 6],Jul to Sep 2005,6112.0,95.8,0.6
+59,Midland Mainline,Jul to Sep 2005,11381.0,90.5,5.0
+62,Southern,Jul to Sep 2005,160922.0,88.8,3.2
+63,Silverlink,Jul to Sep 2005,53717.0,88.4,4.4
+70,First Great Western Link,Jul to Sep 2005,68770.0,83.6,2.6
+72,Thameslink,Jul to Sep 2005,45902.0,84.2,6.5
+75,Wessex Trains,Jul to Sep 2005,37225.0,86.0,2.8
+79,Heathrow Express,Jul to Sep 2005,13705.0,87.5,2.8
+1,Chiltern Railways (M Trains),Oct to Dec 2005,25396.0,91.1,2.7
+5,South Eastern Trains,Oct to Dec 2005,141374.0,79.2,3.0
+8,Great North Eastern Railway (GNER),Oct to Dec 2005,9939.0,80.6,7.4
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2005,17454.0,81.3,6.1
+15,c2c (National Express),Oct to Dec 2005,27320.0,90.0,3.3
+17,Merseyrail,Oct to Dec 2005,50614.0,90.2,3.7
+19,First ScotRail,Oct to Dec 2005,172595.0,79.5,2.9
+23,South West Trains,Oct to Dec 2005,142709.0,85.5,3.3
+34,Northern (Serco-Abellio),Oct to Dec 2005,202122.0,80.6,2.5
+37,First TransPennine Express,Oct to Dec 2005,20008.0,71.8,6.2
+39,Arriva Trains Wales,Oct to Dec 2005,66164.0,78.3,6.9
+49,Central Trains,Oct to Dec 2005,107617.0,72.3,5.5
+50,Gatwick Express,Oct to Dec 2005,13785.0,88.6,1.1
+52,WAGN,Oct to Dec 2005,35139.0,85.4,2.8
+54,National Express East Anglia (originally 'one'),Oct to Dec 2005,139457.0,82.9,3.1
+55,Virgin Cross Country,Oct to Dec 2005,15368.0,73.1,12.3
+56,First Great Western,Oct to Dec 2005,15864.0,68.2,9.3
+58,Island Line [note 6],Oct to Dec 2005,5862.0,98.0,0.3
+59,Midland Mainline,Oct to Dec 2005,11078.0,90.4,3.3
+62,Southern,Oct to Dec 2005,156585.0,84.1,3.1
+63,Silverlink,Oct to Dec 2005,53630.0,88.9,3.5
+70,First Great Western Link,Oct to Dec 2005,67865.0,80.4,2.8
+72,Thameslink,Oct to Dec 2005,45677.0,81.7,4.7
+75,Wessex Trains,Oct to Dec 2005,34918.0,81.1,3.7
+79,Heathrow Express,Oct to Dec 2005,13694.0,90.0,0.9
+1,Chiltern Railways (M Trains),Jan to Mar 2006,26136.0,93.7,1.8
+5,South Eastern Trains,Jan to Mar 2006,141071.0,89.5,2.0
+8,Great North Eastern Railway (GNER),Jan to Mar 2006,10159.0,87.9,4.7
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2006,17560.0,88.9,3.4
+15,c2c (National Express),Jan to Mar 2006,27636.0,92.9,3.3
+17,Merseyrail,Jan to Mar 2006,50994.0,93.2,2.9
+19,First ScotRail,Jan to Mar 2006,170923.0,89.3,2.0
+23,South West Trains,Jan to Mar 2006,141729.0,91.7,2.1
+34,Northern (Serco-Abellio),Jan to Mar 2006,201270.0,88.9,1.9
+37,First TransPennine Express,Jan to Mar 2006,19549.0,86.9,3.6
+39,Arriva Trains Wales,Jan to Mar 2006,72937.0,87.7,4.4
+49,Central Trains,Jan to Mar 2006,110616.0,84.4,3.4
+50,Gatwick Express,Jan to Mar 2006,13746.0,92.3,1.1
+52,WAGN,Jan to Mar 2006,35659.0,92.1,2.5
+54,National Express East Anglia (originally 'one'),Jan to Mar 2006,144164.0,89.0,2.1
+55,Virgin Cross Country,Jan to Mar 2006,15281.0,86.0,6.4
+56,First Great Western,Jan to Mar 2006,15498.0,78.2,5.6
+58,Island Line [note 6],Jan to Mar 2006,5725.0,97.7,0.5
+59,Midland Mainline,Jan to Mar 2006,10950.0,95.8,1.1
+62,Southern,Jan to Mar 2006,157243.0,90.5,2.6
+63,Silverlink,Jan to Mar 2006,54373.0,92.2,2.3
+70,First Great Western Link,Jan to Mar 2006,66688.0,86.4,1.9
+72,Thameslink,Jan to Mar 2006,45676.0,89.8,3.0
+75,Wessex Trains,Jan to Mar 2006,35190.0,88.9,2.6
+79,Heathrow Express,Jan to Mar 2006,13412.0,88.0,1.5
+1,Chiltern Railways (M Trains),Apr to Jun 2006,25739.0,94.1,1.6
+6,Southeastern,Apr to Jun 2006,141010.0,91.0,1.9
+8,Great North Eastern Railway (GNER),Apr to Jun 2006,10340.0,86.9,5.2
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2006,17640.0,88.3,4.1
+15,c2c (National Express),Apr to Jun 2006,27222.0,95.4,2.2
+17,Merseyrail,Apr to Jun 2006,52098.0,94.5,2.3
+19,First ScotRail,Apr to Jun 2006,173347.0,90.6,2.0
+23,South West Trains,Apr to Jun 2006,143598.0,92.8,1.8
+30,Great Western Railway [note 4],Apr to Jun 2006,117312.0,86.2,2.7
+34,Northern (Serco-Abellio),Apr to Jun 2006,204136.0,89.0,2.1
+37,First TransPennine Express,Apr to Jun 2006,21379.0,91.3,4.0
+39,Arriva Trains Wales,Apr to Jun 2006,74658.0,87.1,4.4
+49,Central Trains,Apr to Jun 2006,112579.0,85.7,3.3
+50,Gatwick Express,Apr to Jun 2006,14231.0,93.7,0.7
+54,National Express East Anglia (originally 'one'),Apr to Jun 2006,142901.0,89.3,2.9
+55,Virgin Cross Country,Apr to Jun 2006,15841.0,88.5,5.2
+58,Island Line [note 6],Apr to Jun 2006,6032.0,98.4,0.1
+59,Midland Mainline,Apr to Jun 2006,11179.0,92.9,2.9
+62,Southern,Apr to Jun 2006,157567.0,92.5,2.0
+63,Silverlink,Apr to Jun 2006,54230.0,91.8,2.8
+73,First Capital Connect,Apr to Jun 2006,81474.0,90.8,3.2
+79,Heathrow Express,Apr to Jun 2006,13464.0,88.4,1.4
+81,(First) Hull Trains [note 7],Apr to Jun 2006,964.0,91.8,3.8
+1,Chiltern Railways (M Trains),Jul to Sep 2006,26140.0,92.8,1.9
+6,Southeastern,Jul to Sep 2006,145312.0,91.4,1.7
+8,Great North Eastern Railway (GNER),Jul to Sep 2006,10515.0,82.1,7.6
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2006,17835.0,86.5,4.6
+15,c2c (National Express),Jul to Sep 2006,27713.0,94.8,1.7
+17,Merseyrail,Jul to Sep 2006,52000.0,91.6,3.7
+19,First ScotRail,Jul to Sep 2006,175818.0,91.0,1.7
+23,South West Trains,Jul to Sep 2006,142987.0,90.9,2.5
+30,Great Western Railway [note 4],Jul to Sep 2006,122521.0,83.0,3.7
+34,Northern (Serco-Abellio),Jul to Sep 2006,203289.0,87.6,2.5
+37,First TransPennine Express,Jul to Sep 2006,24684.0,88.5,5.7
+39,Arriva Trains Wales,Jul to Sep 2006,75107.0,86.0,4.5
+49,Central Trains,Jul to Sep 2006,113425.0,83.3,5.0
+50,Gatwick Express,Jul to Sep 2006,14520.0,92.4,1.0
+54,National Express East Anglia (originally 'one'),Jul to Sep 2006,147443.0,87.6,2.6
+55,Virgin Cross Country,Jul to Sep 2006,15317.0,81.6,9.2
+58,Island Line [note 6],Jul to Sep 2006,6112.0,95.2,0.3
+59,Midland Mainline,Jul to Sep 2006,11281.0,91.1,2.7
+62,Southern,Jul to Sep 2006,162294.0,90.7,2.7
+63,Silverlink,Jul to Sep 2006,57009.0,90.7,3.3
+73,First Capital Connect,Jul to Sep 2006,84679.0,88.8,3.2
+79,Heathrow Express,Jul to Sep 2006,13677.0,90.1,1.5
+81,(First) Hull Trains [note 7],Jul to Sep 2006,1027.0,87.0,6.4
+1,Chiltern Railways (M Trains),Oct to Dec 2006,25112.0,95.4,1.1
+6,Southeastern,Oct to Dec 2006,142006.0,82.9,2.6
+8,Great North Eastern Railway (GNER),Oct to Dec 2006,10220.0,80.0,7.8
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2006,17051.0,85.1,5.4
+15,c2c (National Express),Oct to Dec 2006,27428.0,93.5,1.7
+17,Merseyrail,Oct to Dec 2006,49832.0,90.9,3.6
+19,First ScotRail,Oct to Dec 2006,172038.0,84.9,3.0
+23,South West Trains,Oct to Dec 2006,140136.0,85.5,3.3
+30,Great Western Railway [note 4],Oct to Dec 2006,116314.0,80.9,4.4
+34,Northern (Serco-Abellio),Oct to Dec 2006,194773.0,83.1,2.5
+37,First TransPennine Express,Oct to Dec 2006,23913.0,86.7,6.0
+39,Arriva Trains Wales,Oct to Dec 2006,72811.0,86.8,4.6
+49,Central Trains,Oct to Dec 2006,109622.0,83.0,4.4
+50,Gatwick Express,Oct to Dec 2006,13201.0,86.7,1.0
+54,National Express East Anglia (originally 'one'),Oct to Dec 2006,144578.0,83.6,2.7
+55,Virgin Cross Country,Oct to Dec 2006,14706.0,80.4,8.2
+58,Island Line [note 6],Oct to Dec 2006,5813.0,96.7,0.2
+59,Midland Mainline,Oct to Dec 2006,10974.0,91.7,2.2
+62,Southern,Oct to Dec 2006,158093.0,85.5,3.3
+63,Silverlink,Oct to Dec 2006,55031.0,89.8,2.9
+73,First Capital Connect,Oct to Dec 2006,81793.0,85.1,3.5
+79,Heathrow Express,Oct to Dec 2006,13412.0,91.0,1.2
+81,(First) Hull Trains [note 7],Oct to Dec 2006,1013.0,88.3,5.3
+1,Chiltern Railways (M Trains),Jan to Mar 2007,25678.0,93.0,2.8
+6,Southeastern,Jan to Mar 2007,141910.0,88.5,2.8
+8,Great North Eastern Railway (GNER),Jan to Mar 2007,10334.0,81.7,7.3
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2007,17644.0,84.2,6.4
+15,c2c (National Express),Jan to Mar 2007,27129.0,93.6,2.5
+17,Merseyrail,Jan to Mar 2007,50567.0,93.0,3.5
+19,First ScotRail,Jan to Mar 2007,171780.0,88.8,2.7
+23,South West Trains,Jan to Mar 2007,146560.0,90.1,2.5
+30,Great Western Railway [note 4],Jan to Mar 2007,114964.0,82.9,4.7
+34,Northern (Serco-Abellio),Jan to Mar 2007,197303.0,89.3,2.4
+37,First TransPennine Express,Jan to Mar 2007,23465.0,91.1,4.8
+39,Arriva Trains Wales,Jan to Mar 2007,73148.0,90.7,3.7
+49,Central Trains,Jan to Mar 2007,112603.0,85.9,4.6
+50,Gatwick Express,Jan to Mar 2007,13163.0,88.1,1.7
+54,National Express East Anglia (originally 'one'),Jan to Mar 2007,147771.0,87.8,3.0
+55,Virgin Cross Country,Jan to Mar 2007,14953.0,84.6,7.5
+59,Midland Mainline,Jan to Mar 2007,10962.0,93.4,2.5
+62,Southern,Jan to Mar 2007,158372.0,88.2,3.4
+63,Silverlink,Jan to Mar 2007,55597.0,90.8,3.2
+73,First Capital Connect,Jan to Mar 2007,82429.0,87.8,3.7
+79,Heathrow Express,Jan to Mar 2007,13216.0,90.0,1.9
+81,(First) Hull Trains [note 7],Jan to Mar 2007,1105.0,82.5,10.1
+1,Chiltern Railways (M Trains),Apr to Jun 2007,26145.0,94.2,2.0
+6,Southeastern,Apr to Jun 2007,142001.0,91.9,2.3
+8,Great North Eastern Railway (GNER),Apr to Jun 2007,10426.0,81.5,8.1
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2007,17761.0,87.8,4.6
+15,c2c (National Express),Apr to Jun 2007,27534.0,94.7,2.4
+17,Merseyrail,Apr to Jun 2007,52647.0,95.0,2.4
+19,First ScotRail,Apr to Jun 2007,178523.0,91.5,2.1
+23,South West Trains,Apr to Jun 2007,149876.0,93.6,1.6
+30,Great Western Railway [note 4],Apr to Jun 2007,115599.0,83.7,4.0
+34,Northern (Serco-Abellio),Apr to Jun 2007,201338.0,89.2,2.8
+37,First TransPennine Express,Apr to Jun 2007,23639.0,92.5,3.8
+39,Arriva Trains Wales,Apr to Jun 2007,74758.0,93.1,2.4
+49,Central Trains,Apr to Jun 2007,112481.0,88.0,4.1
+50,Gatwick Express,Apr to Jun 2007,14281.0,92.5,0.7
+54,National Express East Anglia (originally 'one'),Apr to Jun 2007,147078.0,92.4,1.9
+55,Virgin Cross Country,Apr to Jun 2007,15028.0,86.0,7.3
+59,Midland Mainline,Apr to Jun 2007,11135.0,92.6,2.8
+62,Southern,Apr to Jun 2007,159127.0,91.5,2.4
+63,Silverlink,Apr to Jun 2007,55578.0,92.7,2.7
+73,First Capital Connect,Apr to Jun 2007,84798.0,91.0,2.7
+79,Heathrow Express,Apr to Jun 2007,13305.0,89.0,1.5
+81,(First) Hull Trains [note 7],Apr to Jun 2007,1082.0,86.9,5.5
+1,Chiltern Railways (M Trains),Jul to Sep 2007,26397.0,94.8,1.6
+6,Southeastern,Jul to Sep 2007,148108.0,92.3,1.6
+8,Great North Eastern Railway (GNER),Jul to Sep 2007,11017.0,80.6,8.8
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2007,17963.0,87.8,4.6
+15,c2c (National Express),Jul to Sep 2007,28759.0,95.0,2.0
+17,Merseyrail,Jul to Sep 2007,49654.0,95.3,2.1
+19,First ScotRail,Jul to Sep 2007,181304.0,92.7,1.7
+23,South West Trains,Jul to Sep 2007,151049.0,93.1,1.7
+30,Great Western Railway [note 4],Jul to Sep 2007,117789.0,83.0,4.4
+34,Northern (Serco-Abellio),Jul to Sep 2007,203771.0,89.6,2.6
+37,First TransPennine Express,Jul to Sep 2007,24306.0,92.4,3.9
+39,Arriva Trains Wales,Jul to Sep 2007,74834.0,92.2,2.7
+49,Central Trains,Jul to Sep 2007,112726.0,86.4,4.4
+50,Gatwick Express,Jul to Sep 2007,14509.0,92.3,1.2
+54,National Express East Anglia (originally 'one'),Jul to Sep 2007,152930.0,91.0,2.0
+55,Virgin Cross Country,Jul to Sep 2007,15534.0,86.0,7.6
+59,Midland Mainline,Jul to Sep 2007,11233.0,91.3,3.5
+62,Southern,Jul to Sep 2007,164755.0,91.2,2.4
+63,Silverlink,Jul to Sep 2007,57069.0,92.2,2.9
+73,First Capital Connect,Jul to Sep 2007,84563.0,90.6,3.5
+79,Heathrow Express,Jul to Sep 2007,13700.0,92.2,1.2
+81,(First) Hull Trains [note 7],Jul to Sep 2007,1148.0,79.5,12.8
+1,Chiltern Railways (M Trains),Oct to Dec 2007,25550.0,95.5,1.2
+6,Southeastern,Oct to Dec 2007,143841.0,85.9,2.3
+8,Great North Eastern Railway (GNER),Oct to Dec 2007,10658.0,85.3,5.5
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2007,18953.0,83.8,5.1
+15,c2c (National Express),Oct to Dec 2007,28209.0,94.7,2.1
+17,Merseyrail,Oct to Dec 2007,50150.0,93.8,2.7
+19,First ScotRail,Oct to Dec 2007,173763.0,87.4,2.2
+23,South West Trains,Oct to Dec 2007,143974.0,89.0,2.3
+26,CrossCountry,Oct to Dec 2007,23586.0,85.9,6.1
+29,East Midlands Trains,Oct to Dec 2007,33232.0,86.4,4.3
+30,Great Western Railway [note 4],Oct to Dec 2007,114901.0,80.0,5.1
+32,London Overground (LOROL),Oct to Dec 2007,32841.0,89.3,3.8
+34,Northern (Serco-Abellio),Oct to Dec 2007,196498.0,85.2,2.4
+37,First TransPennine Express,Oct to Dec 2007,23719.0,90.3,4.1
+39,Arriva Trains Wales,Oct to Dec 2007,73280.0,91.3,2.7
+43,London Midland,Oct to Dec 2007,99216.0,86.7,3.3
+50,Gatwick Express,Oct to Dec 2007,13972.0,90.0,0.8
+54,National Express East Anglia (originally 'one'),Oct to Dec 2007,147592.0,88.0,2.9
+62,Southern,Oct to Dec 2007,162178.0,85.8,3.1
+73,First Capital Connect,Oct to Dec 2007,82256.0,88.4,2.9
+78,Grand Central,Oct to Dec 2007,44.0,69.8,22.6
+79,Heathrow Express,Oct to Dec 2007,13662.0,86.2,2.2
+81,(First) Hull Trains [note 7],Oct to Dec 2007,1122.0,83.3,10.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2008,25537.0,95.6,1.3
+6,Southeastern,Jan to Mar 2008,146309.0,92.3,1.8
+10,National Express East Coast,Jan to Mar 2008,11040.0,83.2,7.3
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2008,20084.0,85.4,6.3
+15,c2c (National Express),Jan to Mar 2008,27553.0,93.5,3.0
+17,Merseyrail,Jan to Mar 2008,52702.0,94.6,2.6
+19,First ScotRail,Jan to Mar 2008,172511.0,90.5,2.7
+23,South West Trains,Jan to Mar 2008,144333.0,93.2,1.6
+26,CrossCountry,Jan to Mar 2008,23939.0,88.8,5.6
+29,East Midlands Trains,Jan to Mar 2008,33452.0,88.6,3.9
+30,Great Western Railway [note 4],Jan to Mar 2008,116346.0,85.8,3.6
+32,London Overground (LOROL),Jan to Mar 2008,34811.0,92.8,2.5
+34,Northern (Serco-Abellio),Jan to Mar 2008,202770.0,90.0,2.4
+37,First TransPennine Express,Jan to Mar 2008,24649.0,91.6,4.3
+39,Arriva Trains Wales,Jan to Mar 2008,74677.0,92.9,2.7
+43,London Midland,Jan to Mar 2008,99945.0,89.2,3.5
+50,Gatwick Express,Jan to Mar 2008,13525.0,94.2,0.4
+54,National Express East Anglia (originally 'one'),Jan to Mar 2008,147643.0,90.6,2.7
+62,Southern,Jan to Mar 2008,167077.0,90.9,2.7
+73,First Capital Connect,Jan to Mar 2008,81251.0,92.3,2.7
+78,Grand Central,Jan to Mar 2008,398.0,71.7,12.8
+79,Heathrow Express,Jan to Mar 2008,13567.0,88.3,1.9
+81,(First) Hull Trains [note 7],Jan to Mar 2008,1152.0,87.3,6.7
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2008,26737.0,95.0,1.3
+6,Southeastern,Apr to Jun 2008,148480.0,92.3,1.9
+10,National Express East Coast,Apr to Jun 2008,11138.0,86.4,5.0
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2008,20401.0,81.8,7.4
+15,c2c (National Express),Apr to Jun 2008,28448.0,94.8,2.4
+17,Merseyrail,Apr to Jun 2008,51271.0,96.2,2.2
+19,First ScotRail,Apr to Jun 2008,176600.0,93.6,1.4
+23,South West Trains,Apr to Jun 2008,148943.0,92.9,2.2
+26,CrossCountry,Apr to Jun 2008,23860.0,91.2,4.3
+29,East Midlands Trains,Apr to Jun 2008,33981.0,89.0,3.9
+30,Great Western Railway [note 4],Apr to Jun 2008,120755.0,89.9,2.2
+32,London Overground (LOROL),Apr to Jun 2008,35647.0,93.4,1.9
+34,Northern (Serco-Abellio),Apr to Jun 2008,205527.0,92.0,1.8
+37,First TransPennine Express,Apr to Jun 2008,24894.0,92.3,3.8
+39,Arriva Trains Wales,Apr to Jun 2008,78023.0,93.0,2.4
+43,London Midland,Apr to Jun 2008,101580.0,89.0,3.3
+50,Gatwick Express,Apr to Jun 2008,12738.0,95.7,0.3
+54,National Express East Anglia (originally 'one'),Apr to Jun 2008,148613.0,91.5,2.4
+62,Southern,Apr to Jun 2008,172974.0,92.6,2.2
+73,First Capital Connect,Apr to Jun 2008,83786.0,92.6,2.8
+78,Grand Central,Apr to Jun 2008,553.0,61.2,22.8
+79,Heathrow Express,Apr to Jun 2008,13620.0,93.0,1.0
+81,(First) Hull Trains [note 7],Apr to Jun 2008,1146.0,87.0,6.6
+83,Wrexham and Shropshire,Apr to Jun 2008,582.0,81.0,10.2
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2008,26848.0,95.6,1.3
+6,Southeastern,Jul to Sep 2008,150802.0,92.3,1.9
+10,National Express East Coast,Jul to Sep 2008,11266.0,86.6,6.0
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2008,20150.0,81.8,7.2
+15,c2c (National Express),Jul to Sep 2008,28488.0,95.9,1.3
+17,Merseyrail,Jul to Sep 2008,51844.0,94.9,2.0
+19,First ScotRail,Jul to Sep 2008,174792.0,92.4,2.0
+23,South West Trains,Jul to Sep 2008,150529.0,94.3,1.7
+26,CrossCountry,Jul to Sep 2008,24575.0,89.6,5.1
+29,East Midlands Trains,Jul to Sep 2008,33725.0,89.9,2.9
+30,Great Western Railway [note 4],Jul to Sep 2008,124717.0,90.8,2.1
+32,London Overground (LOROL),Jul to Sep 2008,35426.0,93.5,1.8
+34,Northern (Serco-Abellio),Jul to Sep 2008,208547.0,90.8,2.3
+37,First TransPennine Express,Jul to Sep 2008,25280.0,90.4,4.8
+39,Arriva Trains Wales,Jul to Sep 2008,79243.0,91.9,2.9
+43,London Midland,Jul to Sep 2008,101853.0,88.2,3.6
+54,National Express East Anglia (originally 'one'),Jul to Sep 2008,152011.0,91.9,1.5
+62,Southern,Jul to Sep 2008,187502.0,92.9,1.7
+73,First Capital Connect,Jul to Sep 2008,83519.0,93.0,2.4
+78,Grand Central,Jul to Sep 2008,555.0,77.3,11.0
+79,Heathrow Express,Jul to Sep 2008,13778.0,94.4,0.6
+81,(First) Hull Trains [note 7],Jul to Sep 2008,1171.0,87.7,4.4
+83,Wrexham and Shropshire,Jul to Sep 2008,840.0,84.0,9.2
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2008,26375.0,94.9,1.7
+6,Southeastern,Oct to Dec 2008,147193.0,87.1,2.4
+10,National Express East Coast,Oct to Dec 2008,10974.0,86.3,5.0
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2008,21285.0,80.8,7.3
+15,c2c (National Express),Oct to Dec 2008,27983.0,95.2,1.6
+17,Merseyrail,Oct to Dec 2008,49901.0,93.0,3.3
+19,First ScotRail,Oct to Dec 2008,170699.0,87.0,2.6
+23,South West Trains,Oct to Dec 2008,146192.0,92.7,1.7
+26,CrossCountry,Oct to Dec 2008,24154.0,88.3,5.4
+29,East Midlands Trains,Oct to Dec 2008,35579.0,86.0,3.6
+30,Great Western Railway [note 4],Oct to Dec 2008,120442.0,89.4,2.4
+32,London Overground (LOROL),Oct to Dec 2008,37268.0,91.4,2.2
+34,Northern (Serco-Abellio),Oct to Dec 2008,199032.0,83.7,3.7
+37,First TransPennine Express,Oct to Dec 2008,24354.0,86.2,5.9
+39,Arriva Trains Wales,Oct to Dec 2008,76336.0,92.2,2.6
+43,London Midland,Oct to Dec 2008,96644.0,83.8,4.7
+54,National Express East Anglia (originally 'one'),Oct to Dec 2008,148390.0,88.8,2.1
+62,Southern,Oct to Dec 2008,181984.0,86.4,3.3
+73,First Capital Connect,Oct to Dec 2008,82280.0,89.7,2.7
+78,Grand Central,Oct to Dec 2008,532.0,78.3,9.7
+79,Heathrow Express,Oct to Dec 2008,13797.0,93.9,1.3
+81,(First) Hull Trains [note 7],Oct to Dec 2008,1145.0,85.5,7.0
+83,Wrexham and Shropshire,Oct to Dec 2008,817.0,77.7,11.1
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2009,26428.0,95.4,1.3
+6,Southeastern,Jan to Mar 2009,143960.0,88.1,4.2
+10,National Express East Coast,Jan to Mar 2009,11044.0,88.4,5.0
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2009,27472.0,76.8,9.5
+15,c2c (National Express),Jan to Mar 2009,28259.0,95.2,1.6
+17,Merseyrail,Jan to Mar 2009,50180.0,96.1,1.8
+19,First ScotRail,Jan to Mar 2009,175295.0,89.5,2.2
+23,South West Trains,Jan to Mar 2009,146282.0,92.6,3.2
+26,CrossCountry,Jan to Mar 2009,25176.0,91.3,4.1
+29,East Midlands Trains,Jan to Mar 2009,37345.0,92.1,2.3
+30,Great Western Railway [note 4],Jan to Mar 2009,123080.0,92.0,2.9
+32,London Overground (LOROL),Jan to Mar 2009,34704.0,90.8,2.6
+34,Northern (Serco-Abellio),Jan to Mar 2009,208701.0,92.3,1.8
+37,First TransPennine Express,Jan to Mar 2009,24642.0,92.2,3.1
+39,Arriva Trains Wales,Jan to Mar 2009,77914.0,95.1,1.8
+43,London Midland,Jan to Mar 2009,91729.0,84.6,5.2
+54,National Express East Anglia (originally 'one'),Jan to Mar 2009,147735.0,89.8,2.6
+62,Southern,Jan to Mar 2009,186147.0,86.4,5.0
+73,First Capital Connect,Jan to Mar 2009,85632.0,88.9,4.6
+78,Grand Central,Jan to Mar 2009,539.0,85.4,4.5
+79,Heathrow Express,Jan to Mar 2009,13502.0,92.9,2.6
+81,(First) Hull Trains [note 7],Jan to Mar 2009,1138.0,81.8,9.3
+83,Wrexham and Shropshire,Jan to Mar 2009,791.0,82.0,9.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2009,26340.0,95.2,1.7
+6,Southeastern,Apr to Jun 2009,144633.0,93.6,1.6
+10,National Express East Coast,Apr to Jun 2009,10953.0,90.4,3.4
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2009,27816.0,82.4,5.9
+15,c2c (National Express),Apr to Jun 2009,27951.0,96.8,1.2
+17,Merseyrail,Apr to Jun 2009,52114.0,96.8,1.9
+19,First ScotRail,Apr to Jun 2009,179589.0,92.9,1.7
+23,South West Trains,Apr to Jun 2009,147287.0,94.8,1.3
+26,CrossCountry,Apr to Jun 2009,25247.0,91.6,4.0
+29,East Midlands Trains,Apr to Jun 2009,38027.0,93.2,1.9
+30,Great Western Railway [note 4],Apr to Jun 2009,127230.0,94.1,1.6
+32,London Overground (LOROL),Apr to Jun 2009,32904.0,93.7,2.1
+34,Northern (Serco-Abellio),Apr to Jun 2009,215959.0,93.6,1.6
+37,First TransPennine Express,Apr to Jun 2009,25283.0,93.8,3.0
+39,Arriva Trains Wales,Apr to Jun 2009,80088.0,95.1,1.7
+43,London Midland,Apr to Jun 2009,103685.0,89.7,2.6
+54,National Express East Anglia (originally 'one'),Apr to Jun 2009,147826.0,92.7,2.0
+62,Southern,Apr to Jun 2009,189066.0,93.8,1.8
+73,First Capital Connect,Apr to Jun 2009,88749.0,92.7,2.6
+78,Grand Central,Apr to Jun 2009,530.0,85.4,7.0
+79,Heathrow Express,Apr to Jun 2009,13654.0,96.3,0.7
+81,(First) Hull Trains [note 7],Apr to Jun 2009,1151.0,69.3,17.7
+83,Wrexham and Shropshire,Apr to Jun 2009,715.0,83.3,9.4
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2009,27926.0,96.1,1.2
+6,Southeastern,Jul to Sep 2009,150500.0,93.7,1.7
+10,National Express East Coast,Jul to Sep 2009,11220.0,88.9,5.0
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2009,28230.0,89.0,4.1
+15,c2c (National Express),Jul to Sep 2009,28492.0,96.0,1.8
+17,Merseyrail,Jul to Sep 2009,51880.0,96.5,1.9
+19,First ScotRail,Jul to Sep 2009,180776.0,93.3,1.4
+23,South West Trains,Jul to Sep 2009,149990.0,95.1,1.2
+26,CrossCountry,Jul to Sep 2009,25389.0,91.3,4.5
+29,East Midlands Trains,Jul to Sep 2009,39482.0,93.1,2.1
+30,Great Western Railway [note 4],Jul to Sep 2009,131364.0,93.0,1.8
+32,London Overground (LOROL),Jul to Sep 2009,33038.0,93.8,2.3
+34,Northern (Serco-Abellio),Jul to Sep 2009,216553.0,93.3,1.7
+37,First TransPennine Express,Jul to Sep 2009,25442.0,94.9,2.1
+39,Arriva Trains Wales,Jul to Sep 2009,81613.0,95.5,1.6
+43,London Midland,Jul to Sep 2009,108332.0,91.0,2.6
+54,National Express East Anglia (originally 'one'),Jul to Sep 2009,142432.0,92.5,1.8
+62,Southern,Jul to Sep 2009,194844.0,92.6,2.2
+73,First Capital Connect,Jul to Sep 2009,91337.0,92.2,2.8
+78,Grand Central,Jul to Sep 2009,625.0,85.6,6.9
+79,Heathrow Express,Jul to Sep 2009,13730.0,95.8,0.9
+81,(First) Hull Trains [note 7],Jul to Sep 2009,1171.0,84.0,9.8
+83,Wrexham and Shropshire,Jul to Sep 2009,712.0,90.7,2.6
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2009,27395.0,95.3,1.5
+6,Southeastern,Oct to Dec 2009,146535.0,84.8,4.8
+7,East Coast,Oct to Dec 2009,10949.0,84.0,7.1
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2009,28093.0,83.3,7.3
+15,c2c (National Express),Oct to Dec 2009,28086.0,96.9,0.9
+17,Merseyrail,Oct to Dec 2009,50173.0,95.5,2.0
+19,First ScotRail,Oct to Dec 2009,178073.0,86.6,3.5
+23,South West Trains,Oct to Dec 2009,146364.0,89.3,3.2
+26,CrossCountry,Oct to Dec 2009,24453.0,88.6,5.8
+29,East Midlands Trains,Oct to Dec 2009,38484.0,90.9,2.6
+30,Great Western Railway [note 4],Oct to Dec 2009,126549.0,90.0,2.9
+32,London Overground (LOROL),Oct to Dec 2009,32659.0,92.4,3.0
+34,Northern (Serco-Abellio),Oct to Dec 2009,203292.0,87.6,2.8
+37,First TransPennine Express,Oct to Dec 2009,24719.0,88.3,5.6
+39,Arriva Trains Wales,Oct to Dec 2009,79002.0,93.8,2.4
+43,London Midland,Oct to Dec 2009,104914.0,88.3,3.3
+54,National Express East Anglia (originally 'one'),Oct to Dec 2009,147580.0,89.4,2.7
+62,Southern,Oct to Dec 2009,189649.0,87.1,3.6
+73,First Capital Connect,Oct to Dec 2009,80956.0,84.9,5.7
+78,Grand Central,Oct to Dec 2009,685.0,81.5,9.6
+79,Heathrow Express,Oct to Dec 2009,13678.0,95.3,0.9
+81,(First) Hull Trains [note 7],Oct to Dec 2009,1162.0,85.0,7.1
+83,Wrexham and Shropshire,Oct to Dec 2009,696.0,84.8,6.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2010,26996.0,94.3,1.8
+6,Southeastern,Jan to Mar 2010,163303.0,86.0,4.6
+7,East Coast,Jan to Mar 2010,10597.0,86.0,5.7
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2010,28095.0,83.4,6.9
+15,c2c (National Express),Jan to Mar 2010,28441.0,96.8,1.1
+17,Merseyrail,Jan to Mar 2010,49497.0,96.7,1.6
+19,First ScotRail,Jan to Mar 2010,177392.0,89.4,3.0
+23,South West Trains,Jan to Mar 2010,143644.0,92.0,2.5
+26,CrossCountry,Jan to Mar 2010,24741.0,88.8,5.2
+29,East Midlands Trains,Jan to Mar 2010,38266.0,92.7,2.4
+30,Great Western Railway [note 4],Jan to Mar 2010,126242.0,92.6,2.2
+32,London Overground (LOROL),Jan to Mar 2010,33718.0,92.7,3.0
+34,Northern (Serco-Abellio),Jan to Mar 2010,201592.0,91.5,2.1
+37,First TransPennine Express,Jan to Mar 2010,24891.0,91.6,4.1
+39,Arriva Trains Wales,Jan to Mar 2010,78163.0,95.1,2.1
+43,London Midland,Jan to Mar 2010,105898.0,90.3,2.7
+54,National Express East Anglia (originally 'one'),Jan to Mar 2010,147363.0,89.8,2.2
+62,Southern,Jan to Mar 2010,187233.0,89.3,3.4
+73,First Capital Connect,Jan to Mar 2010,87067.0,87.4,5.3
+78,Grand Central,Jan to Mar 2010,674.0,84.8,6.4
+79,Heathrow Express,Jan to Mar 2010,13427.0,95.8,0.8
+81,(First) Hull Trains [note 7],Jan to Mar 2010,1140.0,87.2,6.6
+83,Wrexham and Shropshire,Jan to Mar 2010,687.0,78.6,10.8
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2010,27343.0,95.1,1.5
+6,Southeastern,Apr to Jun 2010,165248.0,92.2,2.3
+7,East Coast,Apr to Jun 2010,10908.0,87.5,4.4
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2010,27961.0,89.5,3.2
+15,c2c (National Express),Apr to Jun 2010,28534.0,96.8,1.1
+17,Merseyrail,Apr to Jun 2010,51225.0,96.3,1.7
+19,First ScotRail,Apr to Jun 2010,182820.0,94.5,1.3
+23,South West Trains,Apr to Jun 2010,148080.0,95.9,1.1
+26,CrossCountry,Apr to Jun 2010,25490.0,90.0,4.9
+29,East Midlands Trains,Apr to Jun 2010,39267.0,94.3,1.7
+30,Great Western Railway [note 4],Apr to Jun 2010,129794.0,92.6,2.2
+32,London Overground (LOROL),Apr to Jun 2010,52837.0,95.0,2.6
+34,Northern (Serco-Abellio),Apr to Jun 2010,206946.0,93.6,1.6
+37,First TransPennine Express,Apr to Jun 2010,25496.0,94.3,2.7
+39,Arriva Trains Wales,Apr to Jun 2010,80415.0,95.6,1.7
+43,London Midland,Apr to Jun 2010,108202.0,92.2,2.0
+54,National Express East Anglia (originally 'one'),Apr to Jun 2010,148358.0,92.0,2.1
+62,Southern,Apr to Jun 2010,191493.0,93.5,1.7
+73,First Capital Connect,Apr to Jun 2010,90302.0,92.3,2.6
+78,Grand Central,Apr to Jun 2010,929.0,83.6,8.3
+79,Heathrow Express,Apr to Jun 2010,13660.0,94.2,1.4
+81,(First) Hull Trains [note 7],Apr to Jun 2010,1153.0,87.7,4.7
+83,Wrexham and Shropshire,Apr to Jun 2010,690.0,82.5,7.4
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2010,27662.0,95.8,1.2
+6,Southeastern,Jul to Sep 2010,170180.0,92.6,2.2
+7,East Coast,Jul to Sep 2010,11235.0,85.9,5.7
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2010,28272.0,91.3,2.6
+15,c2c (National Express),Jul to Sep 2010,28723.0,96.3,1.8
+17,Merseyrail,Jul to Sep 2010,51778.0,96.2,1.8
+19,First ScotRail,Jul to Sep 2010,185483.0,94.5,1.2
+23,South West Trains,Jul to Sep 2010,149432.0,95.5,1.1
+26,CrossCountry,Jul to Sep 2010,25668.0,91.8,3.4
+29,East Midlands Trains,Jul to Sep 2010,39776.0,94.1,1.7
+30,Great Western Railway [note 4],Jul to Sep 2010,131588.0,91.2,2.3
+32,London Overground (LOROL),Jul to Sep 2010,72656.0,95.1,2.6
+34,Northern (Serco-Abellio),Jul to Sep 2010,207603.0,93.3,1.6
+37,First TransPennine Express,Jul to Sep 2010,25874.0,92.9,3.6
+39,Arriva Trains Wales,Jul to Sep 2010,81241.0,95.8,1.4
+43,London Midland,Jul to Sep 2010,109625.0,92.7,1.8
+54,National Express East Anglia (originally 'one'),Jul to Sep 2010,153839.0,92.4,2.1
+62,Southern,Jul to Sep 2010,192153.0,92.6,2.0
+73,First Capital Connect,Jul to Sep 2010,92096.0,91.8,3.1
+78,Grand Central,Jul to Sep 2010,1255.0,84.6,6.6
+79,Heathrow Express,Jul to Sep 2010,13808.0,96.0,0.6
+81,(First) Hull Trains [note 7],Jul to Sep 2010,1171.0,83.6,8.2
+83,Wrexham and Shropshire,Jul to Sep 2010,705.0,88.1,4.9
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2010,25883.0,91.9,2.3
+6,Southeastern,Oct to Dec 2010,160123.0,80.0,6.2
+7,East Coast,Oct to Dec 2010,10529.0,77.9,9.9
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2010,28164.0,77.8,9.5
+15,c2c (National Express),Oct to Dec 2010,28141.0,90.5,4.1
+17,Merseyrail,Oct to Dec 2010,47897.0,92.2,3.1
+19,First ScotRail,Oct to Dec 2010,169256.0,81.5,5.4
+23,South West Trains,Oct to Dec 2010,144164.0,90.3,2.3
+26,CrossCountry,Oct to Dec 2010,24966.0,81.3,8.9
+29,East Midlands Trains,Oct to Dec 2010,38838.0,87.5,4.1
+30,Great Western Railway [note 4],Oct to Dec 2010,126577.0,86.5,3.9
+32,London Overground (LOROL),Oct to Dec 2010,69762.0,93.4,3.4
+34,Northern (Serco-Abellio),Oct to Dec 2010,200769.0,84.1,3.7
+37,First TransPennine Express,Oct to Dec 2010,25235.0,84.0,7.4
+39,Arriva Trains Wales,Oct to Dec 2010,78329.0,90.6,3.9
+43,London Midland,Oct to Dec 2010,105455.0,85.1,4.2
+54,National Express East Anglia (originally 'one'),Oct to Dec 2010,149877.0,86.3,3.7
+62,Southern,Oct to Dec 2010,183670.0,82.0,5.7
+73,First Capital Connect,Oct to Dec 2010,88279.0,83.4,6.6
+78,Grand Central,Oct to Dec 2010,1168.0,78.7,12.8
+79,Heathrow Express,Oct to Dec 2010,13621.0,93.7,1.9
+81,(First) Hull Trains [note 7],Oct to Dec 2010,1083.0,75.7,13.3
+83,Wrexham and Shropshire,Oct to Dec 2010,623.0,72.5,9.4
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2011,26900.0,93.0,2.4
+6,Southeastern,Jan to Mar 2011,164457.0,90.5,2.4
+7,East Coast,Jan to Mar 2011,10905.0,81.7,8.1
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2011,27869.0,87.7,4.3
+15,c2c (National Express),Jan to Mar 2011,28077.0,95.8,1.9
+17,Merseyrail,Jan to Mar 2011,50033.0,94.8,2.6
+19,First ScotRail,Jan to Mar 2011,177432.0,89.0,2.8
+23,South West Trains,Jan to Mar 2011,144643.0,92.7,1.8
+26,CrossCountry,Jan to Mar 2011,25453.0,88.4,5.0
+29,East Midlands Trains,Jan to Mar 2011,38461.0,92.5,1.9
+30,Great Western Railway [note 4],Jan to Mar 2011,126844.0,90.7,2.7
+32,London Overground (LOROL),Jan to Mar 2011,70614.0,95.9,1.8
+34,Northern (Serco-Abellio),Jan to Mar 2011,199268.0,92.1,2.0
+37,First TransPennine Express,Jan to Mar 2011,25064.0,93.0,3.1
+39,Arriva Trains Wales,Jan to Mar 2011,75973.0,93.3,3.2
+43,London Midland,Jan to Mar 2011,104213.0,88.4,3.7
+54,National Express East Anglia (originally 'one'),Jan to Mar 2011,154323.0,90.2,2.0
+62,Southern,Jan to Mar 2011,190759.0,90.1,2.2
+73,First Capital Connect,Jan to Mar 2011,90800.0,89.8,3.9
+78,Grand Central,Jan to Mar 2011,1178.0,84.0,9.0
+79,Heathrow Express,Jan to Mar 2011,13433.0,95.7,1.1
+81,(First) Hull Trains [note 7],Jan to Mar 2011,1119.0,81.4,8.1
+83,Wrexham and Shropshire,Jan to Mar 2011,146.0,74.9,10.5
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2011,28147.0,95.2,1.3
+6,Southeastern,Apr to Jun 2011,164544.0,93.7,1.9
+7,East Coast,Apr to Jun 2011,11596.0,86.8,5.6
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2011,28048.0,87.7,4.0
+15,c2c (National Express),Apr to Jun 2011,27814.0,96.9,1.2
+17,Merseyrail,Apr to Jun 2011,52375.0,96.6,1.6
+19,First ScotRail,Apr to Jun 2011,180793.0,91.9,2.6
+23,South West Trains,Apr to Jun 2011,147620.0,93.9,2.2
+26,CrossCountry,Apr to Jun 2011,25324.0,90.7,3.8
+29,East Midlands Trains,Apr to Jun 2011,39606.0,94.0,1.8
+30,Great Western Railway [note 4],Apr to Jun 2011,129326.0,91.2,2.4
+32,London Overground (LOROL),Apr to Jun 2011,77690.0,96.4,1.9
+34,Northern (Serco-Abellio),Apr to Jun 2011,205809.0,93.2,1.7
+37,First TransPennine Express,Apr to Jun 2011,26272.0,94.1,2.2
+39,Arriva Trains Wales,Apr to Jun 2011,80372.0,94.5,2.0
+43,London Midland,Apr to Jun 2011,106670.0,92.4,2.0
+54,National Express East Anglia (originally 'one'),Apr to Jun 2011,154470.0,92.7,1.8
+62,Southern,Apr to Jun 2011,195129.0,92.8,1.9
+73,First Capital Connect,Apr to Jun 2011,91683.0,92.2,2.8
+78,Grand Central,Apr to Jun 2011,1230.0,85.3,7.6
+79,Heathrow Express,Apr to Jun 2011,13439.0,95.3,0.9
+81,(First) Hull Trains [note 7],Apr to Jun 2011,1112.0,82.5,6.6
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2011,30164.0,91.3,2.2
+6,Southeastern,Jul to Sep 2011,170117.0,92.8,2.6
+7,East Coast,Jul to Sep 2011,12715.0,86.0,6.1
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2011,28287.0,85.8,4.3
+15,c2c (National Express),Jul to Sep 2011,28819.0,96.7,1.4
+17,Merseyrail,Jul to Sep 2011,52915.0,95.7,1.8
+19,First ScotRail,Jul to Sep 2011,181536.0,91.5,2.2
+23,South West Trains,Jul to Sep 2011,149296.0,93.7,1.6
+26,CrossCountry,Jul to Sep 2011,26104.0,90.4,3.8
+29,East Midlands Trains,Jul to Sep 2011,40041.0,93.7,1.8
+30,Great Western Railway [note 4],Jul to Sep 2011,130242.0,91.0,2.2
+32,London Overground (LOROL),Jul to Sep 2011,83181.0,96.4,1.9
+34,Northern (Serco-Abellio),Jul to Sep 2011,208064.0,92.4,1.7
+37,First TransPennine Express,Jul to Sep 2011,25869.0,93.4,2.9
+39,Arriva Trains Wales,Jul to Sep 2011,82036.0,94.2,2.2
+43,London Midland,Jul to Sep 2011,109266.0,91.6,2.0
+54,National Express East Anglia (originally 'one'),Jul to Sep 2011,159318.0,91.4,2.9
+62,Southern,Jul to Sep 2011,197694.0,90.4,3.2
+73,First Capital Connect,Jul to Sep 2011,94113.0,91.1,3.7
+78,Grand Central,Jul to Sep 2011,1271.0,84.4,7.0
+79,Heathrow Express,Jul to Sep 2011,13806.0,94.9,0.9
+81,(First) Hull Trains [note 7],Jul to Sep 2011,1143.0,76.1,9.5
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2011,32981.0,91.6,1.7
+6,Southeastern,Oct to Dec 2011,167052.0,88.8,2.6
+7,East Coast,Oct to Dec 2011,12400.0,85.7,5.6
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2011,27805.0,82.2,5.7
+15,c2c (National Express),Oct to Dec 2011,28779.0,97.0,1.2
+17,Merseyrail,Oct to Dec 2011,51739.0,93.1,2.4
+19,First ScotRail,Oct to Dec 2011,177399.0,86.7,4.0
+23,South West Trains,Oct to Dec 2011,147051.0,89.9,2.3
+26,CrossCountry,Oct to Dec 2011,25635.0,86.8,5.2
+29,East Midlands Trains,Oct to Dec 2011,39300.0,92.4,2.1
+30,Great Western Railway [note 4],Oct to Dec 2011,127610.0,88.4,2.6
+32,London Overground (LOROL),Oct to Dec 2011,82016.0,96.8,1.7
+34,Northern (Serco-Abellio),Oct to Dec 2011,203639.0,88.5,2.1
+37,First TransPennine Express,Oct to Dec 2011,25334.0,91.6,2.9
+39,Arriva Trains Wales,Oct to Dec 2011,80499.0,93.2,2.3
+43,London Midland,Oct to Dec 2011,105679.0,86.9,3.2
+54,National Express East Anglia (originally 'one'),Oct to Dec 2011,154827.0,89.3,2.7
+62,Southern,Oct to Dec 2011,193488.0,88.0,3.0
+73,First Capital Connect,Oct to Dec 2011,92782.0,87.7,4.0
+78,Grand Central,Oct to Dec 2011,1187.0,80.2,8.4
+79,Heathrow Express,Oct to Dec 2011,13442.0,95.3,0.6
+81,(First) Hull Trains [note 7],Oct to Dec 2011,1145.0,83.7,4.6
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2012,33217.0,93.9,1.4
+6,Southeastern,Jan to Mar 2012,169203.0,91.7,2.5
+7,East Coast,Jan to Mar 2012,12460.0,88.1,4.9
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2012,27836.0,87.8,4.0
+15,c2c (National Express),Jan to Mar 2012,28820.0,96.7,1.6
+17,Merseyrail,Jan to Mar 2012,51962.0,95.5,2.7
+19,First ScotRail,Jan to Mar 2012,179482.0,92.5,2.0
+23,South West Trains,Jan to Mar 2012,146073.0,91.6,2.0
+26,CrossCountry,Jan to Mar 2012,25629.0,90.4,4.1
+29,East Midlands Trains,Jan to Mar 2012,39427.0,94.1,2.0
+30,Great Western Railway [note 4],Jan to Mar 2012,128075.0,91.8,1.9
+32,London Overground (LOROL),Jan to Mar 2012,82012.0,96.7,1.8
+34,Northern (Serco-Abellio),Jan to Mar 2012,203595.0,93.2,1.5
+37,First TransPennine Express,Jan to Mar 2012,25328.0,94.2,2.8
+39,Arriva Trains Wales,Jan to Mar 2012,80521.0,94.7,2.0
+43,London Midland,Jan to Mar 2012,106931.0,90.8,2.6
+53,(Abellio) Greater Anglia [note 5],Jan to Mar 2012,160461.0,90.3,2.8
+62,Southern,Jan to Mar 2012,191920.0,88.9,3.0
+73,First Capital Connect,Jan to Mar 2012,92904.0,88.8,3.5
+78,Grand Central,Jan to Mar 2012,1227.0,86.4,5.9
+79,Heathrow Express,Jan to Mar 2012,13360.0,95.6,1.2
+81,(First) Hull Trains [note 7],Jan to Mar 2012,1147.0,84.4,8.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2012,31966.0,94.9,1.6
+6,Southeastern,Apr to Jun 2012,166595.0,92.9,2.3
+7,East Coast,Apr to Jun 2012,12364.0,87.3,5.6
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2012,27502.0,86.3,3.5
+15,c2c (National Express),Apr to Jun 2012,28215.0,97.7,0.9
+17,Merseyrail,Apr to Jun 2012,52532.0,96.4,2.1
+19,First ScotRail,Apr to Jun 2012,181161.0,94.4,1.6
+23,South West Trains,Apr to Jun 2012,146128.0,92.7,1.7
+26,CrossCountry,Apr to Jun 2012,25514.0,89.1,5.1
+29,East Midlands Trains,Apr to Jun 2012,37328.0,93.7,1.7
+30,Great Western Railway [note 4],Apr to Jun 2012,128163.0,91.7,2.2
+32,London Overground (LOROL),Apr to Jun 2012,82551.0,95.8,2.4
+34,Northern (Serco-Abellio),Apr to Jun 2012,206012.0,93.5,1.5
+37,First TransPennine Express,Apr to Jun 2012,25584.0,93.9,2.5
+39,Arriva Trains Wales,Apr to Jun 2012,81045.0,94.8,1.9
+43,London Midland,Apr to Jun 2012,106170.0,91.2,2.0
+53,(Abellio) Greater Anglia [note 5],Apr to Jun 2012,156960.0,92.8,2.2
+62,Southern,Apr to Jun 2012,193120.0,91.1,2.6
+73,First Capital Connect,Apr to Jun 2012,93477.0,90.0,3.5
+78,Grand Central,Apr to Jun 2012,1246.0,85.5,6.1
+79,Heathrow Express,Apr to Jun 2012,13655.0,95.9,1.1
+81,(First) Hull Trains [note 7],Apr to Jun 2012,1132.0,81.1,9.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2012,32916.0,94.8,1.3
+6,Southeastern,Jul to Sep 2012,177487.0,94.3,1.6
+7,East Coast,Jul to Sep 2012,12869.0,89.4,4.5
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2012,28421.0,87.8,4.3
+15,c2c (National Express),Jul to Sep 2012,29051.0,97.9,0.7
+17,Merseyrail,Jul to Sep 2012,53025.0,96.5,1.9
+19,First ScotRail,Jul to Sep 2012,183243.0,94.4,1.3
+23,South West Trains,Jul to Sep 2012,149367.0,93.7,1.5
+26,CrossCountry,Jul to Sep 2012,26034.0,89.1,4.9
+29,East Midlands Trains,Jul to Sep 2012,40234.0,93.8,1.8
+30,Great Western Railway [note 4],Jul to Sep 2012,131028.0,89.6,2.6
+32,London Overground (LOROL),Jul to Sep 2012,86674.0,97.4,1.2
+34,Northern (Serco-Abellio),Jul to Sep 2012,209048.0,91.7,2.0
+37,First TransPennine Express,Jul to Sep 2012,25947.0,93.4,2.9
+39,Arriva Trains Wales,Jul to Sep 2012,81740.0,92.1,3.0
+43,London Midland,Jul to Sep 2012,108145.0,88.6,3.5
+53,(Abellio) Greater Anglia [note 5],Jul to Sep 2012,166219.0,93.8,1.7
+62,Southern,Jul to Sep 2012,198389.0,91.2,2.4
+73,First Capital Connect,Jul to Sep 2012,96584.0,92.8,2.1
+78,Grand Central,Jul to Sep 2012,1276.0,87.1,5.2
+79,Heathrow Express,Jul to Sep 2012,13797.0,94.8,1.1
+81,(First) Hull Trains [note 7],Jul to Sep 2012,1174.0,87.2,4.7
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2012,32082.0,95.1,1.5
+6,Southeastern,Oct to Dec 2012,167111.0,87.5,2.6
+7,East Coast,Oct to Dec 2012,12362.0,81.5,8.2
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2012,27201.0,80.9,5.4
+15,c2c (National Express),Oct to Dec 2012,28626.0,97.5,0.8
+17,Merseyrail,Oct to Dec 2012,51237.0,92.9,2.7
+19,First ScotRail,Oct to Dec 2012,177864.0,90.3,1.5
+23,South West Trains,Oct to Dec 2012,145629.0,88.4,3.0
+26,CrossCountry,Oct to Dec 2012,25458.0,82.7,7.5
+29,East Midlands Trains,Oct to Dec 2012,38920.0,91.1,3.0
+30,Great Western Railway [note 4],Oct to Dec 2012,126405.0,85.1,4.8
+32,London Overground (LOROL),Oct to Dec 2012,85360.0,97.2,1.0
+34,Northern (Serco-Abellio),Oct to Dec 2012,202661.0,87.0,2.4
+37,First TransPennine Express,Oct to Dec 2012,25467.0,89.7,4.0
+39,Arriva Trains Wales,Oct to Dec 2012,79526.0,92.4,2.7
+43,London Midland,Oct to Dec 2012,104262.0,80.3,6.1
+53,(Abellio) Greater Anglia [note 5],Oct to Dec 2012,159391.0,91.5,1.9
+62,Southern,Oct to Dec 2012,188459.0,83.6,3.9
+73,First Capital Connect,Oct to Dec 2012,93575.0,86.4,3.5
+78,Grand Central,Oct to Dec 2012,1267.0,80.1,8.5
+79,Heathrow Express,Oct to Dec 2012,13179.0,90.0,2.9
+81,(First) Hull Trains [note 7],Oct to Dec 2012,1125.0,81.7,8.9
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2013,32221.0,95.0,1.3
+6,Southeastern,Jan to Mar 2013,165609.0,89.4,3.3
+7,East Coast,Jan to Mar 2013,12399.0,77.1,8.7
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2013,27242.0,79.2,7.0
+15,c2c (National Express),Jan to Mar 2013,28002.0,97.1,1.2
+17,Merseyrail,Jan to Mar 2013,50931.0,95.9,2.0
+19,First ScotRail,Jan to Mar 2013,183329.0,92.7,1.5
+23,South West Trains,Jan to Mar 2013,143455.0,90.6,2.9
+26,CrossCountry,Jan to Mar 2013,25566.0,86.3,4.7
+29,East Midlands Trains,Jan to Mar 2013,38632.0,91.3,3.0
+30,Great Western Railway [note 4],Jan to Mar 2013,125798.0,90.0,2.8
+32,London Overground (LOROL),Jan to Mar 2013,93353.0,96.0,1.7
+34,Northern (Serco-Abellio),Jan to Mar 2013,201843.0,90.5,2.1
+37,First TransPennine Express,Jan to Mar 2013,26319.0,90.0,4.6
+39,Arriva Trains Wales,Jan to Mar 2013,78912.0,93.7,2.6
+43,London Midland,Jan to Mar 2013,104703.0,83.8,5.0
+53,(Abellio) Greater Anglia [note 5],Jan to Mar 2013,155744.0,90.9,2.6
+62,Southern,Jan to Mar 2013,181485.0,85.9,4.6
+73,First Capital Connect,Jan to Mar 2013,92972.0,84.1,5.3
+78,Grand Central,Jan to Mar 2013,1394.0,73.7,10.8
+79,Heathrow Express,Jan to Mar 2013,12980.0,92.2,1.8
+81,(First) Hull Trains [note 7],Jan to Mar 2013,1130.0,76.6,9.7
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2013,33013.0,96.2,1.1
+6,Southeastern,Apr to Jun 2013,167797.0,93.9,1.8
+7,East Coast,Apr to Jun 2013,12568.0,87.2,4.2
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2013,27944.0,85.4,3.9
+15,c2c (National Express),Apr to Jun 2013,28451.0,96.7,1.9
+17,Merseyrail,Apr to Jun 2013,52770.0,96.6,1.7
+19,First ScotRail,Apr to Jun 2013,189403.0,92.7,1.8
+23,South West Trains,Apr to Jun 2013,147966.0,93.9,1.4
+26,CrossCountry,Apr to Jun 2013,25913.0,91.2,3.0
+29,East Midlands Trains,Apr to Jun 2013,39819.0,93.7,2.0
+30,Great Western Railway [note 4],Apr to Jun 2013,128329.0,91.4,2.2
+32,London Overground (LOROL),Apr to Jun 2013,94749.0,96.6,1.8
+34,Northern (Serco-Abellio),Apr to Jun 2013,208081.0,93.1,1.4
+37,First TransPennine Express,Apr to Jun 2013,28376.0,94.1,2.8
+39,Arriva Trains Wales,Apr to Jun 2013,81549.0,95.4,1.6
+43,London Midland,Apr to Jun 2013,106910.0,89.0,2.6
+53,(Abellio) Greater Anglia [note 5],Apr to Jun 2013,158462.0,94.5,1.6
+62,Southern,Apr to Jun 2013,189501.0,91.5,2.7
+73,First Capital Connect,Apr to Jun 2013,95420.0,90.9,2.5
+78,Grand Central,Apr to Jun 2013,1405.0,83.0,6.7
+79,Heathrow Express,Apr to Jun 2013,13302.0,94.5,1.1
+81,(First) Hull Trains [note 7],Apr to Jun 2013,1160.0,88.2,3.5
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2013,33595.0,95.8,1.1
+6,Southeastern,Jul to Sep 2013,171739.0,93.4,1.9
+7,East Coast,Jul to Sep 2013,12676.0,85.4,5.4
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2013,28231.0,87.6,4.0
+15,c2c (National Express),Jul to Sep 2013,29010.0,97.5,0.9
+17,Merseyrail,Jul to Sep 2013,54438.0,96.5,1.4
+19,First ScotRail,Jul to Sep 2013,190165.0,91.7,2.1
+23,South West Trains,Jul to Sep 2013,148959.0,92.8,1.8
+26,CrossCountry,Jul to Sep 2013,26773.0,89.1,4.1
+29,East Midlands Trains,Jul to Sep 2013,38519.0,90.2,3.1
+30,Great Western Railway [note 4],Jul to Sep 2013,130359.0,89.1,2.6
+32,London Overground (LOROL),Jul to Sep 2013,95329.0,96.3,1.7
+34,Northern (Serco-Abellio),Jul to Sep 2013,209615.0,91.9,1.8
+37,First TransPennine Express,Jul to Sep 2013,26183.0,88.5,6.7
+39,Arriva Trains Wales,Jul to Sep 2013,81665.0,93.8,2.0
+43,London Midland,Jul to Sep 2013,107685.0,87.4,2.8
+53,(Abellio) Greater Anglia [note 5],Jul to Sep 2013,162920.0,92.4,2.2
+62,Southern,Jul to Sep 2013,191670.0,90.3,3.1
+73,First Capital Connect,Jul to Sep 2013,95464.0,88.8,3.4
+78,Grand Central,Jul to Sep 2013,1369.0,81.4,7.8
+79,Heathrow Express,Jul to Sep 2013,13405.0,94.6,1.5
+81,(First) Hull Trains [note 7],Jul to Sep 2013,1166.0,79.4,7.9
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2013,32694.0,93.5,1.9
+6,Southeastern,Oct to Dec 2013,166625.0,82.5,5.1
+7,East Coast,Oct to Dec 2013,12194.0,79.2,7.6
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2013,26947.0,83.4,6.5
+15,c2c (National Express),Oct to Dec 2013,27461.0,96.3,1.3
+17,Merseyrail,Oct to Dec 2013,51348.0,93.3,2.3
+19,First ScotRail,Oct to Dec 2013,181628.0,87.3,2.8
+23,South West Trains,Oct to Dec 2013,143180.0,85.3,4.0
+26,CrossCountry,Oct to Dec 2013,25403.0,82.5,7.2
+29,East Midlands Trains,Oct to Dec 2013,38722.0,89.5,3.0
+30,Great Western Railway [note 4],Oct to Dec 2013,124737.0,84.4,4.3
+32,London Overground (LOROL),Oct to Dec 2013,91125.0,94.9,2.6
+34,Northern (Serco-Abellio),Oct to Dec 2013,204965.0,86.4,2.3
+37,First TransPennine Express,Oct to Dec 2013,25151.0,87.1,5.6
+39,Arriva Trains Wales,Oct to Dec 2013,79375.0,90.5,3.7
+43,London Midland,Oct to Dec 2013,104094.0,80.3,5.0
+53,(Abellio) Greater Anglia [note 5],Oct to Dec 2013,155111.0,88.5,2.9
+62,Southern,Oct to Dec 2013,185268.0,80.4,6.8
+73,First Capital Connect,Oct to Dec 2013,93287.0,81.0,5.3
+78,Grand Central,Oct to Dec 2013,1382.0,74.2,9.2
+79,Heathrow Express,Oct to Dec 2013,12619.0,91.5,1.4
+81,(First) Hull Trains [note 7],Oct to Dec 2013,1143.0,75.6,9.8
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2014,32556.0,94.0,2.3
+6,Southeastern,Jan to Mar 2014,172615.0,86.1,4.5
+7,East Coast,Jan to Mar 2014,12394.0,84.7,6.2
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2014,25600.0,86.7,5.2
+15,c2c (National Express),Jan to Mar 2014,29182.0,96.1,1.8
+17,Merseyrail,Jan to Mar 2014,50898.0,96.6,1.7
+19,First ScotRail,Jan to Mar 2014,183200.0,93.8,1.6
+23,South West Trains,Jan to Mar 2014,143932.0,86.7,4.0
+26,CrossCountry,Jan to Mar 2014,26016.0,83.9,6.4
+29,East Midlands Trains,Jan to Mar 2014,38916.0,91.7,2.1
+30,Great Western Railway [note 4],Jan to Mar 2014,129393.0,86.5,4.6
+32,London Overground (LOROL),Jan to Mar 2014,91834.0,96.6,1.3
+34,Northern (Serco-Abellio),Jan to Mar 2014,205311.0,92.5,1.6
+37,First TransPennine Express,Jan to Mar 2014,25222.0,91.7,3.6
+39,Arriva Trains Wales,Jan to Mar 2014,78340.0,92.5,3.2
+43,London Midland,Jan to Mar 2014,104130.0,86.6,3.5
+53,(Abellio) Greater Anglia [note 5],Jan to Mar 2014,157682.0,91.3,2.5
+62,Southern,Jan to Mar 2014,184254.0,80.6,6.0
+73,First Capital Connect,Jan to Mar 2014,94224.0,83.5,4.9
+78,Grand Central,Jan to Mar 2014,1566.0,83.6,6.5
+79,Heathrow Express,Jan to Mar 2014,12939.0,94.6,0.7
+81,(First) Hull Trains [note 7],Jan to Mar 2014,1137.0,84.8,7.7
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2014,31389.0,95.4,2.1
+6,Southeastern,Apr to Jun 2014,168735.0,90.5,2.5
+7,East Coast,Apr to Jun 2014,12529.0,91.8,2.6
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2014,25185.0,86.4,3.7
+15,c2c (National Express),Apr to Jun 2014,29577.0,96.7,1.4
+17,Merseyrail,Apr to Jun 2014,52687.0,96.9,1.4
+19,First ScotRail,Apr to Jun 2014,188512.0,94.5,1.4
+23,South West Trains,Apr to Jun 2014,149477.0,92.0,2.3
+26,CrossCountry,Apr to Jun 2014,25683.0,91.9,2.7
+29,East Midlands Trains,Apr to Jun 2014,39746.0,92.4,2.1
+30,Great Western Railway [note 4],Apr to Jun 2014,130368.0,90.5,2.4
+32,London Overground (LOROL),Apr to Jun 2014,91898.0,96.7,1.5
+34,Northern (Serco-Abellio),Apr to Jun 2014,209131.0,93.2,1.3
+37,First TransPennine Express,Apr to Jun 2014,27380.0,90.8,3.5
+39,Arriva Trains Wales,Apr to Jun 2014,81204.0,93.2,2.4
+43,London Midland,Apr to Jun 2014,106297.0,90.7,2.2
+53,(Abellio) Greater Anglia [note 5],Apr to Jun 2014,160464.0,92.3,2.3
+62,Southern,Apr to Jun 2014,189687.0,87.9,3.7
+73,First Capital Connect,Apr to Jun 2014,96531.0,88.0,3.2
+78,Grand Central,Apr to Jun 2014,1521.0,87.7,4.3
+79,Heathrow Express,Apr to Jun 2014,12689.0,93.9,1.2
+81,(First) Hull Trains [note 7],Apr to Jun 2014,1151.0,91.1,2.9
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2014,31694.0,95.7,1.0
+6,Southeastern,Jul to Sep 2014,171917.0,90.9,2.7
+7,East Coast,Jul to Sep 2014,12785.0,88.7,3.9
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2014,25719.0,85.4,4.6
+15,c2c (National Express),Jul to Sep 2014,29001.0,96.1,1.8
+17,Merseyrail,Jul to Sep 2014,53267.0,95.2,2.1
+19,First ScotRail,Jul to Sep 2014,191773.0,90.2,2.3
+23,South West Trains,Jul to Sep 2014,149971.0,91.1,2.8
+26,CrossCountry,Jul to Sep 2014,26033.0,88.8,4.8
+29,East Midlands Trains,Jul to Sep 2014,38992.0,93.1,1.6
+30,Great Western Railway [note 4],Jul to Sep 2014,131793.0,88.6,3.4
+32,London Overground (LOROL),Jul to Sep 2014,94664.0,96.0,1.8
+34,Northern (Serco-Abellio),Jul to Sep 2014,211582.0,91.2,1.9
+37,First TransPennine Express,Jul to Sep 2014,29553.0,88.1,4.7
+39,Arriva Trains Wales,Jul to Sep 2014,82139.0,91.8,2.9
+43,London Midland,Jul to Sep 2014,106885.0,88.8,2.8
+53,(Abellio) Greater Anglia [note 5],Jul to Sep 2014,164702.0,90.4,3.1
+62,Southern,Jul to Sep 2014,189901.0,87.2,3.9
+73,First Capital Connect,Jul to Sep 2014,97766.0,88.1,3.3
+78,Grand Central,Jul to Sep 2014,1613.0,88.1,4.7
+79,Heathrow Express,Jul to Sep 2014,13097.0,94.7,1.3
+81,(First) Hull Trains [note 7],Jul to Sep 2014,1165.0,86.9,6.1
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2014,30568.0,94.0,1.7
+6,Southeastern,Oct to Dec 2014,166707.0,84.5,3.3
+7,East Coast,Oct to Dec 2014,12302.0,82.6,5.8
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2014,25366.0,82.3,6.1
+15,c2c (National Express),Oct to Dec 2014,28250.0,97.3,1.0
+17,Merseyrail,Oct to Dec 2014,51101.0,94.0,2.3
+19,First ScotRail,Oct to Dec 2014,182936.0,87.3,2.7
+23,South West Trains,Oct to Dec 2014,145122.0,86.9,3.3
+26,CrossCountry,Oct to Dec 2014,25243.0,84.0,6.1
+29,East Midlands Trains,Oct to Dec 2014,39031.0,89.9,2.2
+30,Great Western Railway [note 4],Oct to Dec 2014,126401.0,85.1,3.7
+32,London Overground (LOROL),Oct to Dec 2014,93374.0,94.0,2.1
+34,Northern (Serco-Abellio),Oct to Dec 2014,205920.0,86.5,2.3
+37,First TransPennine Express,Oct to Dec 2014,28669.0,84.2,5.6
+39,Arriva Trains Wales,Oct to Dec 2014,79623.0,92.0,2.8
+43,London Midland,Oct to Dec 2014,102523.0,83.7,3.5
+53,(Abellio) Greater Anglia [note 5],Oct to Dec 2014,159382.0,89.3,2.5
+62,Southern,Oct to Dec 2014,182303.0,78.6,5.4
+74,Govia Thameslink Railway,Oct to Dec 2014,95180.0,80.7,5.5
+78,Grand Central,Oct to Dec 2014,1543.0,85.2,4.2
+79,Heathrow Express,Oct to Dec 2014,12538.0,89.5,2.7
+81,(First) Hull Trains [note 7],Oct to Dec 2014,1139.0,85.1,5.2
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2015,33236.0,94.7,1.5
+6,Southeastern,Jan to Mar 2015,155933.0,91.6,2.5
+7,East Coast,Jan to Mar 2015,12595.0,91.3,2.7
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2015,25437.0,84.9,5.4
+15,c2c (National Express),Jan to Mar 2015,28233.0,97.5,0.9
+17,Merseyrail,Jan to Mar 2015,51078.0,96.1,1.9
+19,First ScotRail,Jan to Mar 2015,186482.0,89.8,3.3
+23,South West Trains,Jan to Mar 2015,143558.0,90.5,2.3
+26,CrossCountry,Jan to Mar 2015,26740.0,90.4,4.3
+29,East Midlands Trains,Jan to Mar 2015,38892.0,93.1,2.3
+30,Great Western Railway [note 4],Jan to Mar 2015,128673.0,91.2,2.4
+32,London Overground (LOROL),Jan to Mar 2015,93623.0,93.6,2.0
+34,Northern (Serco-Abellio),Jan to Mar 2015,204681.0,92.8,1.4
+37,First TransPennine Express,Jan to Mar 2015,28719.0,91.5,3.3
+39,Arriva Trains Wales,Jan to Mar 2015,78999.0,94.9,2.0
+43,London Midland,Jan to Mar 2015,104485.0,88.6,2.7
+53,(Abellio) Greater Anglia [note 5],Jan to Mar 2015,158131.0,92.2,2.2
+62,Southern,Jan to Mar 2015,183747.0,78.3,6.2
+74,Govia Thameslink Railway,Jan to Mar 2015,104420.0,83.9,5.1
+78,Grand Central,Jan to Mar 2015,1556.0,91.7,2.7
+79,Heathrow Express,Jan to Mar 2015,12570.0,92.2,1.3
+81,(First) Hull Trains [note 7],Jan to Mar 2015,1132.0,89.8,4.8
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2015,31935.0,95.1,1.4
+3,TfL Rail,Apr to Jun 2015,20453.0,91.2,3.7
+6,Southeastern,Apr to Jun 2015,155130.0,90.4,3.1
+11,Virgin Trains East Coast,Apr to Jun 2015,12594.0,89.4,3.4
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2015,25060.0,87.8,4.3
+15,c2c (National Express),Apr to Jun 2015,28144.0,97.4,1.0
+17,Merseyrail,Apr to Jun 2015,52562.0,96.5,1.5
+21,ScotRail (Abellio),Apr to Jun 2015,189378.0,93.9,1.8
+23,South West Trains,Apr to Jun 2015,148063.0,92.6,2.4
+25,Caledonian Sleeper,Apr to Jun 2015,533.0,88.3,8.1
+26,CrossCountry,Apr to Jun 2015,26104.0,91.6,3.1
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2015,109277.0,90.6,2.6
+29,East Midlands Trains,Apr to Jun 2015,39804.0,94.8,1.4
+30,Great Western Railway [note 4],Apr to Jun 2015,128578.0,90.1,2.7
+32,London Overground (LOROL),Apr to Jun 2015,127464.0,94.5,2.3
+34,Northern (Serco-Abellio),Apr to Jun 2015,210669.0,93.0,1.4
+37,First TransPennine Express,Apr to Jun 2015,29144.0,91.4,3.8
+39,Arriva Trains Wales,Apr to Jun 2015,81957.0,94.2,2.3
+43,London Midland,Apr to Jun 2015,105799.0,89.1,2.9
+62,Southern,Apr to Jun 2015,189981.0,85.2,4.7
+74,Govia Thameslink Railway,Apr to Jun 2015,106890.0,87.3,4.1
+78,Grand Central,Apr to Jun 2015,1610.0,90.0,2.9
+79,Heathrow Express,Apr to Jun 2015,12903.0,93.1,1.5
+81,(First) Hull Trains [note 7],Apr to Jun 2015,1163.0,89.7,3.7
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2015,32499.0,95.0,1.3
+3,TfL Rail,Jul to Sep 2015,21863.0,96.0,1.7
+6,Southeastern,Jul to Sep 2015,159707.0,88.9,3.3
+11,Virgin Trains East Coast,Jul to Sep 2015,12827.0,86.8,5.7
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2015,26046.0,88.5,3.7
+15,c2c (National Express),Jul to Sep 2015,28999.0,97.6,1.1
+17,Merseyrail,Jul to Sep 2015,53144.0,96.0,1.8
+21,ScotRail (Abellio),Jul to Sep 2015,191321.0,92.1,2.1
+23,South West Trains,Jul to Sep 2015,149954.0,91.2,2.8
+25,Caledonian Sleeper,Jul to Sep 2015,547.0,90.0,7.7
+26,CrossCountry,Jul to Sep 2015,25946.0,89.9,3.9
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2015,111520.0,89.8,2.9
+29,East Midlands Trains,Jul to Sep 2015,39948.0,92.4,2.6
+30,Great Western Railway [note 4],Jul to Sep 2015,133727.0,89.3,2.5
+32,London Overground (LOROL),Jul to Sep 2015,127576.0,94.9,2.0
+34,Northern (Serco-Abellio),Jul to Sep 2015,213092.0,92.1,1.5
+36,Govia Thameslink Railway,Jul to Sep 2015,301313.0,84.0,4.9
+37,First TransPennine Express,Jul to Sep 2015,29790.0,90.7,4.2
+39,Arriva Trains Wales,Jul to Sep 2015,83643.0,92.6,2.4
+43,London Midland,Jul to Sep 2015,107506.0,88.9,2.9
+78,Grand Central,Jul to Sep 2015,1630.0,88.5,4.2
+79,Heathrow Express,Jul to Sep 2015,13279.0,92.3,1.3
+82,Hull Trains,Jul to Sep 2015,1180.0,86.5,5.8
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2015,34407.0,92.3,2.0
+3,TfL Rail,Oct to Dec 2015,21498.0,95.2,1.9
+6,Southeastern,Oct to Dec 2015,155010.0,83.0,3.8
+11,Virgin Trains East Coast,Oct to Dec 2015,12572.0,80.3,7.2
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2015,25634.0,81.8,6.3
+15,c2c (National Express),Oct to Dec 2015,29184.0,96.1,1.4
+17,Merseyrail,Oct to Dec 2015,51594.0,93.1,2.4
+21,ScotRail (Abellio),Oct to Dec 2015,185915.0,85.5,3.1
+23,South West Trains,Oct to Dec 2015,148327.0,87.2,2.8
+25,Caledonian Sleeper,Oct to Dec 2015,510.0,80.3,15.0
+26,CrossCountry,Oct to Dec 2015,25797.0,85.7,4.8
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2015,107463.0,86.6,3.1
+29,East Midlands Trains,Oct to Dec 2015,39404.0,90.7,1.9
+30,Great Western Railway [note 4],Oct to Dec 2015,129045.0,87.2,2.7
+32,London Overground (LOROL),Oct to Dec 2015,125563.0,93.5,2.5
+34,Northern (Serco-Abellio),Oct to Dec 2015,208223.0,85.9,2.3
+36,Govia Thameslink Railway,Oct to Dec 2015,291677.0,75.9,6.4
+37,First TransPennine Express,Oct to Dec 2015,28869.0,79.8,9.7
+39,Arriva Trains Wales,Oct to Dec 2015,80593.0,89.9,3.5
+43,London Midland,Oct to Dec 2015,105005.0,84.7,3.2
+78,Grand Central,Oct to Dec 2015,1578.0,83.8,6.2
+79,Heathrow Express,Oct to Dec 2015,12268.0,88.9,3.2
+82,Hull Trains,Oct to Dec 2015,1151.0,80.8,7.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2016,35439.0,95.2,0.9
+3,TfL Rail,Jan to Mar 2016,18666.0,93.2,3.4
+6,Southeastern,Jan to Mar 2016,159556.0,85.3,4.1
+11,Virgin Trains East Coast,Jan to Mar 2016,12686.0,84.3,5.8
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2016,26294.0,86.1,4.4
+15,c2c (National Express),Jan to Mar 2016,32004.0,95.8,1.5
+17,Merseyrail,Jan to Mar 2016,51199.0,95.4,2.0
+21,ScotRail (Abellio),Jan to Mar 2016,185666.0,90.8,2.4
+23,South West Trains,Jan to Mar 2016,146274.0,89.2,3.0
+25,Caledonian Sleeper,Jan to Mar 2016,488.0,85.2,10.9
+26,CrossCountry,Jan to Mar 2016,25620.0,90.5,3.8
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2016,107526.0,90.2,2.7
+29,East Midlands Trains,Jan to Mar 2016,39272.0,93.3,2.1
+30,Great Western Railway [note 4],Jan to Mar 2016,128137.0,91.2,2.5
+32,London Overground (LOROL),Jan to Mar 2016,125181.0,94.7,1.8
+34,Northern (Serco-Abellio),Jan to Mar 2016,206614.0,91.8,1.7
+36,Govia Thameslink Railway,Jan to Mar 2016,287582.0,80.1,5.4
+37,First TransPennine Express,Jan to Mar 2016,28903.0,89.0,5.5
+39,Arriva Trains Wales,Jan to Mar 2016,79966.0,92.0,2.8
+43,London Midland,Jan to Mar 2016,103924.0,89.8,2.5
+78,Grand Central,Jan to Mar 2016,1553.0,84.0,4.9
+79,Heathrow Express,Jan to Mar 2016,12186.0,93.0,1.8
+82,Hull Trains,Jan to Mar 2016,1142.0,84.2,6.1
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2016,35812.0,93.5,1.8
+3,TfL Rail,Apr to Jun 2016,33169.0,91.8,4.3
+6,Southeastern,Apr to Jun 2016,162783.0,88.2,3.6
+11,Virgin Trains East Coast,Apr to Jun 2016,12692.0,85.2,6.5
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2016,25862.0,89.7,3.3
+15,c2c (National Express),Apr to Jun 2016,31750.0,95.8,1.6
+17,Merseyrail,Apr to Jun 2016,52501.0,96.4,1.6
+21,ScotRail (Abellio),Apr to Jun 2016,179707.0,91.9,2.3
+23,South West Trains,Apr to Jun 2016,149640.0,89.7,3.7
+25,Caledonian Sleeper,Apr to Jun 2016,530.0,91.8,6.7
+26,CrossCountry,Apr to Jun 2016,25907.0,91.4,3.7
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2016,110681.0,90.5,3.1
+29,East Midlands Trains,Apr to Jun 2016,39949.0,92.9,2.4
+30,Great Western Railway [note 4],Apr to Jun 2016,125709.0,90.6,2.8
+32,London Overground (LOROL),Apr to Jun 2016,127062.0,94.8,2.4
+33,Northern (Arriva),Apr to Jun 2016,218350.0,92.8,1.8
+36,Govia Thameslink Railway,Apr to Jun 2016,285949.0,76.1,9.3
+38,TransPennine Express,Apr to Jun 2016,21555.0,90.0,5.1
+39,Arriva Trains Wales,Apr to Jun 2016,83121.0,93.4,2.1
+43,London Midland,Apr to Jun 2016,106459.0,90.5,2.8
+78,Grand Central,Apr to Jun 2016,1594.0,86.9,5.0
+79,Heathrow Express,Apr to Jun 2016,12470.0,89.5,2.6
+82,Hull Trains,Apr to Jun 2016,1159.0,85.5,6.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2016,36233.0,91.7,2.4
+3,TfL Rail,Jul to Sep 2016,34593.0,92.7,2.3
+6,Southeastern,Jul to Sep 2016,165692.0,87.8,3.7
+11,Virgin Trains East Coast,Jul to Sep 2016,12913.0,81.6,8.4
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2016,26107.0,89.7,3.5
+15,c2c (National Express),Jul to Sep 2016,32384.0,94.6,2.0
+17,Merseyrail,Jul to Sep 2016,53160.0,96.0,1.8
+21,ScotRail (Abellio),Jul to Sep 2016,186635.0,90.2,2.5
+23,South West Trains,Jul to Sep 2016,151111.0,88.1,3.3
+25,Caledonian Sleeper,Jul to Sep 2016,545.0,87.0,10.3
+26,CrossCountry,Jul to Sep 2016,26570.0,90.2,3.6
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2016,112458.0,89.3,3.0
+29,East Midlands Trains,Jul to Sep 2016,40033.0,92.4,2.3
+30,Great Western Railway [note 4],Jul to Sep 2016,127442.0,87.4,3.3
+32,London Overground (LOROL),Jul to Sep 2016,126307.0,95.3,2.1
+33,Northern (Arriva),Jul to Sep 2016,221217.0,92.5,1.7
+36,Govia Thameslink Railway,Jul to Sep 2016,274424.0,73.1,9.9
+38,TransPennine Express,Jul to Sep 2016,21408.0,90.5,4.1
+39,Arriva Trains Wales,Jul to Sep 2016,83902.0,91.7,2.8
+43,London Midland,Jul to Sep 2016,107587.0,90.4,2.4
+78,Grand Central,Jul to Sep 2016,1630.0,83.3,6.6
+79,Heathrow Express,Jul to Sep 2016,13296.0,91.8,1.9
+82,Hull Trains,Jul to Sep 2016,1182.0,81.6,7.3
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2016,35350.0,93.0,1.9
+3,TfL Rail,Oct to Dec 2016,32209.0,90.5,3.0
+6,Southeastern,Oct to Dec 2016,161879.0,82.2,4.2
+11,Virgin Trains East Coast,Oct to Dec 2016,12695.0,79.6,6.8
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2016,25604.0,87.0,4.5
+15,c2c (National Express),Oct to Dec 2016,31537.0,92.4,2.9
+17,Merseyrail,Oct to Dec 2016,52413.0,94.3,2.1
+21,ScotRail (Abellio),Oct to Dec 2016,189887.0,86.8,3.1
+23,South West Trains,Oct to Dec 2016,148064.0,82.9,3.9
+25,Caledonian Sleeper,Oct to Dec 2016,538.0,86.1,9.5
+26,CrossCountry,Oct to Dec 2016,25778.0,86.1,4.5
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2016,110123.0,85.9,3.1
+29,East Midlands Trains,Oct to Dec 2016,39228.0,88.9,2.8
+30,Great Western Railway [note 4],Oct to Dec 2016,123776.0,85.6,3.6
+31,London Overground (Arriva Rail London),Oct to Dec 2016,117394.0,94.2,2.2
+33,Northern (Arriva),Oct to Dec 2016,217117.0,87.6,2.2
+36,Govia Thameslink Railway,Oct to Dec 2016,265502.0,68.8,11.0
+38,TransPennine Express,Oct to Dec 2016,21228.0,85.1,5.7
+39,Arriva Trains Wales,Oct to Dec 2016,80367.0,88.9,4.3
+43,London Midland,Oct to Dec 2016,105160.0,84.9,3.6
+78,Grand Central,Oct to Dec 2016,1585.0,83.6,4.7
+79,Heathrow Express,Oct to Dec 2016,12009.0,89.0,1.2
+82,Hull Trains,Oct to Dec 2016,1154.0,79.4,8.1
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2017,35467.0,94.3,1.2
+3,TfL Rail,Jan to Mar 2017,30927.0,92.3,2.6
+6,Southeastern,Jan to Mar 2017,160702.0,86.2,4.7
+11,Virgin Trains East Coast,Jan to Mar 2017,12801.0,86.1,5.9
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2017,25271.0,89.9,4.2
+15,c2c (National Express),Jan to Mar 2017,31428.0,95.2,2.2
+17,Merseyrail,Jan to Mar 2017,59986.0,96.4,1.5
+21,ScotRail (Abellio),Jan to Mar 2017,189182.0,92.5,2.1
+23,South West Trains,Jan to Mar 2017,144807.0,87.8,3.3
+25,Caledonian Sleeper,Jan to Mar 2017,548.0,92.0,5.1
+26,CrossCountry,Jan to Mar 2017,25188.0,91.1,4.1
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2017,107207.0,89.5,3.1
+29,East Midlands Trains,Jan to Mar 2017,39065.0,93.7,2.1
+30,Great Western Railway [note 4],Jan to Mar 2017,128288.0,90.6,2.2
+31,London Overground (Arriva Rail London),Jan to Mar 2017,119593.0,93.6,2.8
+33,Northern (Arriva),Jan to Mar 2017,211868.0,91.6,2.1
+36,Govia Thameslink Railway,Jan to Mar 2017,271002.0,78.8,6.7
+38,TransPennine Express,Jan to Mar 2017,20865.0,89.6,5.1
+39,Arriva Trains Wales,Jan to Mar 2017,80777.0,93.4,2.5
+43,London Midland,Jan to Mar 2017,104679.0,89.5,2.9
+78,Grand Central,Jan to Mar 2017,1544.0,86.4,6.3
+79,Heathrow Express,Jan to Mar 2017,12767.0,88.5,1.6
+82,Hull Trains,Jan to Mar 2017,1147.0,80.7,8.8
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2017,35451.0,92.6,1.4
+3,TfL Rail,Apr to Jun 2017,33066.0,91.2,3.1
+6,Southeastern,Apr to Jun 2017,161614.0,92.4,2.6
+11,Virgin Trains East Coast,Apr to Jun 2017,13023.0,87.4,4.9
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2017,25313.0,89.0,3.9
+15,c2c (National Express),Apr to Jun 2017,30911.0,95.4,2.0
+17,Merseyrail,Apr to Jun 2017,60543.0,96.6,1.3
+21,ScotRail (Abellio),Apr to Jun 2017,192365.0,92.5,2.4
+23,South West Trains,Apr to Jun 2017,148752.0,89.1,3.3
+25,Caledonian Sleeper,Apr to Jun 2017,526.0,87.4,10.6
+26,CrossCountry,Apr to Jun 2017,25635.0,90.1,3.7
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2017,110461.0,90.6,2.6
+29,East Midlands Trains,Apr to Jun 2017,39957.0,93.6,2.0
+30,Great Western Railway [note 4],Apr to Jun 2017,131101.0,88.5,3.2
+31,London Overground (Arriva Rail London),Apr to Jun 2017,128573.0,95.6,2.0
+33,Northern (Arriva),Apr to Jun 2017,213730.0,91.4,2.0
+36,Govia Thameslink Railway,Apr to Jun 2017,287280.0,84.4,5.3
+38,TransPennine Express,Apr to Jun 2017,21190.0,90.4,4.2
+39,Arriva Trains Wales,Apr to Jun 2017,82714.0,93.6,2.2
+43,London Midland,Apr to Jun 2017,106353.0,90.9,2.6
+78,Grand Central,Apr to Jun 2017,1609.0,88.0,4.2
+79,Heathrow Express,Apr to Jun 2017,13058.0,90.5,1.8
+82,Hull Trains,Apr to Jun 2017,1174.0,83.2,5.0
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2017,36012.0,93.1,1.5
+3,TfL Rail,Jul to Sep 2017,36094.0,91.1,3.7
+6,Southeastern,Jul to Sep 2017,164286.0,90.6,2.9
+11,Virgin Trains East Coast,Jul to Sep 2017,13410.0,86.5,4.7
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2017,25834.0,87.6,5.0
+15,c2c (National Express),Jul to Sep 2017,32234.0,95.9,2.0
+17,Merseyrail,Jul to Sep 2017,50264.0,93.5,2.5
+21,ScotRail (Abellio),Jul to Sep 2017,195336.0,92.6,2.2
+24,South Western Railway,Jul to Sep 2017,144704.0,83.1,4.8
+25,Caledonian Sleeper,Jul to Sep 2017,550.0,91.7,6.1
+26,CrossCountry,Jul to Sep 2017,26629.0,90.9,3.2
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2017,113426.0,90.2,2.7
+29,East Midlands Trains,Jul to Sep 2017,40910.0,93.9,1.5
+30,Great Western Railway [note 4],Jul to Sep 2017,135531.0,86.7,3.8
+31,London Overground (Arriva Rail London),Jul to Sep 2017,127483.0,95.6,2.1
+33,Northern (Arriva),Jul to Sep 2017,212532.0,91.0,1.8
+36,Govia Thameslink Railway,Jul to Sep 2017,287297.0,83.0,6.1
+38,TransPennine Express,Jul to Sep 2017,21680.0,89.9,4.7
+39,Arriva Trains Wales,Jul to Sep 2017,84976.0,93.0,2.3
+43,London Midland,Jul to Sep 2017,108061.0,90.5,2.6
+78,Grand Central,Jul to Sep 2017,1620.0,86.0,5.3
+79,Heathrow Express,Jul to Sep 2017,13691.0,93.3,1.6
+82,Hull Trains,Jul to Sep 2017,1199.0,78.5,4.3
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2017,35135.0,92.0,2.0
+3,TfL Rail,Oct to Dec 2017,32162.0,87.7,5.3
+6,Southeastern,Oct to Dec 2017,159203.0,85.5,3.8
+11,Virgin Trains East Coast,Oct to Dec 2017,12964.0,78.3,7.8
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2017,25501.0,78.3,8.8
+15,c2c (National Express),Oct to Dec 2017,31386.0,97.0,1.3
+17,Merseyrail,Oct to Dec 2017,50476.0,94.0,2.2
+21,ScotRail (Abellio),Oct to Dec 2017,188528.0,84.1,4.3
+24,South Western Railway,Oct to Dec 2017,144911.0,83.5,3.8
+25,Caledonian Sleeper,Oct to Dec 2017,521.0,78.1,15.9
+26,CrossCountry,Oct to Dec 2017,24408.0,83.2,6.4
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2017,108113.0,87.4,3.2
+29,East Midlands Trains,Oct to Dec 2017,39658.0,89.8,2.2
+30,Great Western Railway [note 4],Oct to Dec 2017,130764.0,83.9,4.9
+31,London Overground (Arriva Rail London),Oct to Dec 2017,120130.0,93.7,3.3
+33,Northern (Arriva),Oct to Dec 2017,211489.0,83.1,2.9
+36,Govia Thameslink Railway,Oct to Dec 2017,284661.0,76.8,7.5
+38,TransPennine Express,Oct to Dec 2017,21298.0,81.2,7.0
+39,Arriva Trains Wales,Oct to Dec 2017,81569.0,89.7,3.9
+43,London Midland,Oct to Dec 2017,104500.0,82.7,4.6
+78,Grand Central,Oct to Dec 2017,1542.0,83.0,6.3
+79,Heathrow Express,Oct to Dec 2017,12964.0,88.7,1.7
+82,Hull Trains,Oct to Dec 2017,1136.0,76.9,9.5
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2018,35173.0,92.7,2.1
+3,TfL Rail,Jan to Mar 2018,31173.0,89.1,5.4
+6,Southeastern,Jan to Mar 2018,155835.0,86.3,4.4
+11,Virgin Trains East Coast,Jan to Mar 2018,13037.0,73.8,9.9
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2018,25331.0,81.7,7.6
+15,c2c (National Express),Jan to Mar 2018,30641.0,93.0,4.0
+17,Merseyrail,Jan to Mar 2018,48767.0,95.2,2.1
+21,ScotRail (Abellio),Jan to Mar 2018,182543.0,88.5,4.0
+24,South Western Railway,Jan to Mar 2018,143210.0,81.4,5.9
+25,Caledonian Sleeper,Jan to Mar 2018,534.0,85.2,10.3
+26,CrossCountry,Jan to Mar 2018,25222.0,86.2,6.6
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2018,102694.0,87.0,4.6
+29,East Midlands Trains,Jan to Mar 2018,38994.0,90.2,3.7
+30,Great Western Railway [note 4],Jan to Mar 2018,135104.0,84.1,6.0
+31,London Overground (Arriva Rail London),Jan to Mar 2018,126249.0,92.5,4.7
+33,Northern (Arriva),Jan to Mar 2018,208024.0,87.3,3.3
+36,Govia Thameslink Railway,Jan to Mar 2018,282341.0,81.1,6.1
+38,TransPennine Express,Jan to Mar 2018,21187.0,83.8,7.9
+39,Arriva Trains Wales,Jan to Mar 2018,80619.0,92.7,3.8
+44,West Midlands Trains,Jan to Mar 2018,104477.0,85.6,5.1
+78,Grand Central,Jan to Mar 2018,1549.0,78.0,9.9
+79,Heathrow Express,Jan to Mar 2018,12942.0,89.9,3.3
+82,Hull Trains,Jan to Mar 2018,1032.0,66.4,14.1
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2018,35445.0,94.1,1.4
+3,TfL Rail,Apr to Jun 2018,34585.0,92.1,4.2
+6,Southeastern,Apr to Jun 2018,163736.0,88.3,4.1
+11,Virgin Trains East Coast,Apr to Jun 2018,13645.0,75.3,8.7
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2018,25482.0,85.0,4.7
+15,c2c (National Express),Apr to Jun 2018,31344.0,93.9,3.4
+17,Merseyrail,Apr to Jun 2018,52122.0,96.1,1.6
+21,ScotRail (Abellio),Apr to Jun 2018,191752.0,90.3,2.9
+24,South Western Railway,Apr to Jun 2018,149010.0,87.6,2.9
+25,Caledonian Sleeper,Apr to Jun 2018,549.0,92.4,5.3
+26,CrossCountry,Apr to Jun 2018,26265.0,84.9,5.7
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2018,109486.0,89.5,3.0
+29,East Midlands Trains,Apr to Jun 2018,40341.0,91.4,2.2
+30,Great Western Railway [note 4],Apr to Jun 2018,135138.0,82.0,5.3
+31,London Overground (Arriva Rail London),Apr to Jun 2018,131360.0,95.0,2.8
+33,Northern (Arriva),Apr to Jun 2018,213585.0,81.0,5.5
+36,Govia Thameslink Railway,Apr to Jun 2018,298775.0,81.3,8.0
+38,TransPennine Express,Apr to Jun 2018,23594.0,76.6,11.3
+39,Arriva Trains Wales,Apr to Jun 2018,83780.0,92.3,2.7
+44,West Midlands Trains,Apr to Jun 2018,108178.0,87.9,3.1
+78,Grand Central,Apr to Jun 2018,1577.0,76.3,9.0
+79,Heathrow Express,Apr to Jun 2018,13354.0,88.6,2.6
+82,Hull Trains,Apr to Jun 2018,1141.0,71.6,11.7
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2018,36005.0,90.5,2.3
+3,TfL Rail,Jul to Sep 2018,35650.0,94.4,2.5
+6,Southeastern,Jul to Sep 2018,167619.0,90.6,3.0
+9,London North Eastern Railway,Jul to Sep 2018,13636.0,70.9,9.6
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2018,25836.0,80.9,6.1
+15,c2c (National Express),Jul to Sep 2018,32324.0,93.2,3.1
+17,Merseyrail,Jul to Sep 2018,52893.0,94.5,2.7
+21,ScotRail (Abellio),Jul to Sep 2018,193883.0,87.9,3.2
+24,South Western Railway,Jul to Sep 2018,143416.0,81.2,4.2
+25,Caledonian Sleeper,Jul to Sep 2018,553.0,89.0,7.8
+26,CrossCountry,Jul to Sep 2018,26546.0,80.9,7.4
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2018,111480.0,86.4,3.8
+29,East Midlands Trains,Jul to Sep 2018,40568.0,88.2,3.5
+30,Great Western Railway [note 4],Jul to Sep 2018,134659.0,82.0,4.7
+31,London Overground (Arriva Rail London),Jul to Sep 2018,133147.0,93.3,4.1
+33,Northern (Arriva),Jul to Sep 2018,220104.0,80.6,4.2
+36,Govia Thameslink Railway,Jul to Sep 2018,317914.0,82.1,7.6
+38,TransPennine Express,Jul to Sep 2018,26246.0,71.9,14.1
+39,Arriva Trains Wales,Jul to Sep 2018,84806.0,90.4,3.3
+44,West Midlands Trains,Jul to Sep 2018,111058.0,85.8,3.9
+78,Grand Central,Jul to Sep 2018,1584.0,75.1,10.0
+79,Heathrow Express,Jul to Sep 2018,13696.0,93.3,1.0
+82,Hull Trains,Jul to Sep 2018,1160.0,70.9,9.3
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2018,35218.0,93.4,1.9
+3,TfL Rail,Oct to Dec 2018,33220.0,93.4,2.9
+6,Southeastern,Oct to Dec 2018,162383.0,86.3,4.3
+9,London North Eastern Railway,Oct to Dec 2018,12949.0,72.2,7.7
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2018,25931.0,83.9,5.1
+15,c2c (National Express),Oct to Dec 2018,31392.0,95.3,2.4
+17,Merseyrail,Oct to Dec 2018,50791.0,95.7,1.7
+21,ScotRail (Abellio),Oct to Dec 2018,187818.0,82.4,4.8
+24,South Western Railway,Oct to Dec 2018,138319.0,75.7,5.6
+25,Caledonian Sleeper,Oct to Dec 2018,522.0,88.2,9.1
+26,CrossCountry,Oct to Dec 2018,25481.0,82.0,6.5
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2018,105646.0,85.2,3.1
+29,East Midlands Trains,Oct to Dec 2018,39535.0,86.6,3.0
+30,Great Western Railway [note 4],Oct to Dec 2018,131512.0,84.1,4.1
+31,London Overground (Arriva Rail London),Oct to Dec 2018,129803.0,93.8,4.2
+33,Northern (Arriva),Oct to Dec 2018,204913.0,74.3,4.3
+36,Govia Thameslink Railway,Oct to Dec 2018,308047.0,81.7,5.7
+38,TransPennine Express,Oct to Dec 2018,26681.0,71.1,12.7
+41,TfW Rail (Keolis or Amey),Oct to Dec 2018,80374.0,89.2,3.8
+44,West Midlands Trains,Oct to Dec 2018,107897.0,83.7,3.6
+78,Grand Central,Oct to Dec 2018,1547.0,78.0,7.0
+79,Heathrow Express,Oct to Dec 2018,12730.0,89.7,2.5
+82,Hull Trains,Oct to Dec 2018,938.0,65.4,14.1
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2019,35186.0,93.8,1.9
+3,TfL Rail,Jan to Mar 2019,32212.0,95.6,2.0
+6,Southeastern,Jan to Mar 2019,160814.0,88.2,4.4
+9,London North Eastern Railway,Jan to Mar 2019,12923.0,81.1,6.3
+13,Virgin Trains (West Coast) [note 1],Jan to Mar 2019,25866.0,86.1,4.7
+15,c2c (National Express),Jan to Mar 2019,30551.0,96.0,2.0
+17,Merseyrail,Jan to Mar 2019,53940.0,95.8,2.1
+21,ScotRail (Abellio),Jan to Mar 2019,196686.0,88.7,3.9
+24,South Western Railway,Jan to Mar 2019,145637.0,84.4,4.3
+25,Caledonian Sleeper,Jan to Mar 2019,533.0,89.3,7.3
+26,CrossCountry,Jan to Mar 2019,25679.0,90.0,3.8
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2019,103418.0,90.4,3.3
+29,East Midlands Trains,Jan to Mar 2019,39312.0,91.8,2.4
+30,Great Western Railway [note 4],Jan to Mar 2019,132070.0,90.6,2.7
+31,London Overground (Arriva Rail London),Jan to Mar 2019,128059.0,93.3,4.2
+33,Northern (Arriva),Jan to Mar 2019,222708.0,86.5,2.7
+36,Govia Thameslink Railway,Jan to Mar 2019,325333.0,85.7,5.3
+38,TransPennine Express,Jan to Mar 2019,28971.0,84.8,6.4
+41,TfW Rail (Keolis or Amey),Jan to Mar 2019,81008.0,93.7,2.4
+44,West Midlands Trains,Jan to Mar 2019,107438.0,89.4,2.6
+78,Grand Central,Jan to Mar 2019,1565.0,83.6,5.7
+79,Heathrow Express,Jan to Mar 2019,13254.0,93.7,1.4
+82,Hull Trains,Jan to Mar 2019,1139.0,76.6,9.3
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2019,35026.5714285714,94.2700643593027,1.56371081546254
+3,TfL Rail,Apr to Jun 2019,36000.4285714285,96.2377432014698,1.66228179823256
+6,Southeastern,Apr to Jun 2019,162318.142857142,92.7193245715865,2.97977428806039
+9,London North Eastern Railway,Apr to Jun 2019,13315.4285714285,81.38357222556,7.08522873573083
+13,Virgin Trains (West Coast) [note 1],Apr to Jun 2019,25267.0,83.6771848090959,4.62941499075586
+15,c2c (National Express),Apr to Jun 2019,31795.4285714285,96.4914093670249,1.59142374465331
+17,Merseyrail,Apr to Jun 2019,51984.7142857142,96.5127111541029,1.72743086566655
+21,ScotRail (Abellio),Apr to Jun 2019,203704.714285714,90.139368399497,3.50037484229623
+24,South Western Railway,Apr to Jun 2019,149634.571428571,86.6894777944745,3.85863847353839
+25,Caledonian Sleeper,Apr to Jun 2019,535.0,82.3497997329773,13.2176234979973
+26,CrossCountry,Apr to Jun 2019,25845.7142857142,88.2052841034711,4.77172230820252
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2019,108616.0,93.0378581424467,2.58841107334883
+29,East Midlands Trains,Apr to Jun 2019,39916.7142857142,92.1561680212728,2.12979167337706
+30,Great Western Railway [note 4],Apr to Jun 2019,136141.857142857,91.5952163342228,2.53286225607113
+31,London Overground (Arriva Rail London),Apr to Jun 2019,127188.571428571,93.7416883817054,4.07943211429598
+33,Northern (Arriva),Apr to Jun 2019,241164.428571428,86.74964502583,3.21914331123223
+36,Govia Thameslink Railway,Apr to Jun 2019,338811.142857142,88.3334078234903,4.72918330397296
+38,TransPennine Express,Apr to Jun 2019,29554.5714285714,85.5521505012519,6.1929022341238
+41,TfW Rail (Keolis or Amey),Apr to Jun 2019,84704.0,92.2142317448324,2.61448270279022
+44,West Midlands Trains,Apr to Jun 2019,109636.285714285,85.8368058541619,3.78810977596051
+78,Grand Central,Apr to Jun 2019,1594.28571428571,82.2043010752688,6.89964157706093
+79,Heathrow Express,Apr to Jun 2019,13620.7142857142,94.9236981488279,1.50086527872463
+82,Hull Trains,Apr to Jun 2019,1142.85714285714,81.6375,7.7
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2019,35805.9999999999,91.9259342009719,2.08943433263379
+3,TfL Rail,Jul to Sep 2019,36984.1428571428,95.5247229507626,1.84712367076237
+6,Southeastern,Jul to Sep 2019,161367.428571428,91.1941868247442,3.33285527615769
+9,London North Eastern Railway,Jul to Sep 2019,13390.5714285714,77.5577698593893,8.96152943435679
+13,Virgin Trains (West Coast) [note 1],Jul to Sep 2019,26399.7142857142,77.4813580233552,7.54391281290923
+15,c2c (National Express),Jul to Sep 2019,30612.1428571428,94.9781832606108,2.20407401358004
+17,Merseyrail,Jul to Sep 2019,52203.4285714285,96.4662966854941,1.72867682472962
+21,ScotRail (Abellio),Jul to Sep 2019,203489.999999999,89.2832922642741,2.97726107987054
+24,South Western Railway,Jul to Sep 2019,156085.571428571,80.9569659133863,5.35585333686009
+25,Caledonian Sleeper,Jul to Sep 2019,536.714285714285,82.7521959009848,12.8560021293585
+26,CrossCountry,Jul to Sep 2019,25939.1428571428,82.9320277132188,7.53026314340159
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2019,112220.571428571,89.1369547727434,4.1833430081574
+28,East Midlands Railway,Jul to Sep 2019,39879.7142857142,89.4364481763016,3.12045508278465
+30,Great Western Railway [note 4],Jul to Sep 2019,137762.571428571,88.9606133948885,3.62227766612951
+31,London Overground (Arriva Rail London),Jul to Sep 2019,131326.571428571,92.1908959779655,5.10972646162347
+33,Northern (Arriva),Jul to Sep 2019,241949.999999999,80.9285271455141,4.94069022525315
+36,Govia Thameslink Railway,Jul to Sep 2019,351236.285714285,84.635577027105,6.6768646584676
+38,TransPennine Express,Jul to Sep 2019,29862.4285714285,77.6073135377947,10.6100833823677
+41,TfW Rail (Keolis or Amey),Jul to Sep 2019,86831.1428571428,88.2288777232658,3.95151180122997
+44,West Midlands Trains,Jul to Sep 2019,110145.857142857,79.1598413013394,6.92069347008706
+78,Grand Central,Jul to Sep 2019,1559.14285714285,76.1957119296316,9.16254352208173
+79,Heathrow Express,Jul to Sep 2019,13782.4285714285,94.3478756594836,1.58897975683323
+82,Hull Trains,Jul to Sep 2019,1135.42857142857,76.1071967790639,8.97081026673377
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2019,34857.0,92.0995577850728,2.04509034873093
+3,TfL Rail,Oct to Dec 2019,36649.4285714285,94.6672331667615,1.99925159620496
+6,Southeastern,Oct to Dec 2019,156839.428571428,86.0219186866276,4.41261126028804
+9,London North Eastern Railway,Oct to Dec 2019,13099.0,72.4330101534468,10.3530258580262
+13,Virgin Trains (West Coast) [note 1],Oct to Dec 2019,26071.0,73.4433990695737,7.94971972142007
+15,c2c (National Express),Oct to Dec 2019,31091.0,92.8559941554055,3.44978105744887
+17,Merseyrail,Oct to Dec 2019,51091.0,96.7662741830403,1.50152249347802
+21,ScotRail (Abellio),Oct to Dec 2019,197210.142857142,85.6716294655954,3.41948508878491
+24,South Western Railway,Oct to Dec 2019,132752.285714285,74.0995581458914,6.5166486237525
+25,Caledonian Sleeper,Oct to Dec 2019,506.857142857142,76.803833145434,18.8556933483652
+26,CrossCountry,Oct to Dec 2019,25743.0,77.5323111414476,9.75299804107635
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2019,112088.571428571,86.3443450332645,4.23504371542912
+28,East Midlands Railway,Oct to Dec 2019,40106.0,84.5402540410768,4.09343810331193
+30,Great Western Railway [note 4],Oct to Dec 2019,133096.142857142,86.6368350268817,4.26437172699004
+31,London Overground (Arriva Rail London),Oct to Dec 2019,134199.0,93.2122125670512,5.14896321347934
+33,Northern (Arriva),Oct to Dec 2019,233539.714285714,70.7111913666565,7.88981745533644
+36,Govia Thameslink Railway,Oct to Dec 2019,339409.428571428,82.1526971638972,6.40591683200988
+38,TransPennine Express,Oct to Dec 2019,29260.7142857142,65.3142926888807,18.4650311241303
+41,TfW Rail (Keolis or Amey),Oct to Dec 2019,83609.2857142857,84.60287220319,5.31554082338769
+44,West Midlands Trains,Oct to Dec 2019,106043.0,71.1660094759403,10.6848838948081
+78,Grand Central,Oct to Dec 2019,1508.28571428571,75.6203826482288,8.43909831407463
+79,Heathrow Express,Oct to Dec 2019,13714.7142857142,93.6220743101778,2.65512536066581
+82,Hull Trains,Oct to Dec 2019,1165.14285714285,71.7508582638548,7.71211378126532
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2020,32964.4285714285,91.9272289177511,2.22750930656855
+3,TfL Rail,Jan to Mar 2020,40784.0,94.2918791683012,2.31638457658465
+6,Southeastern,Jan to Mar 2020,153077.0,87.7308245430171,4.59665957095355
+9,London North Eastern Railway,Jan to Mar 2020,12843.0,81.3906408160087,7.58723484722083
+12,Avanti West Coast,Jan to Mar 2020,24798.2857142857,76.4730280894992,8.90038481922713
+15,c2c (National Express),Jan to Mar 2020,29787.4285714285,96.21652470841,1.52988796807857
+17,Merseyrail,Jan to Mar 2020,48549.8571428571,97.1858089916404,1.51067091561252
+21,ScotRail (Abellio),Jan to Mar 2020,192150.142857142,88.9149184677755,3.03386265650893
+24,South Western Railway,Jan to Mar 2020,144018.571428571,79.4116830170712,7.09729895945959
+25,Caledonian Sleeper,Jan to Mar 2020,512.428571428571,83.1335377752996,12.8240869807638
+26,CrossCountry,Jan to Mar 2020,24308.1428571428,83.8102458317906,7.01293511286635
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2020,105686.857142857,87.4440395345819,4.92681885029629
+28,East Midlands Railway,Jan to Mar 2020,39198.5714285714,90.2164801924268,2.67794015816903
+30,Great Western Railway [note 4],Jan to Mar 2020,129706.428571428,86.8583449438016,4.43991651476686
+31,London Overground (Arriva Rail London),Jan to Mar 2020,129230.857142857,91.196706668907,5.96076125118282
+33,Northern (Arriva),Jan to Mar 2020,222703.857142857,81.1141894392745,5.77884660410654
+36,Govia Thameslink Railway,Jan to Mar 2020,329128.142857142,84.3928786746977,6.09037643609935
+38,TransPennine Express,Jan to Mar 2020,28043.2857142857,77.6035007106361,12.731338797675
+41,TfW Rail (Keolis or Amey),Jan to Mar 2020,83137.5714285714,87.3778917216386,5.21064053900333
+44,West Midlands Trains,Jan to Mar 2020,106518.857142857,79.3754828118964,7.38125509634779
+78,Grand Central,Jan to Mar 2020,1334.28571428571,80.406852248394,6.65952890792291
+79,Heathrow Express,Jan to Mar 2020,12854.1428571428,91.6847264361684,2.9673590504451
+82,Hull Trains,Jan to Mar 2020,1019.57142857142,83.9428331231609,5.52052683200224
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2020,20515.5357142857,96.4210049875094,1.29831921801422
+3,TfL Rail,Apr to Jun 2020,35912.9642857142,97.1790927072694,1.89744451615662
+6,Southeastern,Apr to Jun 2020,112369.035714285,96.8318038808988,1.65716724834911
+9,London North Eastern Railway,Apr to Jun 2020,7418.75,96.0414008906005,1.27813214586592
+12,Avanti West Coast,Apr to Jun 2020,15585.4285714285,93.9050211736237,2.50829529413921
+15,c2c (National Express),Apr to Jun 2020,22082.3214285714,97.1585220886132,1.39558955531655
+17,Merseyrail,Apr to Jun 2020,25706.0714285714,98.5286966669908,0.890284396404406
+21,ScotRail (Abellio),Apr to Jun 2020,99955.8928571428,96.324664628863,1.38546823331004
+24,South Western Railway,Apr to Jun 2020,98982.9285714285,96.5472761897614,1.49408880752164
+25,Caledonian Sleeper,Apr to Jun 2020,253.642857142857,93.1286961419318,4.85778653900309
+26,CrossCountry,Apr to Jun 2020,13980.0,95.9692417739627,1.85009196811771
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2020,82593.0714285714,96.3864142876045,1.90732878838851
+28,East Midlands Railway,Apr to Jun 2020,28249.4285714285,96.3559313462725,1.59990593994315
+30,Great Western Railway [note 4],Apr to Jun 2020,86065.1071428571,96.7449891548051,1.32607249578081
+31,London Overground (Arriva Rail London),Apr to Jun 2020,85140.0714285714,96.7254801121848,2.62730911497943
+33,Northern (Arriva),Apr to Jun 2020,127964.25,96.0284666560052,1.01850433114829
+36,Govia Thameslink Railway,Apr to Jun 2020,248146.714285714,95.125737826758,2.4414703974089
+38,TransPennine Express,Apr to Jun 2020,15991.4999999999,95.8044675519584,2.6447085728579
+41,TfW Rail (Keolis or Amey),Apr to Jun 2020,44990.8571428571,96.4704733660172,1.26787664795387
+44,West Midlands Trains,Apr to Jun 2020,67335.1071428571,95.1603997702323,1.59018088101993
+78,Grand Central,Apr to Jun 2020,24.0,100.0,0.0
+79,Heathrow Express,Apr to Jun 2020,6905.0,96.5283955725664,2.01355125685321
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2020,31266.2142857142,94.1795913891535,2.34267020311746
+3,TfL Rail,Jul to Sep 2020,45276.6785714285,96.5119223315062,1.78915824687417
+6,Southeastern,Jul to Sep 2020,142603.428571428,93.1779340108031,2.58283711872285
+9,London North Eastern Railway,Jul to Sep 2020,10865.4642857142,93.0549940341777,3.9864183043917
+12,Avanti West Coast,Jul to Sep 2020,23840.4285714285,88.8069785418526,4.71333209494076
+15,c2c (National Express),Jul to Sep 2020,30642.7142857142,96.2591900195338,1.36667303810274
+17,Merseyrail,Jul to Sep 2020,39537.4285714285,98.0954755349361,1.18901800102615
+21,ScotRail (Abellio),Jul to Sep 2020,165080.964285714,93.0249810320347,3.01347801847015
+24,South Western Railway,Jul to Sep 2020,131981.464285714,93.7545342541336,2.56415876580071
+25,Caledonian Sleeper,Jul to Sep 2020,358.392857142857,91.7588440458395,7.04534130543098
+26,CrossCountry,Jul to Sep 2020,15994.4642857142,92.7644609183981,3.34580044435016
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2020,107202.214285714,94.8867660649333,2.44664455891436
+28,East Midlands Railway,Jul to Sep 2020,34720.0,94.8367552666228,2.00543120473996
+30,Great Western Railway [note 4],Jul to Sep 2020,115242.142857142,94.9524603474671,1.67175946299406
+31,London Overground (Arriva Rail London),Jul to Sep 2020,109922.428571428,96.0681363610962,2.97372042882188
+33,Northern (Arriva),Jul to Sep 2020,167842.928571428,93.8891421018205,1.43456828897425
+36,Govia Thameslink Railway,Jul to Sep 2020,295377.678571428,89.8359787560115,5.372903335016
+38,TransPennine Express,Jul to Sep 2020,23068.0714285714,95.0694063842107,2.78120964970134
+41,TfW Rail (Keolis or Amey),Jul to Sep 2020,61136.1785714285,93.2036968991356,2.5501617291141
+44,West Midlands Trains,Jul to Sep 2020,85523.1428571428,91.7381594288597,3.13678670100991
+78,Grand Central,Jul to Sep 2020,787.0,91.6001089126883,4.50626247957887
+79,Heathrow Express,Jul to Sep 2020,6991.39285714285,97.4831297667029,0.741728349654422
+82,Hull Trains,Jul to Sep 2020,172.678571428571,84.1778697001034,7.28024819027921
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2020,30454.4642857142,95.2127590958398,2.36055000146588
+3,TfL Rail,Oct to Dec 2020,43896.7142857142,94.9216830416855,2.72124174604672
+6,Southeastern,Oct to Dec 2020,145553.071428571,91.2384927834373,3.01038943576299
+9,London North Eastern Railway,Oct to Dec 2020,11000.1785714285,91.2494927030405,4.89667375529618
+12,Avanti West Coast,Oct to Dec 2020,21774.5357142857,89.1746092667221,4.52756906412634
+15,c2c (National Express),Oct to Dec 2020,26548.3571428571,95.6493137858947,1.27637706933708
+17,Merseyrail,Oct to Dec 2020,38326.4285714285,96.6342695268091,2.28842462306875
+21,ScotRail (Abellio),Oct to Dec 2020,178987.571428571,91.4225887990626,2.7974807508582
+24,South Western Railway,Oct to Dec 2020,134485.321428571,91.6746357608331,3.43040623923641
+25,Caledonian Sleeper,Oct to Dec 2020,289.821428571428,89.9199014171287,6.75292667898952
+26,CrossCountry,Oct to Dec 2020,15900.7857142857,92.0886658790446,3.35181100664387
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2020,105596.642857142,93.475036070546,2.70097872429656
+28,East Midlands Railway,Oct to Dec 2020,37826.1428571428,92.0795519349807,3.49540944849178
+30,Great Western Railway [note 4],Oct to Dec 2020,125639.785714285,93.0704389021448,2.75103370918106
+31,London Overground (Arriva Rail London),Oct to Dec 2020,126706.0,95.9050309941349,3.19090763544854
+33,Northern (Arriva),Oct to Dec 2020,197511.535714285,90.6486113017268,2.40647788564971
+36,Govia Thameslink Railway,Oct to Dec 2020,291933.75,88.829559544148,4.8982248296305
+38,TransPennine Express,Oct to Dec 2020,23216.9285714285,93.6405701504751,3.61543455052809
+41,TfW Rail (Keolis or Amey),Oct to Dec 2020,60383.5,92.4259701976296,3.04636200286502
+44,West Midlands Trains,Oct to Dec 2020,94794.75,90.362561519192,3.73238722909986
+78,Grand Central,Oct to Dec 2020,877.071428571428,89.5756983467709,5.92882156527404
+79,Heathrow Express,Oct to Dec 2020,6790.46428571428,94.0615253533053,1.60151052158226
+82,Hull Trains,Oct to Dec 2020,293.142857142857,91.8859649122807,4.15448343079922
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2021,21509.7857142857,95.4718284368908,2.28401026775188
+3,TfL Rail,Jan to Mar 2021,45198.6428571428,95.5763526401709,2.44689710974254
+6,Southeastern,Jan to Mar 2021,127355.464285714,92.1771823689207,3.28837760901503
+9,London North Eastern Railway,Jan to Mar 2021,10461.6071428571,90.2582572330801,6.04489203721089
+12,Avanti West Coast,Jan to Mar 2021,15048.6071428571,86.9793360087905,5.23992490999404
+15,c2c (National Express),Jan to Mar 2021,21869.6071428571,95.0332245173912,2.21393355749744
+17,Merseyrail,Jan to Mar 2021,33535.0714285714,96.8456264337335,2.12304389221518
+21,ScotRail (Abellio),Jan to Mar 2021,145121.571428571,93.0207776534156,3.33466719036551
+24,South Western Railway,Jan to Mar 2021,114237.285714285,94.3204682984414,2.55389471288458
+25,Caledonian Sleeper,Jan to Mar 2021,168.142857142857,79.8853016142735,18.3517417162277
+26,CrossCountry,Jan to Mar 2021,15899.7499999999,91.2624412333527,5.03938741175175
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2021,88704.0714285714,94.1076146448423,2.65904206361924
+28,East Midlands Railway,Jan to Mar 2021,34124.4285714285,93.8961824583143,2.67131631717537
+30,Great Western Railway [note 4],Jan to Mar 2021,102275.964285714,94.61223084463,2.32581527498954
+31,London Overground (Arriva Rail London),Jan to Mar 2021,123369.499999999,96.286359270322,2.86233631489144
+33,Northern (Arriva),Jan to Mar 2021,166285.285714285,93.0317689822224,2.62788477977176
+36,Govia Thameslink Railway,Jan to Mar 2021,270920.857142857,89.737540641811,4.77653990675189
+38,TransPennine Express,Jan to Mar 2021,17634.4999999999,91.730900872073,5.21198300409505
+40,TfW Rail,Jan to Mar 2021,51824.4642857142,92.903792679271,3.28995200143341
+44,West Midlands Trains,Jan to Mar 2021,81297.9999999999,92.6939425675557,3.45822072586568
+78,Grand Central,Jan to Mar 2021,131.928571428571,90.5522468868435,4.1959935029778
+79,Heathrow Express,Jan to Mar 2021,8796.14285714285,86.3682133402627,4.24455524336965
+82,Hull Trains,Jan to Mar 2021,40.1785714285713,92.8,5.6
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2021,27191.5714285714,94.3879668594785,2.15245270330617
+3,TfL Rail,Apr to Jun 2021,46056.4285714285,95.2139456257076,2.81486995766063
+6,Southeastern,Apr to Jun 2021,124136.285714285,93.0579754509444,2.28113340867295
+9,London North Eastern Railway,Apr to Jun 2021,12014.5714285714,91.5150650400703,5.16753466029345
+12,Avanti West Coast,Apr to Jun 2021,17590.2857142857,86.7654224734431,5.63054283208264
+15,c2c (National Express),Apr to Jun 2021,25745.2857142857,95.7012934406854,2.06695261823246
+17,Merseyrail,Apr to Jun 2021,42701.4285714285,97.6240339901642,1.37265397611321
+21,ScotRail (Abellio),Apr to Jun 2021,145766.857142857,93.9434596145704,2.2031267150675
+24,South Western Railway,Apr to Jun 2021,125820.142857142,91.7536483483793,3.90864056516047
+25,Caledonian Sleeper,Apr to Jun 2021,346.714285714285,90.2348578491965,6.5100947672023
+26,CrossCountry,Apr to Jun 2021,18521.4285714285,91.0312379483224,4.64866949479367
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2021,97944.2857142857,95.4434736949577,2.08733828269716
+28,East Midlands Railway,Apr to Jun 2021,40099.1428571428,88.5601402238737,3.45892680285292
+30,Great Western Railway [note 4],Apr to Jun 2021,117022.0,92.0275064273628,2.71401958606074
+31,London Overground (Arriva Rail London),Apr to Jun 2021,128384.285714285,95.9377538417029,3.01205087405
+35,Northern Trains,Apr to Jun 2021,184390.714285714,92.6376831805134,2.24430266476077
+36,Govia Thameslink Railway,Apr to Jun 2021,274976.0,90.232342355073,4.86255423849977
+38,TransPennine Express,Apr to Jun 2021,24671.7142857142,94.9960046785793,2.53326539356811
+40,TfW Rail,Apr to Jun 2021,63054.1428571428,91.9912365563382,3.15805690800876
+44,West Midlands Trains,Apr to Jun 2021,94801.2857142857,90.1969382573171,4.89580460783382
+78,Grand Central,Apr to Jun 2021,1090.14285714285,93.3429432577644,2.7912462324728
+79,Heathrow Express,Apr to Jun 2021,13353.2857142857,89.1038053769537,4.61951579600526
+82,Hull Trains,Apr to Jun 2021,606.857142857142,92.4670433145009,4.2608286252354
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2021,28444.8571428571,92.3767289090671,3.32723967174583
+3,TfL Rail,Jul to Sep 2021,49447.2857142857,95.5164374182029,2.53574513695681
+6,Southeastern,Jul to Sep 2021,132037.285714285,91.9714236563048,2.92763624127816
+9,London North Eastern Railway,Jul to Sep 2021,12968.7142857142,87.7727718355162,6.33392449961996
+12,Avanti West Coast,Jul to Sep 2021,18822.8571428571,87.1554341226472,5.53734061930783
+15,c2c (National Express),Jul to Sep 2021,27156.5714285714,94.9856914401144,2.0410739836714
+17,Merseyrail,Jul to Sep 2021,43557.8571428571,97.5510404880208,1.27219953756087
+21,ScotRail (Abellio),Jul to Sep 2021,158116.285714285,91.1103401294165,3.34681346639995
+24,South Western Railway,Jul to Sep 2021,134950.0,91.0024876938548,3.25602074842534
+25,Caledonian Sleeper,Jul to Sep 2021,506.428571428571,84.7108603667136,13.1452750352609
+26,CrossCountry,Jul to Sep 2021,20489.1428571428,89.8984828201695,4.90085341365461
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2021,105405.285714285,95.1531300273637,2.16036875353228
+28,East Midlands Railway,Jul to Sep 2021,39594.5714285714,84.2074310331142,4.3891298229916
+30,Great Western Railway [note 4],Jul to Sep 2021,128238.285714285,87.7577233453793,5.0716968857083
+31,London Overground (Arriva Rail London),Jul to Sep 2021,135207.142857142,95.2169686724074,3.60938242907707
+35,Northern Trains,Jul to Sep 2021,202453.0,90.2013236229078,3.31886554269033
+36,Govia Thameslink Railway,Jul to Sep 2021,272496.714285714,84.7511660691059,8.73294933569316
+38,TransPennine Express,Jul to Sep 2021,25141.4285714285,94.0405704869594,3.01494403091084
+40,TfW Rail,Jul to Sep 2021,63416.5714285714,89.000171203561,3.81626253615548
+44,West Midlands Trains,Jul to Sep 2021,99640.5714285714,87.6645199029655,6.43555981212472
+78,Grand Central,Jul to Sep 2021,1337.71428571428,86.1063648013669,5.05126014523707
+79,Heathrow Express,Jul to Sep 2021,13757.8571428571,91.1821816105082,3.7796583770313
+82,Hull Trains,Jul to Sep 2021,1057.57142857142,87.5455896258273,5.34918276374442
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2021,27351.1428571428,93.3379644621797,2.31486801282787
+3,TfL Rail,Oct to Dec 2021,48693.9999999999,92.9290202958416,3.48561571094121
+6,Southeastern,Oct to Dec 2021,134159.428571428,87.5036736675767,3.69262157177601
+9,London North Eastern Railway,Oct to Dec 2021,12747.7142857142,85.4259587152879,7.57110518412264
+12,Avanti West Coast,Oct to Dec 2021,20119.2857142857,78.0509106401107,10.288635637448
+15,c2c (National Express),Oct to Dec 2021,26053.2857142857,94.6527172333623,1.75190406474642
+17,Merseyrail,Oct to Dec 2021,43949.4285714285,96.1013632551699,2.19863089394953
+21,ScotRail (Abellio),Oct to Dec 2021,161309.999999999,85.9027427225306,4.53616373088197
+24,South Western Railway,Oct to Dec 2021,133429.142857142,87.6354919250881,4.11165262675534
+25,Caledonian Sleeper,Oct to Dec 2021,485.857142857142,81.7700676271684,14.6133490149955
+26,CrossCountry,Oct to Dec 2021,19192.9999999999,86.3142068164732,6.11681342155994
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2021,107013.857142857,94.3580070404767,2.35937401965299
+28,East Midlands Railway,Oct to Dec 2021,38242.5714285714,82.258365770383,4.8991774312845
+30,Great Western Railway [note 4],Oct to Dec 2021,127875.142857142,87.8943299602514,4.66727589188561
+31,London Overground (Arriva Rail London),Oct to Dec 2021,134880.142857142,95.0606940977227,3.97093292351622
+35,Northern Trains,Oct to Dec 2021,202412.714285714,81.6553731449676,5.17690517746979
+36,Govia Thameslink Railway,Oct to Dec 2021,267586.857142857,85.1616671329149,6.90355281169051
+38,TransPennine Express,Oct to Dec 2021,24591.8571428571,88.1000098755104,5.98514026129438
+40,TfW Rail,Oct to Dec 2021,69268.5714285714,78.341445306055,9.47203431776934
+44,West Midlands Trains,Oct to Dec 2021,100026.428571428,83.1922991780743,7.48930639759492
+78,Grand Central,Oct to Dec 2021,1413.14285714285,81.459765467044,8.1985442782046
+79,Heathrow Express,Oct to Dec 2021,13409.9999999999,90.7861936720997,3.96825396825396
+80,Lumo (East Coast) [note 8],Oct to Dec 2021,261.571428571428,76.0786455488803,9.44838885854724
+82,Hull Trains,Oct to Dec 2021,1034.42857142857,86.286424526999,6.38033420798232
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2022,27272.4285714285,94.4250341789457,2.55988517969482
+3,TfL Rail,Jan to Mar 2022,44994.2857142857,93.0822961645923,3.21913893827787
+6,Southeastern,Jan to Mar 2022,133599.0,89.7411550343084,4.20116489323594
+9,London North Eastern Railway,Jan to Mar 2022,12943.0,86.1855829405856,7.56062295118155
+12,Avanti West Coast,Jan to Mar 2022,17733.5714285714,84.4403270632778,7.80601764208321
+15,c2c (National Express),Jan to Mar 2022,25326.8571428571,95.2839447678353,1.81286945534948
+17,Merseyrail,Jan to Mar 2022,39787.2857142857,97.2974137466742,1.61968468031783
+21,ScotRail (Abellio),Jan to Mar 2022,159414.857142857,90.3275729811883,3.64171111493461
+24,South Western Railway,Jan to Mar 2022,126770.714285714,89.9973517993678,4.66827061229779
+25,Caledonian Sleeper,Jan to Mar 2022,518.0,89.161610590182,8.27357970215113
+26,CrossCountry,Jan to Mar 2022,17306.4285714285,88.6144702629081,5.58669363159849
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2022,95058.5714285714,94.4922679250386,2.97245307404457
+28,East Midlands Railway,Jan to Mar 2022,39563.7142857142,87.8705596036772,4.23006651116102
+30,Great Western Railway [note 4],Jan to Mar 2022,126793.571428571,89.9979156221304,4.07974717059787
+31,London Overground (Arriva Rail London),Jan to Mar 2022,131478.428571428,94.6625682214029,4.00206878043003
+35,Northern Trains,Jan to Mar 2022,184498.571428571,84.6557077484146,6.76908067425996
+36,Govia Thameslink Railway,Jan to Mar 2022,256420.428571428,84.757733253925,7.93858077944536
+38,TransPennine Express,Jan to Mar 2022,21627.0,88.4093296078315,7.35720560939037
+40,TfW Rail,Jan to Mar 2022,63704.7142857142,85.3937699161084,5.8165688567565
+44,West Midlands Trains,Jan to Mar 2022,96032.7142857142,87.7215948731756,5.5199939306397
+78,Grand Central,Jan to Mar 2022,1498.0,81.7375548350181,8.35399580392904
+79,Heathrow Express,Jan to Mar 2022,13236.8571428571,89.942584558268,4.10218221848086
+80,Lumo (East Coast) [note 8],Jan to Mar 2022,606.428571428571,82.944640753828,6.80800942285041
+82,Hull Trains,Jan to Mar 2022,1020.14285714285,88.7550763198431,5.64346730149838
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2022,26466.1785714285,93.8501024892956,2.16003443748287
+2,Elizabeth Line [note 3],Apr to Jun 2022,60563.3928571428,94.7863956008314,2.46371128245197
+3,TfL Rail,Apr to Jun 2022,60563.3928571428,94.7863956008314,2.46371128245197
+6,Southeastern,Apr to Jun 2022,134488.607142857,91.3395744355403,2.82142858091272
+9,London North Eastern Railway,Apr to Jun 2022,13664.7142857142,88.5928826069229,5.33804480779484
+12,Avanti West Coast,Apr to Jun 2022,19874.5714285714,76.6217780077917,12.9167205761849
+15,c2c (National Express),Apr to Jun 2022,25520.3928571428,93.2138303961397,2.6516609266259
+17,Merseyrail,Apr to Jun 2022,45507.8928571428,94.8200508389047,2.82745300854404
+22,ScotRail [note 2],Apr to Jun 2022,142338.071428571,91.2938160807293,3.12874328873963
+24,South Western Railway,Apr to Jun 2022,131567.25,90.5484783311522,3.19874436837434
+25,Caledonian Sleeper,Apr to Jun 2022,487.0,86.5503080082135,10.244939865063
+26,CrossCountry,Apr to Jun 2022,18837.3214285714,85.4921366208799,7.78924816805543
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2022,99589.9642857143,95.4727222586613,1.99044725892131
+28,East Midlands Railway,Apr to Jun 2022,40146.3214285714,86.4788359011722,3.98595494872773
+30,Great Western Railway [note 4],Apr to Jun 2022,132221.678571428,89.2787734451369,3.71062450046688
+31,London Overground (Arriva Rail London),Apr to Jun 2022,132747.75,94.7544443179962,3.72250054278563
+35,Northern Trains,Apr to Jun 2022,178203.214285714,86.2968641338439,4.99990981403654
+36,Govia Thameslink Railway,Apr to Jun 2022,260505.142857142,85.9769425994331,6.64534453940037
+38,TransPennine Express,Apr to Jun 2022,19749.0,87.8572513617326,7.20163046230189
+40,TfW Rail,Apr to Jun 2022,74525.8571428571,86.6179235969874,4.61680605580805
+44,West Midlands Trains,Apr to Jun 2022,93910.7142857143,86.1798440768206,5.73154592127781
+78,Grand Central,Apr to Jun 2022,1575.5,82.0714512399691,6.14090764836559
+79,Heathrow Express,Apr to Jun 2022,13210.25,89.6608964359385,4.16802969555567
+80,Lumo (East Coast) [note 8],Apr to Jun 2022,901.0,81.8693515141905,8.68479467258601
+82,Hull Trains,Apr to Jun 2022,1149.89285714285,90.4742677889244,4.09354908842438
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2022,26915.1428571428,89.3048788255151,3.65155568294003
+2,Elizabeth Line [note 3],Jul to Sep 2022,79013.8928571428,94.1075009864901,2.57522524293874
+6,Southeastern,Jul to Sep 2022,130139.535714285,86.8069080797067,3.671361535846
+9,London North Eastern Railway,Jul to Sep 2022,13206.5714285714,79.9185470436795,12.7471713216364
+12,Avanti West Coast,Jul to Sep 2022,17384.7142857142,65.890807195155,19.7106653628392
+15,c2c (National Express),Jul to Sep 2022,26513.3571428571,90.2139622346687,2.90958465679024
+17,Merseyrail,Jul to Sep 2022,50741.2857142857,94.6329982065886,3.20632114170202
+22,ScotRail [note 2],Jul to Sep 2022,160069.535714285,90.2080055832878,3.02569396737623
+24,South Western Railway,Jul to Sep 2022,134337.321428571,88.0925548559131,3.8870434101788
+25,Caledonian Sleeper,Jul to Sep 2022,512.142857142857,86.7085076708507,9.12831241283123
+26,CrossCountry,Jul to Sep 2022,19514.9642857142,78.8449889187601,11.1912287091041
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2022,96581.6785714285,91.8551544270264,2.71583600409276
+28,East Midlands Railway,Jul to Sep 2022,39822.6785714285,80.3590021837879,5.76842879371499
+30,Great Western Railway [note 4],Jul to Sep 2022,128793.071428571,83.7583876240015,5.28857752441208
+31,London Overground (Arriva Rail London),Jul to Sep 2022,127613.107142857,92.7388224507838,5.14988524185967
+35,Northern Trains,Jul to Sep 2022,171528.749999999,83.5809282283998,5.54594658746295
+36,Govia Thameslink Railway,Jul to Sep 2022,269187.892857142,79.0900965218001,9.95810016397203
+38,TransPennine Express,Jul to Sep 2022,21215.6785714285,84.7196901213556,9.28205050510151
+40,TfW Rail,Jul to Sep 2022,80556.2142857142,84.1861096111233,5.71211585166347
+44,West Midlands Trains,Jul to Sep 2022,98258.2857142857,82.6309813203684,6.50479494277472
+78,Grand Central,Jul to Sep 2022,1711.42857142857,74.317612687813,12.7024207011686
+79,Heathrow Express,Jul to Sep 2022,13008.4285714285,86.6155459647042,4.6167869183716
+80,Lumo (East Coast) [note 8],Jul to Sep 2022,870.285714285714,76.9000328299409,13.0827314510833
+82,Hull Trains,Jul to Sep 2022,1107.53571428571,81.451742929928,9.4160136725678
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2022,22529.6785714285,91.8041440576002,2.19821156537963
+2,Elizabeth Line [note 3],Oct to Dec 2022,74434.9642857142,91.2194202129471,3.74737486559455
+6,Southeastern,Oct to Dec 2022,121039.607142857,79.7113636651993,5.67963438177999
+9,London North Eastern Railway,Oct to Dec 2022,12099.7142857142,74.8801624595622,12.8255684904011
+12,Avanti West Coast,Oct to Dec 2022,14796.2142857142,64.0422019145823,18.9606897517222
+15,c2c (National Express),Oct to Dec 2022,24246.0,90.6570745100811,3.40203391428335
+17,Merseyrail,Oct to Dec 2022,46989.8214285714,94.8878746537054,3.26050854478363
+22,ScotRail [note 2],Oct to Dec 2022,155307.642857142,83.820959965635,5.76091600680124
+24,South Western Railway,Oct to Dec 2022,115853.678571428,82.2178714961575,4.73161497122447
+25,Caledonian Sleeper,Oct to Dec 2022,481.107142857142,84.9454383490461,8.23249944324846
+26,CrossCountry,Oct to Dec 2022,18176.7142857142,73.7083159772707,15.4758442905758
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2022,90426.3571428571,91.8496029523629,2.24156357699122
+28,East Midlands Railway,Oct to Dec 2022,35024.5,79.1762093065466,5.73425133019131
+30,Great Western Railway [note 4],Oct to Dec 2022,118279.0,82.7977554281462,5.86869061408075
+31,London Overground (Arriva Rail London),Oct to Dec 2022,121065.642857142,93.2937798207466,5.03386887514978
+35,Northern Trains,Oct to Dec 2022,151528.285714285,75.74717308791,6.58085524814791
+36,Govia Thameslink Railway,Oct to Dec 2022,246092.964285714,78.5871425185865,8.25431388225384
+38,TransPennine Express,Oct to Dec 2022,18199.5714285714,80.2365832790411,10.8656404781902
+40,TfW Rail,Oct to Dec 2022,74909.4285714285,80.9065137709157,7.5054923469485
+44,West Midlands Trains,Oct to Dec 2022,85408.25,78.761252154045,6.93459271875291
+78,Grand Central,Oct to Dec 2022,1514.07142857142,69.403689201302,11.1690333537764
+79,Heathrow Express,Oct to Dec 2022,12294.8214285714,86.7316378847075,5.83230454169147
+80,Lumo (East Coast) [note 8],Oct to Dec 2022,816.964285714285,72.7213114754098,12.0131147540983
+82,Hull Trains,Oct to Dec 2022,1112.82142857142,79.2162778009563,7.85326871850829
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2023,24488.0,91.6316154851355,3.56194870957203
+2,Elizabeth Line [note 3],Jan to Mar 2023,75340.75,91.1923494257755,4.06917902994063
+6,Southeastern,Jan to Mar 2023,126299.25,83.7140758951458,4.81396366170028
+9,London North Eastern Railway,Jan to Mar 2023,12646.0,82.6842479835521,8.06776846433654
+12,Avanti West Coast,Jan to Mar 2023,20336.5,68.6794679517124,13.7228628328375
+15,c2c (National Express),Jan to Mar 2023,26062.25,94.1438287177814,2.44031117804487
+17,Merseyrail,Jan to Mar 2023,47640.0,94.8483417296389,3.15963476070529
+22,ScotRail [note 2],Jan to Mar 2023,172947.75,90.7610824656579,2.84319975252641
+24,South Western Railway,Jan to Mar 2023,128761.75,85.459579417024,4.57977621459789
+25,Caledonian Sleeper,Jan to Mar 2023,494.75,89.0853966649823,8.23648307225871
+26,CrossCountry,Jan to Mar 2023,18871.0,84.8669916803561,7.61883313019977
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2023,95228.0,95.1046435922207,1.53710043264586
+28,East Midlands Railway,Jan to Mar 2023,38405.5,84.4195492833057,3.57305594250823
+30,Great Western Railway [note 4],Jan to Mar 2023,126121.25,86.2945379941921,4.62491451678444
+31,London Overground (Arriva Rail London),Jan to Mar 2023,127180.5,93.4081875759255,4.16828837754215
+35,Northern Trains,Jan to Mar 2023,195198.75,83.0576527769773,5.49094192457687
+36,Govia Thameslink Railway,Jan to Mar 2023,253440.0,83.232421875,6.07017440025252
+38,TransPennine Express,Jan to Mar 2023,20019.75,80.3731315326115,10.5995329612008
+40,TfW Rail,Jan to Mar 2023,78690.5,81.3662386183846,8.13757696291166
+44,West Midlands Trains,Jan to Mar 2023,87751.75,85.1327751298407,4.15518778827772
+78,Grand Central,Jan to Mar 2023,1494.0,75.2510040160642,11.1613119143239
+79,Heathrow Express,Jan to Mar 2023,12909.5,88.0494984313877,4.01061233974979
+80,Lumo (East Coast) [note 8],Jan to Mar 2023,896.75,77.5020908837468,11.1235015333147
+82,Hull Trains,Jan to Mar 2023,1159.75,86.7428325070058,5.1088596680319
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2023,25036.5714285714,90.6767813940749,2.86809010818459
+2,Elizabeth Line [note 3],Apr to Jun 2023,83876.1428571428,88.5967915276436,4.90110417912125
+6,Southeastern,Apr to Jun 2023,130074.285714285,89.4914444493256,2.83288670210429
+9,London North Eastern Railway,Apr to Jun 2023,13207.8571428571,83.7953599048185,7.72375750365042
+12,Avanti West Coast,Apr to Jun 2023,20230.5,73.4608635476137,10.2151277950195
+15,c2c (National Express),Apr to Jun 2023,26709.7857142857,92.5399198260669,2.22871767169336
+17,Merseyrail,Apr to Jun 2023,50961.9999999999,94.4572146192961,3.12179382957609
+22,ScotRail [note 2],Apr to Jun 2023,179404.571428571,91.6277814229928,2.59740156326642
+24,South Western Railway,Apr to Jun 2023,138858.642857142,88.7670452119601,4.68230538661876
+25,Caledonian Sleeper,Apr to Jun 2023,482.999999999999,85.729074238391,11.2392783200236
+26,CrossCountry,Apr to Jun 2023,20383.7857142857,79.2100163645474,11.4408160547774
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2023,100704.928571428,95.1664303562955,1.92606547133102
+28,East Midlands Railway,Apr to Jun 2023,39642.7142857142,82.8797581252545,4.00812255179297
+30,Great Western Railway [note 4],Apr to Jun 2023,128745.071428571,84.9073834171738,4.86470771974072
+31,London Overground (Arriva Rail London),Apr to Jun 2023,137764.357142857,93.8382880498325,3.94825325439246
+35,Northern Trains,Apr to Jun 2023,203191.214285714,83.6000712910464,5.61473235801463
+36,Govia Thameslink Railway,Apr to Jun 2023,252906.642857142,86.0603277381009,5.55298073004352
+38,TransPennine Express,Apr to Jun 2023,22754.9999999999,83.1010452961672,8.35797469943811
+40,TfW Rail,Apr to Jun 2023,71652.1428571428,77.1797274530718,10.0531336915454
+44,West Midlands Trains,Apr to Jun 2023,92055.3571428571,84.0747997129056,5.33661810634129
+78,Grand Central,Apr to Jun 2023,1625.64285714285,73.5049870380948,13.7264378927017
+79,Heathrow Express,Apr to Jun 2023,13155.9285714285,90.6793786614399,1.82698728981502
+80,Lumo (East Coast) [note 8],Apr to Jun 2023,913.999999999999,80.2281963113473,9.46389496717724
+82,Hull Trains,Apr to Jun 2023,1184.71428571428,83.3594597853611,5.7699264439889
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2023,22921.4285714285,92.6715487690869,2.46463072608289
+2,Elizabeth Line [note 3],Jul to Sep 2023,91136.3571428571,87.4145413191693,6.37083052161243
+6,Southeastern,Jul to Sep 2023,133052.214285714,88.2305067129929,2.9786372804232
+9,London North Eastern Railway,Jul to Sep 2023,13344.1428571428,84.8681604556306,6.40623494524082
+12,Avanti West Coast,Jul to Sep 2023,19555.5,74.516120784434,9.35505904440475
+15,c2c (National Express),Jul to Sep 2023,27082.7142857142,93.5071922523064,1.88760358478523
+17,Merseyrail,Jul to Sep 2023,47603.0,93.6132476644629,3.58185708583792
+22,ScotRail [note 2],Jul to Sep 2023,179020.428571428,90.6544983294005,2.74697301106098
+24,South Western Railway,Jul to Sep 2023,126537.357142857,88.6108167943628,3.32053267160516
+25,Caledonian Sleeper,Jul to Sep 2023,549.5,92.3436890679838,6.40842324190822
+26,CrossCountry,Jul to Sep 2023,19556.2142857142,77.8933988830733,12.0418427463685
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2023,101126.071428571,94.9539648176074,2.04087542777226
+28,East Midlands Railway,Jul to Sep 2023,40396.7857142857,82.290493409129,4.07599614537931
+30,Great Western Railway [note 4],Jul to Sep 2023,134955.928571428,82.2271609303143,6.37425021819292
+31,London Overground (Arriva Rail London),Jul to Sep 2023,135390.142857142,93.8205566769473,4.0395956236527
+35,Northern Trains,Jul to Sep 2023,197823.285714285,81.3470969400539,6.94602614310174
+36,Govia Thameslink Railway,Jul to Sep 2023,246928.857142857,85.2932770688145,5.55935139213029
+38,TransPennine Express,Jul to Sep 2023,24443.5,83.5799175357749,7.86566104339745
+40,TfW Rail,Jul to Sep 2023,81831.3571428571,82.0487081881814,6.93281216858015
+44,West Midlands Trains,Jul to Sep 2023,91979.6428571428,83.6376838042579,5.79786676399669
+78,Grand Central,Jul to Sep 2023,1605.85714285714,69.9670847789342,12.7257361444711
+79,Heathrow Express,Jul to Sep 2023,13411.5714285714,87.1432984309924,3.83357654903548
+80,Lumo (East Coast) [note 8],Jul to Sep 2023,919.5,81.099976695409,7.99347471451876
+82,Hull Trains,Jul to Sep 2023,1212.28571428571,85.1637991986801,3.80626914918689
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2023,25464.0,90.1864256541447,3.27409003186571
+2,Elizabeth Line [note 3],Oct to Dec 2023,87926.9285714285,85.2461906274446,5.86314772737427
+6,Southeastern,Oct to Dec 2023,135334.857142857,83.0088647840699,4.0689548886149
+9,London North Eastern Railway,Oct to Dec 2023,13301.9285714285,68.8826002674155,17.7863575099206
+12,Avanti West Coast,Oct to Dec 2023,21054.8571428571,59.4247001031319,20.978193019595
+15,c2c (National Express),Oct to Dec 2023,25788.1428571428,91.4550984117839,2.20311660397635
+17,Merseyrail,Oct to Dec 2023,46367.8571428571,90.6490025417854,5.66694908726796
+22,ScotRail [note 2],Oct to Dec 2023,173634.642857142,85.2276845675546,4.18316785861939
+24,South Western Railway,Oct to Dec 2023,137153.785714285,79.0169325048576,6.59025608896791
+25,Caledonian Sleeper,Oct to Dec 2023,514.642857142857,87.3976405274115,10.0208188757807
+26,CrossCountry,Oct to Dec 2023,19863.7142857142,67.5524646519856,19.4191130992621
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2023,103310.5,93.6733716044628,2.23922751594188
+28,East Midlands Railway,Oct to Dec 2023,40542.4285714285,71.5536105032822,9.17275376413422
+30,Great Western Railway [note 4],Oct to Dec 2023,137066.142857142,77.3646821190603,8.83176318419782
+31,London Overground (Arriva Rail London),Oct to Dec 2023,133678.785714285,93.1500510552213,4.709263089613
+35,Northern Trains,Oct to Dec 2023,203127.357142857,72.3582636227869,9.61529061816601
+36,Govia Thameslink Railway,Oct to Dec 2023,260231.5,80.3256496070394,7.13145246224446
+38,TransPennine Express,Oct to Dec 2023,25465.6428571428,76.9243714921224,9.74253826584277
+40,TfW Rail,Oct to Dec 2023,77869.9285714285,78.2081658149716,8.8969793033988
+44,West Midlands Trains,Oct to Dec 2023,93422.2857142857,78.9923175259497,7.49186489610921
+78,Grand Central,Oct to Dec 2023,1669.28571428571,63.0338040222507,15.5798031664527
+79,Heathrow Express,Oct to Dec 2023,13148.2142857142,79.1948933858481,6.26049164742632
+80,Lumo (East Coast) [note 8],Oct to Dec 2023,902.642857142857,62.3486587006409,18.0897364880905
+82,Hull Trains,Oct to Dec 2023,1187.92857142857,75.4975647886477,9.78293548193133
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2024,26008.9999999999,89.7071343436063,4.41111043979282
+2,Elizabeth Line [note 3],Jan to Mar 2024,86008.5714285714,90.8823871374946,4.18064644719795
+6,Southeastern,Jan to Mar 2024,137387.642857142,86.1861146796837,3.59732914220295
+9,London North Eastern Railway,Jan to Mar 2024,12956.0714285714,80.9410921520522,9.35523885657579
+12,Avanti West Coast,Jan to Mar 2024,21457.1428571428,69.2157123834886,15.212050599201
+15,c2c (National Express),Jan to Mar 2024,26656.3571428571,92.7205785808263,2.21469550281492
+17,Merseyrail,Jan to Mar 2024,48276.1428571428,90.5602589862487,5.36363717068176
+22,ScotRail [note 2],Jan to Mar 2024,176481.357142857,90.0796077610787,2.66547781857978
+24,South Western Railway,Jan to Mar 2024,136073.214285714,86.6892035537591,4.91773073844175
+25,Caledonian Sleeper,Jan to Mar 2024,511.857142857142,90.5944739045492,7.80072564889757
+26,CrossCountry,Jan to Mar 2024,21077.2857142857,79.0641245484306,11.5367931625785
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2024,105462.499999999,94.1008144397975,2.6484701738939
+28,East Midlands Railway,Jan to Mar 2024,42150.0714285714,81.3353985165251,5.05726985719393
+30,Great Western Railway [note 4],Jan to Mar 2024,136891.857142857,82.7884993681143,6.36279106656662
+31,London Overground (Arriva Rail London),Jan to Mar 2024,130221.714285714,93.6323435196236,3.79907015727023
+35,Northern Trains,Jan to Mar 2024,203831.142857142,83.8650409512635,4.95420579218933
+36,Govia Thameslink Railway,Jan to Mar 2024,267012.0,83.3608066839157,5.72304401514324
+38,TransPennine Express,Jan to Mar 2024,25918.8571428571,88.3419132236871,5.1796265267428
+40,TfW Rail,Jan to Mar 2024,83483.5714285714,87.4337979243135,5.02066274801714
+44,West Midlands Trains,Jan to Mar 2024,95960.7142857142,85.6095872566898,4.58669842569503
+78,Grand Central,Jan to Mar 2024,1571.21428571428,72.1916624994317,12.3107696504068
+79,Heathrow Express,Jan to Mar 2024,13021.2857142857,87.2209239816125,3.75045255570549
+80,Lumo (East Coast) [note 8],Jan to Mar 2024,910.857142857142,80.7167503136762,7.32434127979924
+82,Hull Trains,Jan to Mar 2024,1131.07142857142,82.2355541521945,5.86043574360593
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2024,26215.2857142857,93.4176897884004,2.10618668497659
+2,Elizabeth Line [note 3],Apr to Jun 2024,88970.0,91.8171454262271,3.57391737182678
+6,Southeastern,Apr to Jun 2024,138844.142857142,89.0538105933786,2.59787696173201
+9,London North Eastern Railway,Apr to Jun 2024,13665.8571428571,82.8707623796531,8.43708512350905
+12,Avanti West Coast,Apr to Jun 2024,21518.0,66.0085244247341,14.9854606774394
+15,c2c (National Express),Apr to Jun 2024,27260.2857142857,92.9992348890589,2.48870675289012
+17,Merseyrail,Apr to Jun 2024,49911.7142857142,91.4901168348684,4.75697088001099
+22,ScotRail [note 2],Apr to Jun 2024,183878.0,91.1553934052547,2.33236944371501
+24,South Western Railway,Apr to Jun 2024,137287.714285714,87.3002890696701,4.62854859554595
+25,Caledonian Sleeper,Apr to Jun 2024,529.0,88.6038347285984,9.5058061031596
+26,CrossCountry,Apr to Jun 2024,21442.1428571428,81.0500016656117,10.6012858522935
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2024,107889.285714285,94.6908537190903,2.12188420669336
+28,East Midlands Railway,Apr to Jun 2024,41876.7142857142,83.1686208155231,4.52757584337698
+30,Great Western Railway [note 4],Apr to Jun 2024,138582.714285714,85.4713894435401,5.46429723764765
+31,London Overground (Arriva Rail London),Apr to Jun 2024,136236.285714285,92.7894183844455,4.75885384007197
+35,Northern Trains,Apr to Jun 2024,202115.285714285,83.0043249715332,6.21476992975013
+36,Govia Thameslink Railway,Apr to Jun 2024,267397.857142857,83.8884273567744,6.7759919007792
+38,TransPennine Express,Apr to Jun 2024,26008.5714285714,88.1780731626936,5.11699439745139
+40,TfW Rail,Apr to Jun 2024,90895.5714285714,85.7170473494701,6.1841768182954
+44,West Midlands Trains,Apr to Jun 2024,98873.7142857142,83.9356408463321,5.83514902126233
+78,Grand Central,Apr to Jun 2024,1793.71428571428,79.1175533609429,7.66964001274291
+79,Heathrow Express,Apr to Jun 2024,13039.5714285714,89.3116557292636,3.32613911500158
+80,Lumo (East Coast) [note 8],Apr to Jun 2024,917.857142857142,79.7821011673151,9.80544747081712
+82,Hull Trains,Apr to Jun 2024,1208.14285714285,83.7649284616294,4.90717748610618
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2024,28348.8571428571,89.6332429626792,3.6841999173562
+2,Elizabeth Line [note 3],Jul to Sep 2024,91325.5714285714,89.3778772648561,5.5678350141331
+6,Southeastern,Jul to Sep 2024,142893.142857142,86.3322442744428,3.76855032531801
+9,London North Eastern Railway,Jul to Sep 2024,13803.1428571428,78.3320568814555,11.0109498871892
+12,Avanti West Coast,Jul to Sep 2024,22517.9999999999,67.787674622207,12.7878649461383
+15,c2c (National Express),Jul to Sep 2024,30415.8571428571,92.7533100685262,2.00130570989756
+17,Merseyrail,Jul to Sep 2024,52547.5714285714,91.8797389032522,4.73856342416259
+22,ScotRail [note 2],Jul to Sep 2024,145166.571428571,90.4191834798645,2.46455795608197
+24,South Western Railway,Jul to Sep 2024,141873.142857142,84.8478318658922,5.4251685610485
+25,Caledonian Sleeper,Jul to Sep 2024,551.999999999999,94.927536231884,3.5455486542443
+26,CrossCountry,Jul to Sep 2024,21559.1428571428,79.3140464105384,10.368156698517
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2024,109840.857142857,94.4458606347364,2.41687324258732
+28,East Midlands Railway,Jul to Sep 2024,43381.7142857142,79.2476751231592,6.18331620959456
+30,Great Western Railway [note 4],Jul to Sep 2024,142255.285714285,82.6084293126943,6.58303432360534
+31,London Overground (Arriva Rail London),Jul to Sep 2024,133678.857142857,92.7666732211098,4.47372808179945
+35,Northern Trains,Jul to Sep 2024,212287.428571428,79.3252006040328,8.06460513104874
+36,Govia Thameslink Railway,Jul to Sep 2024,283597.714285714,81.9596067669294,7.60916872189177
+38,TransPennine Express,Jul to Sep 2024,27166.9999999999,85.3188479720669,6.87283416329685
+40,TfW Rail,Jul to Sep 2024,91936.2857142857,82.2491974255462,7.65872016955842
+44,West Midlands Trains,Jul to Sep 2024,103841.714285714,82.4581918634405,7.19790560358347
+78,Grand Central,Jul to Sep 2024,1781.14285714285,70.6689124157844,11.6538338145652
+79,Heathrow Express,Jul to Sep 2024,13611.9999999999,86.7595818815331,5.14566978716258
+80,Lumo (East Coast) [note 8],Jul to Sep 2024,909.571428571428,77.3990890529291,8.92099890058111
+82,Hull Trains,Jul to Sep 2024,1213.57142857142,80.4473219540906,8.3460859329017
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2024,27005.2857142857,87.7336182863672,4.4525674867883
+2,Elizabeth Line [note 3],Oct to Dec 2024,86922.5714285714,90.1016997064711,4.75151941465146
+6,Southeastern,Oct to Dec 2024,138180.857142857,79.2282577905147,5.03997866150572
+9,London North Eastern Railway,Oct to Dec 2024,13788.4285714285,78.7171437748008,9.54527087930873
+12,Avanti West Coast,Oct to Dec 2024,21710.1428571428,61.2116785439327,15.7891966230399
+15,c2c (National Express),Oct to Dec 2024,29152.0,91.6339971773561,2.18460875019601
+17,Merseyrail,Oct to Dec 2024,50853.0,91.0183694739178,5.05406339280447
+22,ScotRail [note 2],Oct to Dec 2024,178763.0,85.4550438289802,3.54172044230949
+24,South Western Railway,Oct to Dec 2024,140638.285714285,76.1108537809253,7.1369511248715
+25,Caledonian Sleeper,Oct to Dec 2024,519.0,90.1183594825213,6.8263143407652
+26,CrossCountry,Oct to Dec 2024,21020.7142857142,70.8559584083726,16.4429644228482
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2024,108894.714285714,93.4110667840364,2.42108038826494
+28,East Midlands Railway,Oct to Dec 2024,41868.4285714285,76.4507180657774,7.46726991698483
+30,Great Western Railway [note 4],Oct to Dec 2024,137658.142857142,78.650321137144,8.36139629537767
+31,London Overground (Arriva Rail London),Oct to Dec 2024,135546.285714285,91.9897683869716,5.57289866192254
+35,Northern Trains,Oct to Dec 2024,206101.285714285,72.7265165740284,10.015949162305
+36,Govia Thameslink Railway,Oct to Dec 2024,273152.285714285,79.7733969434109,8.4296253372007
+38,TransPennine Express,Oct to Dec 2024,27147.1428571428,80.7914539809503,8.56601589222754
+40,TfW Rail,Oct to Dec 2024,86047.5714285714,77.4689415987502,10.7367519295804
+44,West Midlands Trains,Oct to Dec 2024,101121.0,78.0414411588945,8.37624514902231
+78,Grand Central,Oct to Dec 2024,1669.57142857142,70.7196029776674,11.3630529648327
+79,Heathrow Express,Oct to Dec 2024,12896.7142857142,88.18968286496,3.86255635433166
+80,Lumo (East Coast) [note 8],Oct to Dec 2024,877.428571428571,72.2403126017583,11.950504721589
+82,Hull Trains,Oct to Dec 2024,1154.0,76.1450854171824,9.35875216637781
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2025,27488.5714285714,92.8552125558673,2.50285833073485
+2,Elizabeth Line [note 3],Jan to Mar 2025,86012.8571428571,87.4854257669119,6.28660167084655
+6,Southeastern,Jan to Mar 2025,141307.857142857,84.9314819214379,3.79576507220809
+9,London North Eastern Railway,Jan to Mar 2025,14577.5714285714,82.5916525386356,7.63501661064453
+12,Avanti West Coast,Jan to Mar 2025,22954.8571428571,69.8924597346344,11.4267755345896
+15,c2c (National Express),Jan to Mar 2025,29203.8571428571,90.9923835892519,3.25641916185239
+17,Merseyrail,Jan to Mar 2025,51697.7142857142,90.0863260050181,5.79439820494965
+22,ScotRail [note 2],Jan to Mar 2025,175577.428571428,91.3487903586696,2.43612504698781
+24,South Western Railway,Jan to Mar 2025,139625.857142857,85.8366389360955,4.36053084723357
+25,Caledonian Sleeper,Jan to Mar 2025,483.0,89.3522626441881,8.63649807749186
+26,CrossCountry,Jan to Mar 2025,22172.0,83.2323909177598,8.57452127522486
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2025,107962.142857142,93.9040801339093,2.60792473552237
+28,East Midlands Railway,Jan to Mar 2025,42028.1428571428,82.8183156184461,5.28013541946382
+30,Great Western Railway [note 4],Jan to Mar 2025,138274.857142857,86.1581074547175,4.78580962968166
+31,London Overground (Arriva Rail London),Jan to Mar 2025,132577.571428571,93.0572182538955,3.93085234197122
+35,Northern Trains,Jan to Mar 2025,215581.0,83.3862247335605,5.39883252367191
+36,Govia Thameslink Railway,Jan to Mar 2025,273983.142857142,84.0284230208115,6.52083913400303
+38,TransPennine Express,Jan to Mar 2025,28686.2857142857,84.5037947451246,7.00882452540786
+40,TfW Rail,Jan to Mar 2025,85530.5714285714,84.9941708394993,6.85485891427292
+44,West Midlands Trains,Jan to Mar 2025,102507.571428571,87.2954332293224,4.36748226263425
+78,Grand Central,Jan to Mar 2025,1615.57142857142,73.4989831107967,10.3457423291184
+79,Heathrow Express,Jan to Mar 2025,13241.7142857142,88.1295041643291,3.50947223061321
+80,Lumo (East Coast) [note 8],Jan to Mar 2025,802.142857142857,77.1504897595725,9.84861976847729
+82,Hull Trains,Jan to Mar 2025,1153.28571428571,78.9917007308311,6.54031958379784
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Apr to Jun 2025,27556.3214285714,90.5978275661405,2.43514257164223
+2,Elizabeth Line [note 3],Apr to Jun 2025,89497.7142857142,92.3383518174446,3.54119179420384
+6,Southeastern,Apr to Jun 2025,143169.035714285,87.6765302154072,3.38451076686823
+9,London North Eastern Railway,Apr to Jun 2025,15085.7499999999,84.8220056297215,6.16499487453865
+12,Avanti West Coast,Apr to Jun 2025,22927.9285714285,67.2761853136069,11.3618450361536
+15,c2c (National Express),Apr to Jun 2025,29524.2142857142,91.9783761029082,2.56992444458422
+17,Merseyrail,Apr to Jun 2025,53218.2857142857,91.5092959455396,4.06043304127475
+22,ScotRail [note 2],Apr to Jun 2025,186880.571428571,91.6462309007127,2.21919805162043
+24,South Western Railway,Apr to Jun 2025,141707.142857142,84.7799536266948,5.17148041735974
+25,Caledonian Sleeper,Apr to Jun 2025,525.999999999999,86.5630092341119,9.89951113525258
+26,CrossCountry,Apr to Jun 2025,22720.3214285714,77.7095394462792,12.223481496269
+27,(Abellio) Greater Anglia [note 5],Apr to Jun 2025,111193.428571428,94.1112912633583,2.18454584931792
+28,East Midlands Railway,Apr to Jun 2025,42405.5714285714,83.0141086582288,4.95908556490218
+30,Great Western Railway [note 4],Apr to Jun 2025,141159.892857142,85.4772842447913,5.49043043134722
+31,London Overground (Arriva Rail London),Apr to Jun 2025,138485.571428571,91.3452046061528,5.19806601822366
+35,Northern Trains,Apr to Jun 2025,221579.392857142,83.7130612487655,4.49785573471488
+36,Govia Thameslink Railway,Apr to Jun 2025,280638.535714285,84.6256095315288,5.9906241875193
+38,TransPennine Express,Apr to Jun 2025,29739.2142857142,85.1737364566745,6.73053135710665
+40,TfW Rail,Apr to Jun 2025,84822.5357142857,85.3770750781779,6.45317892692769
+44,West Midlands Trains,Apr to Jun 2025,104522.821428571,85.9084089291504,4.559564743038
+78,Grand Central,Apr to Jun 2025,1749.42857142857,74.8325983994773,8.70692471010942
+79,Heathrow Express,Apr to Jun 2025,13204.7499999999,90.7974132684937,2.89289838883735
+80,Lumo (East Coast) [note 8],Apr to Jun 2025,907.285714285714,78.2986931191938,9.00251928830105
+82,Hull Trains,Apr to Jun 2025,1035.89285714285,80.7860713670056,7.34356145492156
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jul to Sep 2025,28423.25,89.6503239928076,3.10296776657942
+2,Elizabeth Line [note 3],Jul to Sep 2025,91637.0357142857,90.4463533731877,4.41851918107034
+6,Southeastern,Jul to Sep 2025,146290.535714285,86.189517679471,3.7743384922616
+9,London North Eastern Railway,Jul to Sep 2025,15227.3571428571,82.3374753146357,7.68588489701336
+12,Avanti West Coast,Jul to Sep 2025,24453.75,67.5486523393286,12.0391993632294
+15,c2c (National Express),Jul to Sep 2025,30121.1071428571,89.6451349374133,2.13246287902052
+17,Merseyrail,Jul to Sep 2025,53742.8928571428,91.9974800654704,4.09542524227456
+22,ScotRail [note 2],Jul to Sep 2025,188623.857142857,89.0607687105175,3.17019813430659
+24,South Western Railway,Jul to Sep 2025,141923.321428571,82.9091060992945,6.00769580555697
+25,Caledonian Sleeper,Jul to Sep 2025,543.964285714285,83.9866062635414,12.6912218501739
+26,CrossCountry,Jul to Sep 2025,22524.0357142857,76.33638985655,12.2508812015101
+27,(Abellio) Greater Anglia [note 5],Jul to Sep 2025,113204.5,92.9545329785603,2.36853280062693
+28,East Midlands Railway,Jul to Sep 2025,43162.8928571428,80.5388391649242,5.69048645455214
+30,Great Western Railway [note 4],Jul to Sep 2025,142903.5,82.6164909486871,5.91912924256078
+31,London Overground (Arriva Rail London),Jul to Sep 2025,140498.071428571,92.3155783022949,4.68349082575104
+35,Northern Trains,Jul to Sep 2025,222410.321428571,81.6340261700984,5.37128206890449
+36,Govia Thameslink Railway,Jul to Sep 2025,285527.035714285,81.1102576350976,8.23794894579034
+38,TransPennine Express,Jul to Sep 2025,29806.6785714285,84.2489758407451,7.42882407705847
+40,TfW Rail,Jul to Sep 2025,91012.4642857143,86.1790123723242,5.6057863346033
+44,West Midlands Trains,Jul to Sep 2025,105011.714285714,84.518495895696,5.17023951069404
+78,Grand Central,Jul to Sep 2025,1791.71428571428,73.471136979748,10.7239674693031
+79,Heathrow Express,Jul to Sep 2025,13888.8214285714,90.2033238447158,2.91884274866477
+80,Lumo (East Coast) [note 8],Jul to Sep 2025,915.285714285714,76.5178710785078,8.35024192289683
+82,Hull Trains,Jul to Sep 2025,1073.14285714285,80.3481096911608,6.6227369542066
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Oct to Dec 2025,27040.3928571428,88.6048781518653,3.09735039246841
+2,Elizabeth Line [note 3],Oct to Dec 2025,88137.9285714285,89.2641079606558,4.87377333092369
+6,Southeastern,Oct to Dec 2025,139175.714285714,83.2458197756176,3.10422076922287
+9,London North Eastern Railway,Oct to Dec 2025,15334.1785714285,80.7123209823061,7.72154640543883
+12,Avanti West Coast,Oct to Dec 2025,25320.3928571428,60.1765093353606,16.3452383806954
+15,c2c (National Express),Oct to Dec 2025,29150.75,89.1872421807329,2.63127265777283
+17,Merseyrail,Oct to Dec 2025,52042.2142857142,91.9010803043133,3.74290925910421
+22,ScotRail [note 2],Oct to Dec 2025,184814.785714285,86.4124584960928,3.25321837654454
+24,South Western Railway,Oct to Dec 2025,140419.428571428,76.7963784010352,7.22786122392505
+25,Caledonian Sleeper,Oct to Dec 2025,501.642857142857,90.6023067065356,6.03018652997294
+26,CrossCountry,Oct to Dec 2025,22585.6071428571,70.2517564125067,15.5976388249786
+27,(Abellio) Greater Anglia [note 5],Oct to Dec 2025,108996.928571428,92.1406369904263,2.54299433077078
+28,East Midlands Railway,Oct to Dec 2025,42942.3571428571,78.0948879976979,5.79339746138095
+30,Great Western Railway [note 4],Oct to Dec 2025,138176.142857142,79.4639192417959,6.61862240018692
+31,London Overground (Arriva Rail London),Oct to Dec 2025,137271.535714285,91.4913168711752,5.97272923348222
+35,Northern Trains,Oct to Dec 2025,218439.357142857,76.2230184186457,5.85605485144455
+36,Govia Thameslink Railway,Oct to Dec 2025,275387.0,80.1100295739657,7.73224848771261
+38,TransPennine Express,Oct to Dec 2025,27951.75,79.1348356670742,8.97975976459434
+40,TfW Rail,Oct to Dec 2025,88967.1428571428,83.8959808597074,6.11614239606917
+44,West Midlands Trains,Oct to Dec 2025,102622.321428571,80.678702245578,6.03126930405352
+78,Grand Central,Oct to Dec 2025,1633.53571428571,72.8524891230678,9.28529263866722
+79,Heathrow Express,Oct to Dec 2025,13501.8214285714,88.782201343205,3.57676609769581
+80,Lumo (East Coast) [note 8],Oct to Dec 2025,863.892857142857,70.6312786803919,10.9471247261151
+82,Hull Trains,Oct to Dec 2025,1176.85714285714,77.1364408837096,7.1588977907259
+0,Chiltern Railways (DB Regio or Arriva UK Trains),Jan to Mar 2026,27329.0357142857,92.1910631418964,2.24473447262396
+2,Elizabeth Line [note 3],Jan to Mar 2026,88680.3214285714,91.0149980930702,4.02915931179771
+6,Southeastern,Jan to Mar 2026,143410.714285714,87.7690947578134,2.97509650105839
+9,London North Eastern Railway,Jan to Mar 2026,16270.7142857142,80.7006453312261,7.99332718732165
+12,Avanti West Coast,Jan to Mar 2026,26282.9285714285,69.6948861428249,12.9409094985609
+15,c2c (National Express),Jan to Mar 2026,29195.9285714285,92.1678169412075,2.49998165106191
+17,Merseyrail,Jan to Mar 2026,51906.6071428571,92.388733886754,3.58569821485704
+22,ScotRail [note 2],Jan to Mar 2026,177560.785714285,91.0083508625416,2.2975632891915
+24,South Western Railway,Jan to Mar 2026,138775.107142857,83.4719997899994,5.62781046312597
+25,Caledonian Sleeper,Jan to Mar 2026,484.392857142857,85.1212858512128,11.0742461107424
+26,CrossCountry,Jan to Mar 2026,23082.0357142857,78.473673868206,11.7172136030339
+27,(Abellio) Greater Anglia [note 5],Jan to Mar 2026,109007.142857142,93.4610772557499,2.31990039971168
+28,East Midlands Railway,Jan to Mar 2026,42869.1785714285,81.3631505152303,7.28512076191936
+30,Great Western Railway [note 4],Jan to Mar 2026,135402.464285714,86.6293845147891,4.80250807842967
+31,London Overground (Arriva Rail London),Jan to Mar 2026,135320.821428571,91.2933628891974,5.31651897092174
+35,Northern Trains,Jan to Mar 2026,223699.928571428,84.3011157484883,3.97964556473771
+36,Govia Thameslink Railway,Jan to Mar 2026,278575.428571428,84.1763425961063,6.08625876141265
+38,TransPennine Express,Jan to Mar 2026,28634.3571428571,85.2528555855727,6.87323669617667
+40,TfW Rail,Jan to Mar 2026,90047.8571428571,89.7039669382154,4.71519112852689
+44,West Midlands Trains,Jan to Mar 2026,101969.142857142,85.239932528608,5.62859352409132
+78,Grand Central,Jan to Mar 2026,1572.32142857142,78.3804656445201,6.92333901192504
+79,Heathrow Express,Jan to Mar 2026,13364.6071428571,91.72013500477,3.0354694836308
+80,Lumo (East Coast) [note 8],Jan to Mar 2026,941.535714285714,79.5584721010507,10.230246936995
+82,Hull Trains,Jan to Mar 2026,1142.10714285714,83.8018699771725,5.39416492072922
