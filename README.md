@@ -21,7 +21,7 @@ Author: Anthony Adusei-Poku ([@anthony07-max](https://github.com/anthony07-max))
 | CaSL (cancelled or 30+ min late) | 4.83% | 2.88% | **5.12%** |
 | Delay minutes | 16.9m | 6.7m | **16.8m** |
 
-1. **Punctuality has not returned to its 2010s level.** Weighted by trains planned, national PPM ran at around 90-91% in 2008-13. It slipped to
+1. **Punctuality has not returned to its 2010s level.** Weighted by trains planned, national PPM ran at 90.6-91.6% each year from 2008-09 to 2012-13. It slipped to
    86.2% by 2019-20 and has stayed at 85-86% since 2022-23 (85.6% in 2025-26). The lowest quarter before 2020 was Oct to Dec 2000 (65.1%).
    CaSL hit its worst full financial year in 2024-25 (5.68%).
 2. **COVID was the railway's best period for punctuality.** With fewer trains and passengers, PPM hit a record 96.2% (Apr to Jun 2020).
